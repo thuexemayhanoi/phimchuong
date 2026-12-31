@@ -5,6 +5,7 @@
 - Repository: `thuexemayhanoi/phimchuong`.
 - Đọc `matrix/Vo-Lam-Luan-Kiem-Matrix-720.xlsx`, CSV cùng tên và `matrix/README-Matrix-720.md` trước khi sản xuất.
 - Duy trì đúng 720 ID (VL-0001 đến VL-0720), 660 Shorts và 60 video dài; lô 12 video/ngày (11 Shorts, 1 long). Tiếp tục từ checkpoint mới nhất, không làm lại các ID đã PASS.
+- MC/TTS bình luận mặc định bắt buộc là Hải Đăng, tuân thủ gate mục 7.1.
 - Ưu tiên bình luận, phân tích võ hiệp, minh họa 2D, TTS tiếng Việt, hiệu ứng zoom/pan/parallax/đồ họa nhẹ. Không cần chuyển động nhân vật phức tạp.
 - Kiểm chứng dữ kiện theo tác phẩm và phiên bản; ghi rõ nhận định, xếp hạng chủ quan, so tài giả định và tình huống hài hư cấu. Tự sáng tác lời bình và minh họa; chỉ dùng hình ảnh, âm thanh, nhạc có quyền sử dụng hoặc do chính hệ thống tạo nguyên bản.
 
@@ -26,7 +27,7 @@ Mỗi video lưu cùng ID trong một thư mục sản xuất, ví dụ `product
 ## 3. CTA đăng ký kênh — BẮT BUỘC MỖI CLIP
 
 - Tên kênh chính xác: **Võ Lâm Luận Kiếm**.
-- Mọi Short và video dài phải có CTA bằng giọng đọc và chữ xuất hiện trên video, được ghi vào SRT đúng thời điểm.
+- Mọi Short và video dài phải có CTA bằng chính giọng TTS Hải Đăng và chữ xuất hiện trên video, được ghi vào SRT đúng thời điểm.
 - CTA ngắn, tự nhiên, nằm trong 3–6 giây cuối; không kéo dài thời lượng ngoài giới hạn. Video dài có thể thêm một lời mời ngắn ở giữa khi phù hợp.
 - Ví dụ: “Nếu yêu thích phim chưởng, hãy đăng ký kênh Võ Lâm Luận Kiếm nhé!”
 - Biến thể: “Đăng ký Võ Lâm Luận Kiếm để cùng luận bàn những cao thủ tiếp theo!”
@@ -99,8 +100,53 @@ JSON phải parse được bằng trình đọc JSON chuẩn, UTF-8, không có 
 - Kiểm tra khung hình đen, đứng hình bất thường, lỗi cắt chữ, lỗi hình ảnh, nội dung lặp, giọng đọc và CTA. Minh họa tĩnh có chủ ý kèm nhịp dựng phù hợp không phải lỗi đứng hình.
 - Chính xác nội dung và lời bình là ưu tiên. Mục tiêu bình luận 9/10, chất lượng tổng thể ít nhất 7,5/10. Điểm phải dựa trên bằng chứng xem/nghe và tiêu chí đã công bố, không tự bịa.
 - Báo cáo QA riêng cho MP4, SRT, JPG, JSON, CTA, nội dung, quyền sử dụng và trùng lặp; ghi rõ check nào tự động, check nào cần đánh giá trực tiếp.
-- Gate bắt buộc: **chỉ PASS khi đủ MP4 + SRT + JPG + JSON, CTA đăng ký kênh đầy đủ và từng mục QA bắt buộc đều PASS**. Nếu thiếu tệp, giả dữ liệu, sai phụ đề, thumbnail hỏng, SEO thiếu hoặc CTA thiếu, đặt HOLD/FAILED, sửa rồi chạy QA lại.
+- Gate bắt buộc: **chỉ PASS khi đủ MP4 + SRT + JPG + JSON, CTA đăng ký kênh đầy đủ, gate TTS Hải Đăng mục 7.1 đạt PASS và từng mục QA bắt buộc đều PASS**. Nếu thiếu tệp, giả dữ liệu, sai phụ đề, thumbnail hỏng, SEO thiếu hoặc CTA thiếu, đặt HOLD/FAILED, sửa rồi chạy QA lại.
 - Không đếm video chỉ có tên, prompt, JSON rỗng, thumbnail placeholder hoặc MP4 chưa render.
+
+## 7.1. HARD GATE QA — MC/TTS Hải Đăng bắt buộc
+
+**MC Hải Đăng là người bình luận chính thống nhất cho toàn bộ 720 video Võ Lâm Luận Kiếm. Không được chuyển sang sản xuất hàng loạt khi chưa xác minh và tích hợp được giọng TTS Hải Đăng.**
+
+### Nguồn TTS và nhận diện
+
+- Tìm tài sản MC Hải Đăng và giọng TTS Hải Đăng hiện có trong các repository/kho tài sản của chủ kênh mà agent được cấp quyền. Tái sử dụng đúng nguồn đã được phép sử dụng. Không tự tạo giọng mới rồi đặt tên Hải Đăng.
+- Khóa cấu hình người bình luận mặc định là `HAI_DANG` (alias nội bộ), ánh xạ tới voice ID/model/preset thực tế đã xác minh. Lưu nguồn repo hoặc đường dẫn, phiên bản/model ID, quyền sử dụng và mẫu audio chuẩn trong voice manifest.
+- Toàn bộ kịch bản bình luận, kể chuyện, phân tích, giả định, hài hước, mở đầu, chuyển ý, kết luận và CTA đăng ký kênh phải được đọc bằng chính TTS Hải Đăng. Không sử dụng voice mặc định của engine, không phát sinh fallback sang giọng khác.
+- Mỗi đoạn lời bình trong script/timeline bắt buộc khai báo `speaker=HAI_DANG` và `voice_variant`. Các khách mời hoặc thoại hư cấu nếu có chỉ là phần phụ ghi rõ, không được thay thế giọng MC Hải Đăng.
+- Hình MC nếu sử dụng phải nhất quán với tài sản Hải Đăng đã được xác minh, không buộc phải xuất hiện toàn bộ thời lượng.
+
+### Biến thể giọng được phép
+
+Tạo và kiểm thử các preset trên cùng giọng Hải Đăng (không thay đổi danh tính người đọc):
+- `HAI_DANG_NEUTRAL` — bình luận rõ ràng, tự nhiên, mặc định.
+- `HAI_DANG_HAO_SANG` — hào sảng, nhấn câu, phù hợp tỷ võ và luận kiếm.
+- `HAI_DANG_KICH_TINH` — tăng cường nhịp, ngắt nghỉ có chủ đích ở cao trào.
+- `HAI_DANG_HUYEN_BI` — chậm hơn, trầm tĩnh, phù hợp bí ẩn giang hồ.
+- `HAI_DANG_HAI_HUOC` — dí dỏm, linh hoạt, không biến giọng thành nhân vật khác.
+
+Chỉ điều chỉnh tốc độ, cường độ, ngữ điệu, ngắt nghỉ và sắc thái mà TTS thực tế hỗ trợ. Không bắt buộc dùng tất cả preset trong một clip. Mỗi biến thể phải có mẫu âm thanh thật và QA xác nhận giữ nguyên nhận diện Hải Đăng. Nếu engine không hỗ trợ một preset, đánh dấu HOLD cho preset đó, sử dụng preset Hải Đăng đã PASS thay vì dùng giọng khác.
+
+### Kiểm tra tự động và nghiệm thu mỗi video
+
+1. **Preflight trước TTS/render:** đọc voice manifest, kiểm tra đúng mapping Hải Đăng, nguồn khả dụng, model/voice ID, từng dòng kịch bản/timeline và CTA khai báo đúng speaker/preset đã PASS.
+2. **Kiểm tra sau TTS:** lưu log/manifest từng đoạn gồm ID video, segment ID, text, speaker, real voice ID, preset, tệp audio và checksum. Đối chiếu từng dòng lời bình với tệp TTS thực tế, phát hiện dòng thiếu, voice ID không khớp, fallback hoặc clip audio hỏng.
+3. **Kiểm tra sau render:** nghe/xem audio final, đối chiếu mẫu Hải Đăng đã xác minh tại đầu, giữa, cao trào, kết thúc và CTA; rà sự nhất quán của tất cả đoạn, không chỉ kiểm tra tên file hoặc metadata. Kiểm tra phát âm tiếng Việt, tên Hán Việt, độ rõ và đồng bộ SRT.
+4. Bắt buộc lưu vào QA JSON:
+   - `mc_identity`: `HAI_DANG`
+   - `tts_voice_id`: ID/model thực tế, không điền alias thay bằng chứng
+   - `tts_voice_variants`: các preset thực tế đã dùng
+   - `tts_expected_segments` và `tts_verified_segments`: số đoạn lời bình dự kiến/thực tế đã xác minh
+   - `tts_voice_match`, `tts_no_fallback`, `tts_cta_voice_match`: PASS/HOLD/FAILED/UNVERIFIED
+   - `tts_evidence`: đường dẫn log/manifest, mẫu chuẩn và kết quả kiểm tra âm thanh
+   - `tts_identity_qa`: PASS/HOLD/FAILED/UNVERIFIED
+
+### Điều kiện chặn bắt buộc
+
+- Nếu không tìm thấy TTS Hải Đăng thật, nguồn chưa được xác minh, có dòng lời bình không dùng Hải Đăng, thiếu audio CTA Hải Đăng, dùng giọng fallback, không khớp mẫu, hoặc thiếu bằng chứng kiểm tra, **DỪNG lô sản xuất liên quan và đặt HOLD/FAILED; không được PASS, đặt lịch hoặc xuất bản.**
+- Chỉ qua gate khi 100% đoạn bình luận (bao gồm CTA) có TTS Hải Đăng được xác minh, tất cả preset đã dùng được duyệt và cả `tts_identity_qa`, `tts_voice_match`, `tts_no_fallback`, `tts_cta_voice_match` đều PASS.
+- Một dòng bị lỗi phải render lại chính dòng đó bằng Hải Đăng, ghép lại audio, đồng bộ SRT và chạy QA lại. Không bỏ dòng lỗi để qua QA.
+- Khi chưa có asset phù hợp, báo blocker kèm nguồn đã kiểm tra; không bịa model ID, mẫu giọng hoặc điểm QA.
+- Với video cũ, rà soát lại theo gate này trước khi đánh dấu QA_PASS hoặc đưa vào lịch đăng.
 
 ## 8. Checkpoint và giao lô
 

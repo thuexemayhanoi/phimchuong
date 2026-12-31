@@ -100,7 +100,7 @@ JSON phải parse được bằng trình đọc JSON chuẩn, UTF-8, không có 
 - Kiểm tra khung hình đen, đứng hình bất thường, lỗi cắt chữ, lỗi hình ảnh, nội dung lặp, giọng đọc và CTA. Minh họa tĩnh có chủ ý kèm nhịp dựng phù hợp không phải lỗi đứng hình.
 - Chính xác nội dung và lời bình là ưu tiên. Mục tiêu bình luận 9/10, chất lượng tổng thể ít nhất 7,5/10. Điểm phải dựa trên bằng chứng xem/nghe và tiêu chí đã công bố, không tự bịa.
 - Báo cáo QA riêng cho MP4, SRT, JPG, JSON, CTA, nội dung, quyền sử dụng và trùng lặp; ghi rõ check nào tự động, check nào cần đánh giá trực tiếp.
-- Gate bắt buộc: **chỉ PASS khi đủ MP4 + SRT + JPG + JSON, CTA đăng ký kênh đầy đủ, gate TTS Hải Đăng mục 7.1 đạt PASS và từng mục QA bắt buộc đều PASS**. Nếu thiếu tệp, giả dữ liệu, sai phụ đề, thumbnail hỏng, SEO thiếu hoặc CTA thiếu, đặt HOLD/FAILED, sửa rồi chạy QA lại.
+- Gate bắt buộc: **chỉ PASS khi đủ MP4 + SRT + JPG + JSON, CTA đăng ký kênh đầy đủ, gate TTS Hải Đăng mục 7.1 và gate nhạc/SFX mục 7.2 đạt PASS, cùng từng mục QA bắt buộc**. Nếu thiếu tệp, giả dữ liệu, sai phụ đề, thumbnail hỏng, SEO thiếu hoặc CTA thiếu, đặt HOLD/FAILED, sửa rồi chạy QA lại.
 - Không đếm video chỉ có tên, prompt, JSON rỗng, thumbnail placeholder hoặc MP4 chưa render.
 
 ## 7.1. HARD GATE QA — MC/TTS Hải Đăng bắt buộc
@@ -147,6 +147,34 @@ Chỉ điều chỉnh tốc độ, cường độ, ngữ điệu, ngắt nghỉ 
 - Một dòng bị lỗi phải render lại chính dòng đó bằng Hải Đăng, ghép lại audio, đồng bộ SRT và chạy QA lại. Không bỏ dòng lỗi để qua QA.
 - Khi chưa có asset phù hợp, báo blocker kèm nguồn đã kiểm tra; không bịa model ID, mẫu giọng hoặc điểm QA.
 - Với video cũ, rà soát lại theo gate này trước khi đánh dấu QA_PASS hoặc đưa vào lịch đăng.
+
+## 7.2. HARD GATE QA — nhạc nền và hiệu ứng âm thanh
+
+Mọi Short và video dài của Võ Lâm Luận Kiếm phải có thiết kế âm thanh đầy đủ: **TTS Hải Đăng + nhạc nền phù hợp + hiệu ứng âm thanh (SFX) có chủ đích**. Ưu tiên giọng bình luận rõ ràng hơn nhạc và kỹ xảo.
+
+### Nhạc nền
+
+- Xây thư viện nhạc không lời nguyên bản hoặc nhạc từ thư viện được chủ kênh cấp quyền sử dụng thương mại; ghi nguồn, giấy phép/điều kiện sử dụng, file, checksum và phiên bản. Không tải hoặc tái tạo nhạc phim kiếm hiệp có bản quyền, không dùng nhạc không rõ quyền. Không mô phỏng giai điệu/hook đặc trưng của tác phẩm hiện có.
+- Chuẩn bị các nhóm nhạc: cổ phong đàn tranh/sáo trúc, hào hùng luận kiếm, bí ẩn giang hồ, căng thẳng tỷ võ, bi tráng/tình cảm và hài hước nhẹ. Chọn theo chủ đề và nhịp lời bình, không lặp một bản nhạc xuyên suốt toàn bộ 720 video.
+- Có thể dùng nhạc yên tĩnh hoặc khoảng lặng có chủ ý ở đoạn phân tích quan trọng. Nhạc vào/ra mượt bằng fade hoặc crossfade; không chuyển đột ngột hoặc cắt ngang câu thoại.
+- CTA cuối video giữ nhạc nhẹ, tạo kết thúc rõ ràng, không che giọng Hải Đăng.
+- Trước lô đầu, tạo hoặc tuyển chọn ít nhất một cue nhạc đã kiểm tra quyền cho mỗi nhóm tâm trạng phù hợp với 12 video. Mở rộng thư viện theo nhu cầu, không trì hoãn pilot để làm đủ số lượng tài sản vô ích.
+
+### Hiệu ứng âm thanh (SFX)
+
+- Tạo/thêm thư viện SFX nguyên bản hoặc được phép sử dụng: tiếng kiếm rút, kiếm khí hư cấu, chưởng lực điện ảnh hư cấu, va chạm nhẹ, trống nhấn, whoosh, chuyển cảnh, âm báo xếp hạng, tiếng gió, mưa, rừng trúc, chuông, ambience khách điếm và hiệu ứng hài.
+- Mỗi clip có SFX phù hợp ở hook, chuyển ý, tiết lộ, cao trào hoặc kết thúc. Không chèn âm thanh chiến đấu vào câu chuyện không có tình tiết tương ứng. Mọi hiệu ứng phải khớp đúng hình/timeline, không dồn dập hoặc giật mình quá mức.
+- Ưu tiên cue ngắn, có fade, thay đổi phù hợp với hình ảnh 2D; SFX không cắt câu, không làm mất lời bình, không che CTA.
+- Không dùng nhạc/SFX thay nội dung bình luận, không lạm dụng tiếng động. Có thể giảm hoặc tắt SFX tại một đoạn cần nghe rõ, nhưng toàn clip vẫn phải có thiết kế SFX phù hợp.
+
+### Trộn âm và QA
+
+- Giữ riêng các bus audio `voice` (Hải Đăng), `music`, `sfx` trong timeline và manifest. Ưu tiên TTS, tự động duck nhạc/SFX trong lời thoại; khởi điểm nhạc thấp hơn giọng khoảng 12–18 dB, điều chỉnh bằng nghe thực tế. SFX cao trào được nhấn trong khoảng nghỉ, không át tiếng nói.
+- Chuẩn hóa audio master hướng tới -14 LUFS integrated, true peak không quá -1 dBTP; kiểm tra bằng phân tích loudness/true peak sau render. Không clipping, không nhạc bỗng lớn, không tiếng động quá chói, không mất câu, không tĩnh lặng bất thường.
+- Kiểm tra nghe toàn bộ Shorts và kiểm tra đoạn đầu, giữa, cao trào, CTA cùng các điểm chuyển cảnh của long. So sánh bản audio cuối với timeline và SRT; âm thanh phải sạch, rõ, tự nhiên.
+- Metadata/manifest từng cue phải ghi `asset_id`, `asset_type`, `source`, `license_or_permission`, `path`, `start_ms`, `end_ms`, `gain_db` và checksum. Không kê khai cue giả hoặc chỉ ghi tên tài sản khi file chưa tồn tại.
+- Mỗi QA JSON thêm `music_present`, `music_matches_topic`, `music_rights_verified`, `sfx_present`, `sfx_synced`, `sfx_rights_verified`, `tts_intelligibility`, `audio_mix_qa`, `integrated_lufs`, `true_peak_dbtp` và `audio_evidence` (log đo lường, manifest, kết quả nghe).
+- Chỉ PASS khi đã có nhạc nền và SFX thực tế, có quyền sử dụng đã xác minh, giọng Hải Đăng/CTA không bị che, các hiệu ứng đồng bộ và audio master đạt yêu cầu. Thiếu nhạc hoặc SFX, không rõ quyền, mất thoại, lỗi mix hoặc chưa xác minh thì HOLD/FAILED; sửa và chạy QA lại trước khi xuất bản.
 
 ## 8. Checkpoint và giao lô
 

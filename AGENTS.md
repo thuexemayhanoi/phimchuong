@@ -1,5 +1,11 @@
 # AGENTS.md — Võ Lâm Luận Kiếm
 
+> **DỪNG — chủ kênh đã bỏ Matrix 720 (01/01/2027).**
+> Không sản xuất, không đăng bất kỳ ID VL-0001 đến VL-0720 nào. Mọi lệnh gắn với Matrix 720 trong file này (mục 1, 8, 9) hết hiệu lực.
+> Hướng mới: làng võ công hài, truyện giả tưởng, làm theo cách của repo `bi-video`. Kế hoạch dự kiến 150 Shorts và 50 video dài, đang nghiên cứu.
+> Chưa có matrix mới được chủ kênh duyệt thì chưa dựng, chưa đăng gì.
+> Matrix cũ vẫn xem lại được trong lịch sử git, ở commit `adf5d0b`.
+
 ## 1. Phạm vi và nguồn công việc
 
 - Repository: `thuexemayhanoi/phimchuong`.

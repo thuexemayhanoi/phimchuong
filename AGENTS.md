@@ -4,7 +4,7 @@
 
 - Repository: `thuexemayhanoi/phimchuong`.
 - Đọc `matrix/Vo-Lam-Luan-Kiem-Matrix-720.xlsx`, CSV cùng tên và `matrix/README-Matrix-720.md` trước khi sản xuất.
-- Duy trì đúng 720 ID (VL-0001 đến VL-0720), 660 Shorts và 60 video dài; lô 12 video/ngày (11 Shorts, 1 long). Tiếp tục từ checkpoint mới nhất, không làm lại các ID đã PASS.
+- Duy trì đúng 720 ID (VL-0001 đến VL-0720), 660 Shorts và 60 video dài; 60 lô quản lý, mỗi lô 12 video (11 Shorts, 1 long). Tiếp tục từ checkpoint mới nhất, không làm lại các ID đã PASS.
 - MC/TTS bình luận mặc định bắt buộc là Hải Đăng, tuân thủ gate mục 7.1.
 - Ưu tiên bình luận, phân tích võ hiệp, minh họa 2D, TTS tiếng Việt, hiệu ứng zoom/pan/parallax/đồ họa nhẹ. Không cần chuyển động nhân vật phức tạp.
 - Kiểm chứng dữ kiện theo tác phẩm và phiên bản; ghi rõ nhận định, xếp hạng chủ quan, so tài giả định và tình huống hài hư cấu. Tự sáng tác lời bình và minh họa; chỉ dùng hình ảnh, âm thanh, nhạc có quyền sử dụng hoặc do chính hệ thống tạo nguyên bản.
@@ -91,7 +91,7 @@ JSON phải parse được bằng trình đọc JSON chuẩn, UTF-8, không có 
 - Tên kênh, format, ID, thời lượng, metadata phải khớp MP4/SRT/JPG và Master Matrix. Không điền dữ liệu giả, không để placeholder như “Tiêu đề riêng...” trong sản phẩm thực.
 - Không sao chép nguyên xi metadata giữa các video. Kiểm tra title trùng và mô tả gần trùng trước khi nghiệm thu.
 - JSON cập nhật sau lần render cuối cùng; chỉ gán `qa_status: PASS` khi toàn bộ tiêu chí đã đạt.
-- Không tự gọi video đã xuất bản nếu chưa có xác minh từ nền tảng; trường lịch đăng chỉ là kế hoạch cho tới khi đặt lịch thật.
+- Không tự gọi video đã xuất bản nếu chưa có xác minh từ nền tảng; các trường ngày, giờ và slot chỉ phục vụ phân lô. Không hẹn giờ.
 
 ## 7. QA video, âm thanh và nghiệm thu
 
@@ -146,7 +146,7 @@ Chỉ điều chỉnh tốc độ, cường độ, ngữ điệu, ngắt nghỉ 
 - Chỉ qua gate khi 100% đoạn bình luận (bao gồm CTA) có TTS Hải Đăng được xác minh, tất cả preset đã dùng được duyệt và cả `tts_identity_qa`, `tts_voice_match`, `tts_no_fallback`, `tts_cta_voice_match` đều PASS.
 - Một dòng bị lỗi phải render lại chính dòng đó bằng Hải Đăng, ghép lại audio, đồng bộ SRT và chạy QA lại. Không bỏ dòng lỗi để qua QA.
 - Khi chưa có asset phù hợp, báo blocker kèm nguồn đã kiểm tra; không bịa model ID, mẫu giọng hoặc điểm QA.
-- Với video cũ, rà soát lại theo gate này trước khi đánh dấu QA_PASS hoặc đưa vào lịch đăng.
+- Với video cũ, rà soát lại theo gate này trước khi đánh dấu QA_PASS hoặc xuất bản.
 
 ## 7.2. HARD GATE QA — nhạc nền và hiệu ứng âm thanh
 
@@ -176,11 +176,20 @@ Mọi Short và video dài của Võ Lâm Luận Kiếm phải có thiết kế 
 - Mỗi QA JSON thêm `music_present`, `music_matches_topic`, `music_rights_verified`, `sfx_present`, `sfx_synced`, `sfx_rights_verified`, `tts_intelligibility`, `audio_mix_qa`, `integrated_lufs`, `true_peak_dbtp` và `audio_evidence` (log đo lường, manifest, kết quả nghe).
 - Chỉ PASS khi đã có nhạc nền và SFX thực tế, có quyền sử dụng đã xác minh, giọng Hải Đăng/CTA không bị che, các hiệu ứng đồng bộ và audio master đạt yêu cầu. Thiếu nhạc hoặc SFX, không rõ quyền, mất thoại, lỗi mix hoặc chưa xác minh thì HOLD/FAILED; sửa và chạy QA lại trước khi xuất bản.
 
-## 8. Checkpoint và giao lô
+## 8. Lệnh vận hành cho Muse — sản xuất và đăng ngay từng ID
 
-- Đầu tiên ưu tiên 12 ID ngày 1, kiểm thử pipeline; sau đó tiếp tục từng lô 12 ID theo Master Matrix.
-- Trạng thái: PLANNED, SCRIPTED, RENDERED, QA_PASS, SCHEDULED, PUBLISHED, HOLD. QA: UNVERIFIED, PASS, HOLD, FAILED.
-- Cập nhật manifest, Master Matrix/checkpoint; báo cáo số lượng thực tế theo loại video và trạng thái. Ghi lỗi, hành động sửa và commit.
-- Commit/push kết quả với đường dẫn kiểm chứng; không ghi đè công việc agent khác và không tự xóa dữ liệu.
-- Không tự đăng công khai khi chưa có quyền và cấu hình kênh, ngày bắt đầu hợp lệ. Không tự phát sinh chi phí.
+Chủ kênh đã duyệt đăng công khai ngay từng video đạt QA của Matrix 720 lên đúng kênh YouTube **Võ Lâm Luận Kiếm**. Chỉ thị này thay thế các gợi ý hẹn giờ trong Excel, CSV và tài liệu cũ. Không đặt publishAt, không chờ đủ lô, không áp hạn mức nội bộ 12 video/ngày. Tôn trọng hạn mức và quyền thực tế của nền tảng.
 
+1. Đọc checkpoint, đối chiếu video đã có trên kênh và công việc đang chạy. Tiếp tục từ ID chưa hoàn thành đầu tiên. Nếu repo chưa có công cụ sản xuất, xây và chạy quy trình CPU cho VL-0001 ngay, sau đó nhân rộng cho toàn bộ 720 ID. Không đợi viết xong 720 kịch bản hay xây xong thư viện chuyển động.
+2. Với từng ID, kiểm chứng nguồn, viết lời bình có luận điểm và ví dụ riêng, tạo hình minh họa, thu TTS Hải Đăng, phối nhạc/SFX, chèn CTA đăng ký, dựng MP4, đồng bộ SRT, tạo JPG, SEO JSON và báo cáo theo mục 2–7.2. Kiểm tra trùng nội dung thực chất với video trước. Sửa và kiểm tra lại phần lỗi. Không bỏ QA để chạy số lượng.
+3. Sau QA_PASS, đăng ngay bằng tài khoản có quyền trên đúng kênh đã đối chiếu tên và channel ID. Dùng đúng metadata, phụ đề, thumbnail theo khả năng từng định dạng. Ghi rõ phần nào nền tảng chưa áp dụng được. Không công khai lên kênh khác, không ghi token hoặc thông tin đăng nhập vào repo, không tự phát sinh chi phí.
+4. Trước khi upload, khóa ID và đối chiếu nhật ký để tránh đăng trùng. Ghi video ID ngay khi nhận được. Nếu mất kết nối, đối chiếu bản đã tải trước khi thử lại. Chỉ ghi PUBLISHED sau khi xác minh đúng kênh, YouTube đã xử lý xong và video thực sự công khai. Lưu URL, thời điểm đăng thật, bằng chứng và ID Matrix.
+5. Thiếu quyền, chưa xác định đúng kênh hoặc hết hạn mức thì giữ hàng đợi QA_PASS, ghi lý do, tiếp tục sản xuất phần độc lập và nối lại khi đủ điều kiện. Nếu thiếu giọng chuẩn thì tiếp tục phần nghiên cứu, kịch bản và minh họa, không thay giọng. Không bỏ qua các ID bị HOLD. Báo sớm lỗi cần chủ kênh xử lý.
+6. Ghi checkpoint sau từng ID. Đồng bộ trạng thái Excel/CSV và manifest theo lô. Commit và push dữ liệu bàn giao, kiểm tra lại trên GitHub. Trạng thái sản xuất dùng PLANNED, SCRIPTED, RENDERED, QA_PASS, PUBLISHED, HOLD. Không dùng SCHEDULED cho lượt mới.
+
+## 9. SEO Hub và báo cáo nghiệm thu
+
+- Làm SEO riêng cho từng video ngay trước khi đăng. Lưu mapping ID, series, tác phẩm, nhân vật và URL công khai trong suốt quá trình.
+- Sau khi hoàn tất Matrix, hoàn thiện SEO Hub trên kênh. Kiểm kê playlist hiện có, dùng lại playlist phù hợp, tổ chức theo 12 series của Matrix, bổ sung nhóm tác phẩm hoặc nhân vật khi có giá trị riêng. Viết tiêu đề và mô tả tự nhiên cho từng playlist, sắp xếp video theo mạch xem. Không tạo playlist trùng, không xóa nội dung cũ.
+- Ghép từng Short với video dài phù hợp nếu có bằng tính năng video liên quan khi được hỗ trợ. Bổ sung liên kết playlist liên quan trong mô tả video dài, màn hình kết thúc và các mục trên trang chủ kênh khi khả dụng. Kiểm tra bằng URL/ID thật, không điền link giả. Lưu bảng đối chiếu tại `reports/seo-hub-720.csv` gồm ID, URL video, playlist, video liên quan, trạng thái và lỗi.
+- Sau khi hoàn thành, báo chủ kênh bằng tiếng Việt và push `reports/FINAL-720.md`. Tách số kịch bản, render, QA_PASS, công khai, HOLD, lỗi và số video đã liên kết Hub. Đối chiếu đủ 720 ID duy nhất, 660 Shorts và 60 video dài. Kèm link playlist, manifest, commit và các mục còn thiếu. Nếu còn thiếu hoặc bị chặn, báo tiến độ thực và checkpoint tiếp tục. Không gọi là hoàn thành toàn bộ khi chưa xác minh đủ sản phẩm và Hub.

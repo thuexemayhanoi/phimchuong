@@ -36,7 +36,11 @@ Mỗi video lưu cùng ID trong một thư mục sản xuất, ví dụ `product
 - Không bịa số người đăng ký, thành tích hoặc hứa thưởng; không sử dụng nút/link giả.
 - QA thất bại nếu thiếu CTA lời đọc, chữ hiển thị hoặc cue SRT tương ứng.
 
-## 4. QA SRT — kiểm tra phụ đề
+## 4. QA SRT — phụ đề rời, không chèn vào MP4
+
+- Áp dụng cho cả Shorts và video dài. Xuất MP4 không có phụ đề lời bình chèn cứng và không nhúng track phụ đề. Không cần hiển thị từng câu thoại trên hình. Giữ CTA đăng ký kênh bằng chữ và giọng Hải Đăng theo mục 3. Tiêu đề, tên nhân vật và nhãn đồ họa vẫn được phép.
+- Xuất tệp SRT riêng cùng ID, bao gồm cả CTA. Tải SRT lên YouTube dưới dạng phụ đề tiếng Việt có thể bật/tắt khi được hỗ trợ. Khi xem không bật phụ đề, việc không thấy chữ lời bình là đúng yêu cầu.
+- QA bản cuối: kiểm tra MP4 bằng ffprobe để phát hiện track phụ đề, xem hình với phụ đề tắt để phát hiện chữ lời bình chèn cứng. Nếu có, xuất lại MP4 sạch trước khi PASS. Sau đó nạp SRT rời để kiểm tra đồng bộ. Ghi kết quả vào báo cáo QA.
 
 - Đối chiếu toàn bộ với audio xuất cuối cùng, không lấy bản kịch bản nháp thay cho transcript thực tế.
 - UTF-8, tiếng Việt có dấu; tên riêng, môn phái và tuyệt kỹ được viết thống nhất.
@@ -182,7 +186,7 @@ Chủ kênh đã duyệt đăng công khai ngay từng video đạt QA của Mat
 
 1. Đọc checkpoint, đối chiếu video đã có trên kênh và công việc đang chạy. Tiếp tục từ ID chưa hoàn thành đầu tiên. Nếu repo chưa có công cụ sản xuất, xây và chạy quy trình CPU cho VL-0001 ngay, sau đó nhân rộng cho toàn bộ 720 ID. Không đợi viết xong 720 kịch bản hay xây xong thư viện chuyển động.
 2. Với từng ID, kiểm chứng nguồn, viết lời bình có luận điểm và ví dụ riêng, tạo hình minh họa, thu TTS Hải Đăng, phối nhạc/SFX, chèn CTA đăng ký, dựng MP4, đồng bộ SRT, tạo JPG, SEO JSON và báo cáo theo mục 2–7.2. Kiểm tra trùng nội dung thực chất với video trước. Sửa và kiểm tra lại phần lỗi. Không bỏ QA để chạy số lượng.
-3. Sau QA_PASS, đăng ngay bằng tài khoản có quyền trên đúng kênh đã đối chiếu tên và channel ID. Dùng đúng metadata, phụ đề, thumbnail theo khả năng từng định dạng. Ghi rõ phần nào nền tảng chưa áp dụng được. Không công khai lên kênh khác, không ghi token hoặc thông tin đăng nhập vào repo, không tự phát sinh chi phí.
+3. Sau QA_PASS, đăng ngay bằng tài khoản có quyền trên đúng kênh đã đối chiếu tên và channel ID. Dùng đúng metadata, phụ đề SRT rời, thumbnail theo khả năng từng định dạng. Ghi rõ phần nào nền tảng chưa áp dụng được. Không công khai lên kênh khác, không ghi token hoặc thông tin đăng nhập vào repo, không tự phát sinh chi phí.
 4. Trước khi upload, khóa ID và đối chiếu nhật ký để tránh đăng trùng. Ghi video ID ngay khi nhận được. Nếu mất kết nối, đối chiếu bản đã tải trước khi thử lại. Chỉ ghi PUBLISHED sau khi xác minh đúng kênh, YouTube đã xử lý xong và video thực sự công khai. Lưu URL, thời điểm đăng thật, bằng chứng và ID Matrix.
 5. Thiếu quyền, chưa xác định đúng kênh hoặc hết hạn mức thì giữ hàng đợi QA_PASS, ghi lý do, tiếp tục sản xuất phần độc lập và nối lại khi đủ điều kiện. Nếu thiếu giọng chuẩn thì tiếp tục phần nghiên cứu, kịch bản và minh họa, không thay giọng. Không bỏ qua các ID bị HOLD. Báo sớm lỗi cần chủ kênh xử lý.
 6. Ghi checkpoint sau từng ID. Đồng bộ trạng thái Excel/CSV và manifest theo lô. Commit và push dữ liệu bàn giao, kiểm tra lại trên GitHub. Trạng thái sản xuất dùng PLANNED, SCRIPTED, RENDERED, QA_PASS, PUBLISHED, HOLD. Không dùng SCHEDULED cho lượt mới.

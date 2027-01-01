@@ -1,0 +1,250 @@
+{
+ "id": "THU-CO-TUONG-30S",
+ "tep": "THU-CO-TUONG-30S.mp4",
+ "sha256": "709bddb1320f8024a83bf29a9ff1395b7495895d3d78e1d0c9a6b9faf0643168",
+ "byte": 34210612,
+ "may_do": [
+  {
+   "ten": "khung hình",
+   "dat": true,
+   "do_duoc": "1080x1920",
+   "yeu_cau": "1080x1920"
+  },
+  {
+   "ten": "số khung mỗi giây",
+   "dat": true,
+   "do_duoc": "30/1",
+   "yeu_cau": "30/1"
+  },
+  {
+   "ten": "mã hóa",
+   "dat": true,
+   "do_duoc": "h264 yuv420p bt709",
+   "yeu_cau": "h264 yuv420p bt709"
+  },
+  {
+   "ten": "độ dài",
+   "dat": true,
+   "do_duoc": 30.0,
+   "yeu_cau": 30
+  },
+  {
+   "ten": "có tiếng",
+   "dat": true,
+   "do_duoc": "aac 48000",
+   "yeu_cau": "aac"
+  },
+  {
+   "ten": "không nhúng phụ đề",
+   "dat": true,
+   "do_duoc": 0,
+   "yeu_cau": 0
+  },
+  {
+   "ten": "đủ số khung",
+   "dat": true,
+   "do_duoc": 900,
+   "yeu_cau": 900
+  },
+  {
+   "ten": "đứng hình dài nhất",
+   "dat": true,
+   "do_duoc": "0 khung",
+   "yeu_cau": "< 12 khung"
+  },
+  {
+   "ten": "khung đen",
+   "dat": true,
+   "do_duoc": 0,
+   "yeu_cau": 0
+  },
+  {
+   "ten": "khung cháy trắng",
+   "dat": true,
+   "do_duoc": 0,
+   "yeu_cau": 0
+  },
+  {
+   "ten": "chuyển động thật trong hình, đã trừ phóng lia ảnh",
+   "dat": true,
+   "do_duoc": "22.2% diện tích; 0 giây không có",
+   "yeu_cau": "≥ 4%, không quá 8% số giây tĩnh"
+  },
+  {
+   "ten": "soát khớp và máy quay trước khi vẽ",
+   "dat": true,
+   "do_duoc": "0 lỗi trên 900 khung",
+   "yeu_cau": 0
+  },
+  {
+   "ten": "góc máy nào cũng có người hoặc vật cử động",
+   "dat": true,
+   "do_duoc": "thấp nhất 1.11 m/giây",
+   "yeu_cau": "≥ 0,10"
+  },
+  {
+   "ten": "nhân vật nói thì miệng nhép",
+   "dat": true,
+   "do_duoc": {
+    "r1": 2.68,
+    "t1": 3.2,
+    "r2": 4.09,
+    "t2": 4.79,
+    "r3": 4.28
+   },
+   "yeu_cau": "≥ 1 lần đổi mỗi giây"
+  },
+  {
+   "ten": "âm lượng",
+   "dat": true,
+   "do_duoc": -14.04,
+   "yeu_cau": "-14 ±0,6 LUFS"
+  },
+  {
+   "ten": "đỉnh thật",
+   "dat": true,
+   "do_duoc": -1.5,
+   "yeu_cau": "≤ -1 dBTP"
+  },
+  {
+   "ten": "lời hơn nhạc",
+   "dat": true,
+   "do_duoc": 12.8,
+   "yeu_cau": "≥ 12 dB"
+  },
+  {
+   "ten": "lời hơn cả nhạc lẫn tiếng động",
+   "dat": true,
+   "do_duoc": 10.5,
+   "yeu_cau": "≥ 6 dB"
+  },
+  {
+   "ten": "đủ ba lớp tiếng",
+   "dat": true,
+   "do_duoc": {
+    "voice": 10,
+    "sfx": 40,
+    "music": 4
+   },
+   "yeu_cau": "giọng, tiếng động, nhạc"
+  },
+  {
+   "ten": "tệp âm thanh đúng checksum",
+   "dat": true,
+   "do_duoc": 54,
+   "yeu_cau": "khớp hết"
+  },
+  {
+   "ten": "giọng MC Bi đạt khóa",
+   "dat": true,
+   "do_duoc": 5,
+   "yeu_cau": "mọi câu"
+  },
+  {
+   "ten": "giọng nhân vật đúng chữ",
+   "dat": true,
+   "do_duoc": {
+    "r1": 0.0,
+    "t1": 0.07,
+    "r2": 0.08,
+    "t2": 0.07,
+    "r3": 0.06
+   },
+   "yeu_cau": "sai ≤ 20%"
+  },
+  {
+   "ten": "máy nghe lại bản trộn cuối",
+   "dat": true,
+   "do_duoc": {
+    "m1": 0.2,
+    "m2": 0.08,
+    "r1": 0.24,
+    "t1": 0.0,
+    "r2": 0.08,
+    "m3": 0.0,
+    "t2": 0.13,
+    "m4": 0.19,
+    "r3": 0.0,
+    "m5": 0.0
+   },
+   "yeu_cau": "sai trung bình ≤ 15%, không câu nào quá 30%"
+  },
+  {
+   "ten": "phụ đề trùng từng chữ với lời",
+   "dat": true,
+   "do_duoc": "14 cue",
+   "yeu_cau": "trùng"
+  },
+  {
+   "ten": "phụ đề không chồng, không tràn",
+   "dat": true,
+   "do_duoc": [
+    0.98,
+    29.08
+   ],
+   "yeu_cau": "đúng thứ tự"
+  },
+  {
+   "ten": "CTA bằng giọng MC ở 3–6 giây cuối",
+   "dat": true,
+   "do_duoc": "bắt đầu còn 3.3 giây",
+   "yeu_cau": "≤ 6 giây"
+  },
+  {
+   "ten": "CTA bằng chữ trên hình",
+   "dat": true,
+   "do_duoc": "có",
+   "yeu_cau": "có"
+  }
+ ],
+ "dat_may": 27,
+ "tong_may": 27,
+ "chuyen_dong": {
+  "tep": "THU-CO-TUONG-30S.mp4",
+  "giay": 30.0,
+  "dien_tich_cu_dong_trung_binh": 0.2221,
+  "dien_tich_cu_dong_trung_vi": 0.2016,
+  "tung_giay": [
+   0.2514,
+   0.1663,
+   0.0619,
+   0.0817,
+   0.0861,
+   0.1938,
+   0.324,
+   0.2957,
+   0.2587,
+   0.4113,
+   0.2528,
+   0.2971,
+   0.3623,
+   0.2635,
+   0.3469,
+   0.3355,
+   0.3036,
+   0.3509,
+   0.4653,
+   0.1062,
+   0.0862,
+   0.4028,
+   0.1732,
+   0.2434,
+   0.1903,
+   0.1525,
+   0.1341,
+   0.0954,
+   0.0525,
+   0.0505
+  ],
+  "giay_khong_co_cu_dong_that": [],
+  "chuoi_tinh_dai_nhat": 0,
+  "so_cu_cat": 14,
+  "dat": true
+ },
+ "mc_identity": "MC_BI",
+ "music_present": true,
+ "sfx_present": true,
+ "integrated_lufs": -14.04,
+ "true_peak_dbtp": -1.5,
+ "diem_xem": "CHƯA CHẤM: điểm do người xem chấm, xem qa-xem.json"
+}

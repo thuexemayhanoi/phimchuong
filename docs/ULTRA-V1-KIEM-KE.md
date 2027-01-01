@@ -16,8 +16,8 @@ Bản tạm. Không tìm thấy bản gốc "ULTRA STUDIO V1" với 20 giai đo�
 | 10 | Thời gian biểu | XONG | Mốc viết theo từng tiếng nói, đổi giọng thì hình chạy theo. Sai mốc, chồng lời, góc máy quá ngắn là báo lỗi trước khi quay. | — |
 | 11 | Giọng đọc | XONG | MC Bi đã khóa và 25 giọng vai, chạy offline. Câu MC không đạt khóa thì dừng, không tự đổi giọng. Clip: 10/10 câu đạt. | — |
 | 12 | Nhép miệng | XONG | Khẩu hình đo từ tiếng thật, từng tiếng một. Clip: 5/5 câu thoại có nhép, lúc im thì miệng khép. | Nhân vật có ria che miệng thì thấy qua đầu và ria rung. |
-| 13 | Nhạc, tiếng động, trộn | XONG | Ba bus riêng, nhạc tự né lời. Clip: -14,0 LUFS, đỉnh -1,5 dBTP, lời hơn nhạc từ 12,8 dB. Máy nghe lại bản trộn cuối sai 9,2% chữ. | Chưa có người nghe chấm. 255 tiếng và nhạc của kho cũng chưa có người nghe. |
-| 14 | Quay bằng CPU | XONG | Không card đồ họa, không API. Nối tiếp được, chia máy được (--phan), quay lại riêng một đoạn (--lai), Chrome chết thì tự mở lại. | Chậm: đo thật 2,6 giây một khung 1080×1920 trên máy 2 nhân. Xem mục xung đột số 1. |
+| 13 | Nhạc, tiếng động, trộn | XONG | Ba bus riêng, nhạc tự né lời. Clip: -14,0 LUFS, đỉnh -1,5 dBTP, lời hơn nhạc từ 12,8 dB. Máy nghe lại bản trộn cuối sai 9,2% chữ; nhờ bước này mà ba câu khó nghe đã được viết lại. | Chưa có người nghe chấm. 255 tiếng và nhạc của kho cũng chưa có người nghe. |
+| 14 | Quay bằng CPU | XONG | Không card đồ họa, không API. Nối tiếp được, chia máy được (--phan), quay lại riêng một đoạn (--lai), Chrome chết thì tự mở lại. | Chậm: đo thật 2,5 giây một khung 1080×1920 trên máy 2 nhân. Xem mục xung đột số 1. |
 | 15 | Ghép MP4, phụ đề rời | XONG | H.264 1080×1920 30 fps bt709, không chèn và không nhúng phụ đề; SRT trùng từng chữ với lời. | — |
 | 16 | Xác minh chuyển động thật | XONG | do_dong.py trừ hết phép phóng, lia, nghiêng rồi đo phần còn lại. Tự kiểm: 12 video giả làm từ ảnh tĩnh đều bị đánh trượt (cao nhất 1,2%), phim thật 22%. | Không bắt được ảnh tĩnh tách nhiều lớp (2,5D); chỗ đó dựa vào soat.json đo tọa độ khớp. |
 | 17 | QA không tự sinh điểm | XONG | qa.py chỉ ghi số đo được, 27 mục. Phần hay, đẹp để trống cho người xem ở qa-xem.json. | Chủ kênh chưa chấm clip thử. |
@@ -29,7 +29,7 @@ Bản tạm. Không tìm thấy bản gốc "ULTRA STUDIO V1" với 20 giai đo�
 
 | Số | Việc | Đang là | V1 đòi | Đề xuất |
 |---|---|---|---|---|
-| 1 | Khối lượng so với CPU | Đo thật: 2,6 giây một khung ở 1080×1920. Một Short 168 giây là 5.040 khung, khoảng 3 giờ 40 phút trên máy 2 nhân. 150 Shorts khoảng 23 ngày chạy liên tục. 50 phim dài (10 phút trở lên, 18.000 khung) khoảng 27 ngày. | "CPU-first, không bắt buộc GPU" cho cả 200 tập | Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác. |
+| 1 | Khối lượng so với CPU | Đo thật: 2,5 giây một khung ở 1080×1920 (900 khung hết 37 phút, máy 2 nhân). Một Short 168 giây là 5.040 khung, khoảng 3 giờ rưỡi. 150 Shorts khoảng 22 ngày chạy liên tục. 50 phim dài từ 10 phút, mỗi phim 18.000 khung, khoảng 26 ngày. | "CPU-first, không bắt buộc GPU" cho cả 200 tập | Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác. |
 | 2 | Minh họa tĩnh | AGENTS.md mục 7 cho phép "minh họa tĩnh có chủ ý kèm nhịp dựng phù hợp". | Cấm video một ảnh và zoom ảnh giả chuyển động. | Theo V1: bỏ câu cho phép ảnh tĩnh trong AGENTS.md. |
 | 3 | Điểm QA của kho | 1.046 món hình có điểm do AI xem ảnh tĩnh chấm. 205 tiếng giữ điểm có sẵn của kho Bi, nhiều món 10/10 mà chưa ai nghe. | Cấm điểm QA tự sinh. | Giữ điểm cũ nhưng ghi rõ ai chấm (đã làm ở trang Nghiệm thu). Điểm chính thức của từng tập chỉ lấy từ chủ kênh xem, nghe. |
 | 4 | Clip cờ tướng nằm ngoài Matrix | Matrix chỉ có S001–S150 dài 160–175 giây và L01–L50. Clip này 30 giây. | Không áp dụng | Coi là phim thử engine, không tính vào 200 tập. Muốn làm tiếp cờ người thì mở mã riêng, ví dụ C01. |

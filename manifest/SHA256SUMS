@@ -19,8 +19,8 @@ b589e54e258d3a3019ad95876a9b7b79e00436e200feb12cda18c7682fc05df4  cong-cu/vieneu
 b9a5da01f58472ab5eec44664a80a7e1f8e9a3db772fc99e66fd5be15395cc04  cong-cu/vieneu/scripts/requirements.lock
 8d68783823699240851115e6bd41d8b8b570deb638daad0349bacce34a0225d5  cong-cu/vieneu/scripts/textproc.py
 e10a433feb6ad879f4ad581e972bd4ea361c90bb92cebc4fb30e9120ca4b1fb3  cong-cu/vieneu/scripts/vieneu_tts.py
-36218dad0cb17a948bbaec1c309034c7ed18aaa90fa5457a5f29357e97b02302  docs/ULTRA-V1-KIEM-KE.md
-fdb8170c550abea655ad07724a95339e967df7d49d8b4779527fc39bcd86a7f5  docs/kiem-20-muc.json
+761f1ca33093ece5feac1582f127c05b3c7ebd06590399b798f0e21f5104e2ce  docs/ULTRA-V1-KIEM-KE.md
+9960e46dd91178826637dbc9800953e8178559e7971034fc3c753686bb84adc0  docs/kiem-20-muc.json
 6498b76fc5b0a33ba8d827dee9e6cee931b0190ad90fc5e564cb34b1954af5e1  kich-ban/L01.txt
 6cbf812862f3aee7581a9506b3dcdc74637fbeb3be919abbdf7c6882451eeaef  kich-ban/L02.txt
 c7e210b652e98f4de5f096ee20b3537f8c33561a8c969228e929a6cb342f5d81  kich-ban/L03.txt
@@ -224,7 +224,7 @@ a29befcdbde1d8767e9f26bc638cb20179a3eb3c601e9d5711c22728c239116e  kich-ban/S139.
 f84c3ba796d65bf4cf9b52a591a85bad933c5043d47206447887405bcdf37b0f  kich-ban/S150.txt
 b121745a8a3e15771cdc0d1a575c1dbf07e498011021105f9e197829fd5e5aaf  kich-ban/can-bo-sung.json
 44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  kich-ban/thieu.json
-af057e22d43ced7fc2abf4b904235018eee0a3ebfa438754fee0da5ecea0f1e2  matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx
+ee747d6c6cd29e1781cf6ce649a34b20b0fae2e6b3780fa368b356cf7aff44df  matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx
 03e6ffdb6a890f1eb224307e400c8ca9878fdee8d139bf89e094a43c77435e6c  matrix/du-lieu/am-hu.txt
 f523eaccdf9e08a22d4b724e87f06147ed9849494845afd7ca7bd75344c4ea49  matrix/du-lieu/bo-sung.txt
 1e0964a978555b59f0c2795e01dad19e823b4429a31fc77c92c60b91f54bc188  matrix/du-lieu/dd.txt
@@ -1996,6 +1996,17 @@ dc08743c3ce8518ee081cfec3541fe3aee1321277c684cf6295a3cd582a1b625  xuong/nghe.py
 fae3d434d2e3a6ccc3d71b597e98f431c1c9ff25ca4272256be372ba0a4ef1ca  xuong/quay.html
 b799b99773a2a37b649d31766a63826d2b59ee0d63700af2439e463a819dfd25  xuong/quay.mjs
 adc18474d629c11335a4b07cd09970bc5012b426dd7b3514e354129054bbaaff  xuong/soat.mjs
+2adfcf1ad0a4aafb7d8f6f5c3f55ea456949d852012ece52f115efbbed16852d  xuong/thu/co-nguoi-30s/README.md
+709bddb1320f8024a83bf29a9ff1395b7495895d3d78e1d0c9a6b9faf0643168  xuong/thu/co-nguoi-30s/ket-qua/THU-CO-TUONG-30S.mp4
+b572d9a8045dd4bccd4f657e10aa2f1130df48cc4df3815b9b0f924af809dca4  xuong/thu/co-nguoi-30s/ket-qua/THU-CO-TUONG-30S.srt
+d3d669b3202af8568f78037099c5dab0836498668ae05472a97ddd0c9c81a7ec  xuong/thu/co-nguoi-30s/ket-qua/am.json
+9ec69cdd835941cc9c2c3ecb78212f049146a934c12b8f9c3df301ea4172c92a  xuong/thu/co-nguoi-30s/ket-qua/giong.json
+772be7f46fccceef766c0d4c3a5116682a1e3c34288c5ec61cab83de0b88de2a  xuong/thu/co-nguoi-30s/ket-qua/khung-chieu-het.jpg
+133672938da5380b3f2c3e1c657e68c9fdd882422864dbc9eb8fda9b6d5e73bd  xuong/thu/co-nguoi-30s/ket-qua/nghe.json
+6d1d9f80ba34d13e3ba81a225581779fa87daa2dd5fb07da46acff1a107ed2cf  xuong/thu/co-nguoi-30s/ket-qua/qa-xem.json
+8b9177993af17e3d4386499abd9df9e43cd765de57499abd24ae661d884b85d9  xuong/thu/co-nguoi-30s/ket-qua/qa.json
+a25caaf61fc6037c0cf041ef72d229297dafda94ce392370b261df4d1d427e44  xuong/thu/co-nguoi-30s/ket-qua/soat.json
+2b447dcd7312d65bd712d2da8945713e8e3980d6d75c11ea3aeb9f22396d7ae3  xuong/thu/co-nguoi-30s/ket-qua/the-co.json
 e00885c233983f1dc146f82e54d33b9ecd22127cf00a115399b45f41345d8e12  xuong/thu/co-nguoi-30s/kich.json
 3710fd1bf61a3e809b4b2ae33eb74c69eb9798174125c1f277aa147e29f4b96d  xuong/trinh-duyet.mjs
 6f80392293210625dd2e98750d2955fec470c01c2a163ffab37dc680d5427219  xuong/tron.py

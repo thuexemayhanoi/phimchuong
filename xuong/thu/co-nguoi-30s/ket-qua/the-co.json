@@ -1,0 +1,53 @@
+{
+ "fen_dau": "2b1kab2/3Ra4/3N5/p1p4C1/6p1p/P1r3r2/9/9/2c1A1N2/5K3 b",
+ "quan_sau_nuoc_1": {
+  "den": 12,
+  "do": 6
+ },
+ "nuoc": [
+  {
+   "nuoc": "g5g2",
+   "quan": "r",
+   "bat": "N",
+   "soLuaChon": 32,
+   "chieu": false,
+   "conDo": 31,
+   "het": false,
+   "fen": "2b1kab2/3Ra4/3N5/p1p4C1/6p1p/P1r6/9/9/2c1A1r2/5K3 w"
+  },
+  {
+   "nuoc": "d9d10",
+   "quan": "R",
+   "bat": null,
+   "soLuaChon": 31,
+   "chieu": true,
+   "conDo": 1,
+   "het": false,
+   "fen": "2bRkab2/4a4/3N5/p1p4C1/6p1p/P1r6/9/9/2c1A1r2/5K3 b"
+  },
+  {
+   "nuoc": "e10d10",
+   "quan": "k",
+   "bat": "R",
+   "soLuaChon": 1,
+   "chieu": false,
+   "conDo": 28,
+   "het": false,
+   "fen": "2bk1ab2/4a4/3N5/p1p4C1/6p1p/P1r6/9/9/2c1A1r2/5K3 w"
+  },
+  {
+   "nuoc": "h7d7",
+   "quan": "C",
+   "bat": null,
+   "soLuaChon": 28,
+   "chieu": true,
+   "conDo": 0,
+   "het": true,
+   "fen": "2bk1ab2/4a4/3N5/p1pC5/6p1p/P1r6/9/9/2c1A1r2/5K3 b"
+  }
+ ],
+ "den_doa_chieu_het_sau_nuoc_1": [
+  "g2g1"
+ ],
+ "bo_kiem": "xuong/may/luat-co-tuong.js, perft 44/1920/79666 khớp bảng công bố"
+}

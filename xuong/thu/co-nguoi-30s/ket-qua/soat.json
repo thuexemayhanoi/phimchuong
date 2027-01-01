@@ -1,0 +1,148 @@
+{
+ "khung": 900,
+ "loi_trang": [],
+ "loi": [],
+ "goc": [
+  {
+   "t": 0,
+   "dai": 2.73,
+   "may_moi_giay": 0.493,
+   "khop_moi_giay": 1.362,
+   "vat_moi_giay": 1.92,
+   "mieng": 0
+  },
+  {
+   "t": 2.73,
+   "dai": 2.77,
+   "may_moi_giay": 1.234,
+   "khop_moi_giay": 1.437,
+   "vat_moi_giay": 0,
+   "mieng": 0
+  },
+  {
+   "t": 5.5,
+   "dai": 2.57,
+   "may_moi_giay": 0.294,
+   "khop_moi_giay": 1.316,
+   "vat_moi_giay": 0,
+   "mieng": 5.8
+  },
+  {
+   "t": 8.07,
+   "dai": 1.93,
+   "may_moi_giay": 0.276,
+   "khop_moi_giay": 1.911,
+   "vat_moi_giay": 0.059,
+   "mieng": 3.94
+  },
+  {
+   "t": 10,
+   "dai": 1.3,
+   "may_moi_giay": 0.546,
+   "khop_moi_giay": 1.64,
+   "vat_moi_giay": 0.873,
+   "mieng": 0
+  },
+  {
+   "t": 11.3,
+   "dai": 1.83,
+   "may_moi_giay": 0.384,
+   "khop_moi_giay": 1.11,
+   "vat_moi_giay": 0.146,
+   "mieng": 5.35
+  },
+  {
+   "t": 13.13,
+   "dai": 2.53,
+   "may_moi_giay": 1.364,
+   "khop_moi_giay": 0.979,
+   "vat_moi_giay": 2.269,
+   "mieng": 0
+  },
+  {
+   "t": 15.67,
+   "dai": 2.43,
+   "may_moi_giay": 0.311,
+   "khop_moi_giay": 1.764,
+   "vat_moi_giay": 0,
+   "mieng": 5.73
+  },
+  {
+   "t": 18.1,
+   "dai": 0.7,
+   "may_moi_giay": 4.584,
+   "khop_moi_giay": 1.188,
+   "vat_moi_giay": 3.511,
+   "mieng": 0
+  },
+  {
+   "t": 18.8,
+   "dai": 2.13,
+   "may_moi_giay": 0.377,
+   "khop_moi_giay": 2.31,
+   "vat_moi_giay": 0.468,
+   "mieng": 0
+  },
+  {
+   "t": 20.93,
+   "dai": 2.37,
+   "may_moi_giay": 1.179,
+   "khop_moi_giay": 4.093,
+   "vat_moi_giay": 4.377,
+   "mieng": 0
+  },
+  {
+   "t": 23.3,
+   "dai": 2.97,
+   "may_moi_giay": 0.351,
+   "khop_moi_giay": 1.266,
+   "vat_moi_giay": 2.269,
+   "mieng": 6.72
+  },
+  {
+   "t": 26.27,
+   "dai": 3.73,
+   "may_moi_giay": 0.218,
+   "khop_moi_giay": 1.273,
+   "vat_moi_giay": 0,
+   "mieng": 0
+  }
+ ],
+ "nhep": [
+  {
+   "id": "r1",
+   "ai": "rau",
+   "mo_nhat": 0.87,
+   "doi_moi_giay": 2.68,
+   "luc_im": 0
+  },
+  {
+   "id": "t1",
+   "ai": "teo",
+   "mo_nhat": 0.73,
+   "doi_moi_giay": 3.2,
+   "luc_im": 0
+  },
+  {
+   "id": "r2",
+   "ai": "rau",
+   "mo_nhat": 0.86,
+   "doi_moi_giay": 4.09,
+   "luc_im": 0
+  },
+  {
+   "id": "t2",
+   "ai": "teo",
+   "mo_nhat": 0.93,
+   "doi_moi_giay": 4.79,
+   "luc_im": 0
+  },
+  {
+   "id": "r3",
+   "ai": "rau",
+   "mo_nhat": 0.99,
+   "doi_moi_giay": 4.28,
+   "luc_im": 0
+  }
+ ]
+}

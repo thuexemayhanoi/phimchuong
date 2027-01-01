@@ -1,4 +1,4 @@
-{"ghi_chu": "Bảng giọng ĐỀ XUẤT cho nhân vật Làng Chưởng, chưa được chủ kênh nghe duyệt. Người kể vẫn là giọng MC Bi. giong: mã trong giong.json. sach: true là bỏ hiệu ứng riêng của vai cũ (bộ đàm, vỏ máy). cao: cộng thêm nửa cung. nhanh: nhân thêm tốc độ.", "vai": {
+{"ghi_chu": "Bảng giọng cho nhân vật Làng Chưởng. Chủ kênh cho dùng trong video ngày 01/01/2027. Người kể vẫn là giọng MC Bi. giong: mã trong giong.json. sach: true là bỏ hiệu ứng riêng của vai cũ (bộ đàm, vỏ máy). cao: cộng thêm nửa cung. nhanh: nhân thêm tốc độ.", "vai": {
 "Tèo": {"ma": "NV001", "giong": "016", "cam": "lo lắng", "cau": "Tránh ra, tránh ra! Tôi không biết nó bay đi đâu!"},
 "Râu Cong": {"ma": "NV002", "giong": "003", "cam": "bình tĩnh", "cau": "Ta không trốn nợ. Ta đang bế quan ở chỗ khác."},
 "Bà Bán Cá": {"ma": "NV003", "giong": "015", "cam": "căng thẳng", "cau": "Mua thì mua. Không mua, tôi tung chưởng!"},
@@ -24,4 +24,5 @@
 "Ông Thủ Từ": {"ma": "NV045", "giong": "008", "cam": "bình tĩnh", "cau": "Trống điểm giờ trưa. Cả làng đi ngủ!"},
 "Bà Thầy Bói": {"ma": "NV024", "giong": "021", "cam": "bình tĩnh", "sach": true, "cau": "Hôm nay cậu gặp họa. Khoan, tôi cầm ngược quẻ."},
 "Tổ Sư": {"ma": "NV127", "giong": "020", "cam": "đe dọa", "cau": "Ta hiện về vì một việc hệ trọng. Có bánh rán không?"},
-"Gà": {"ma": "SV001", "giong": "Adam bựa", "cam": "giận dữ", "cao": 2.5, "cau": "Ò ó o! Ai bảo ba giờ sáng là sớm?"}}}
+"Gà": {"ma": "SV001", "giong": "Adam bựa", "cam": "giận dữ", "cao": 2.5, "cau": "Ò ó o! Ai bảo ba giờ sáng là sớm?"},
+"Bà Vịt": {"ma": "NV066", "giong": "Mỹ Duyên", "cam": "căng thẳng", "cao": -0.8, "cau": "Trứng của tôi, sao nó lại gáy?"}}}

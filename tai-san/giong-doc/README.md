@@ -21,7 +21,7 @@ Cần `ffmpeg` có bộ lọc rubberband. Cảm xúc: bình tĩnh, căng thẳng
 
 ## Bảng giọng
 
-Cột "Vai trong làng" là **đề xuất, chưa được chủ kênh nghe duyệt**. Đổi vai thì sửa [vai.json](vai.json). Gà dùng giọng gốc Adam bựa, cao thêm 2,5 nửa cung.
+Chủ kênh cho dùng bảng này trong video ngày 01/01/2027. Đổi vai thì sửa [vai.json](vai.json). Hai vai dùng thẳng giọng gốc: Gà là Adam bựa cao thêm 2,5 nửa cung, Bà Vịt là Mỹ Duyên thấp hơn 0,8 nửa cung.
 
 | Mã | Vai trong làng | Vai cũ ở xalo2097 | Giọng gốc | Giới, miền | Cảm xúc đang chọn | QA cũ |
 |---|---|---|---|---|---|---:|

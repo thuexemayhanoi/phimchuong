@@ -19,7 +19,7 @@ python3 cong-cu/soat-kich-ban.py            # soát tất cả, ghi kich-ban/thi
 python3 cong-cu/soat-kich-ban.py S033 L01   # soát vài bài
 ```
 
-`python3 cong-cu/bo-sung.py` đếm những món lời kể có nhắc mà kho chưa có (danh sách chọn tay ở `matrix/du-lieu/bo-sung.txt`), ghi `can-bo-sung.json`.
+`python3 cong-cu/bo-sung.py` đếm những món lời kể có nhắc mà kho chưa có (danh sách chọn tay ở `matrix/du-lieu/bo-sung.txt`), ghi `can-bo-sung.json` kèm mã, điểm và trạng thái; món đã có trong kho thì là `QA_PASS`.
 
 Thời lượng do máy ước tính từ tốc độ đọc đo trên 100 Shorts của Bi, chưa phải thời lượng giọng thật.
 

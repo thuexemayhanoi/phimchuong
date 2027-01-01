@@ -1,7 +1,7 @@
 [
  {
   "nhom": "Con vật",
-  "ten": "Lợn biết đi, biết bay",
+  "ten": "Lợn biết đi và biết bay",
   "so": 27,
   "dot": 1,
   "video": [
@@ -33,7 +33,10 @@
    "S130",
    "S131"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV005",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -64,7 +67,10 @@
    "S125",
    "S144"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV006",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -93,7 +99,10 @@
    "S135",
    "S143"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV007",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
@@ -121,7 +130,10 @@
    "S065",
    "S091"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC047",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
@@ -148,7 +160,10 @@
    "S125",
    "S149"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC048",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -175,7 +190,10 @@
    "S143",
    "S149"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV008",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -202,7 +220,10 @@
    "S107",
    "S135"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV009",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -226,7 +247,10 @@
    "S126",
    "S133"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO433",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -249,7 +273,10 @@
    "S098",
    "S125"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV010",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -272,7 +299,10 @@
    "S148",
    "S150"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO434",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -294,7 +324,10 @@
    "S079",
    "S080"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO435",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -316,7 +349,10 @@
    "S053",
    "S138"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO436",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
@@ -336,11 +372,14 @@
    "S136",
    "S141"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC049",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
-  "ten": "Kẹo que, kẹo bột",
+  "ten": "Kẹo que và kẹo bột",
   "so": 11,
   "dot": 1,
   "video": [
@@ -356,7 +395,10 @@
    "S112",
    "S125"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO437",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -376,7 +418,10 @@
    "S141",
    "S145"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO438",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -396,7 +441,10 @@
    "S145",
    "S148"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO439",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -415,11 +463,14 @@
    "S073",
    "S103"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO440",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
-  "ten": "Vườn rau, giàn mướp",
+  "ten": "Vườn rau và giàn mướp",
   "so": 10,
   "dot": 1,
   "video": [
@@ -434,7 +485,10 @@
    "S113",
    "S141"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC050",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -452,7 +506,10 @@
    "S110",
    "S141"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV011",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -470,7 +527,10 @@
    "S001",
    "S143"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO441",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -487,7 +547,10 @@
    "S129",
    "S135"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO442",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -504,7 +567,10 @@
    "S054",
    "S098"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO443",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -521,7 +587,10 @@
    "S119",
    "S123"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO444",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -535,7 +604,10 @@
    "S067",
    "S081"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO445",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -545,7 +617,10 @@
   "video": [
    "S049"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV012",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -555,7 +630,10 @@
   "video": [
    "S012"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO446",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Nhân vật",
@@ -565,7 +643,10 @@
   "video": [
    "S012"
   ],
-  "ta": "Hai tên trộm vườn chuối, một gầy một béo, khăn che mũi"
+  "ta": "Hai tên trộm vườn chuối, một gầy một béo, khăn che mũi",
+  "ma": "NV128",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -575,7 +656,10 @@
   "video": [
    "S013"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO447",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Nhân vật",
@@ -585,7 +669,10 @@
   "video": [
    "L07"
   ],
-  "ta": "Một nhóm 14 người, mỗi người một kiểu mũ và màu đai"
+  "ta": "Một nhóm 14 người, mỗi người một kiểu mũ và màu đai",
+  "ma": "DD011",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Nhân vật",
@@ -595,7 +682,10 @@
   "video": [
    "L24"
   ],
-  "ta": "Ông cụ làng biển, da nâu, râu bạc, áo vá lưới"
+  "ta": "Ông cụ làng biển, da nâu, râu bạc, áo vá lưới",
+  "ma": "NV129",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -605,7 +695,10 @@
   "video": [
    "S053"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO448",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -621,7 +714,10 @@
    "S091",
    "S136"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO449",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -637,7 +733,10 @@
    "S066",
    "S079"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO450",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -653,7 +752,10 @@
    "S054",
    "S131"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV013",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -669,7 +771,10 @@
    "S074",
    "S114"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV014",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -685,7 +790,10 @@
    "S115",
    "S117"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO451",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -701,7 +809,10 @@
    "S062",
    "S079"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO452",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -717,7 +828,10 @@
    "S026",
    "S097"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO453",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -732,7 +846,10 @@
    "S105",
    "S115"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV015",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -747,7 +864,10 @@
    "S095",
    "S145"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV016",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -762,7 +882,10 @@
    "S036",
    "S065"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV017",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -777,7 +900,10 @@
    "S092",
    "S118"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO454",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -792,7 +918,10 @@
    "S080",
    "S130"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO455",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -806,7 +935,10 @@
    "S120",
    "S148"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO456",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -820,7 +952,10 @@
    "L50",
    "S148"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV018",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -834,7 +969,10 @@
    "S023",
    "S100"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO457",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
@@ -848,7 +986,10 @@
    "S134",
    "S143"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC051",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -862,7 +1003,10 @@
    "S114",
    "S133"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV019",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -876,7 +1020,10 @@
    "S034",
    "S094"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV020",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -890,11 +1037,14 @@
    "S110",
    "S128"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV021",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
-  "ten": "Trong chuồng gà, chuồng trâu",
+  "ten": "Trong chuồng gà và chuồng trâu",
   "so": 5,
   "dot": 2,
   "video": [
@@ -904,7 +1054,10 @@
    "S079",
    "S125"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC052",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -918,7 +1071,10 @@
    "S092",
    "S127"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO458",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -932,7 +1088,10 @@
    "L25",
    "S033"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO459",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
@@ -946,7 +1105,10 @@
    "S053",
    "S137"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC053",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -960,7 +1122,10 @@
    "S012",
    "S145"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV022",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -973,7 +1138,10 @@
    "S026",
    "S106"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV023",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -986,7 +1154,10 @@
    "S040",
    "S130"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO460",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -999,7 +1170,10 @@
    "L33",
    "S128"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO461",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1012,7 +1186,10 @@
    "L39",
    "S068"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO462",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1025,7 +1202,10 @@
    "L37",
    "L42"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV024",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1037,7 +1217,10 @@
    "L39",
    "S020"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO463",
+  "diem": 7.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1049,7 +1232,10 @@
    "L34",
    "L37"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO464",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1061,7 +1247,10 @@
    "S086",
    "S143"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV025",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1073,7 +1262,10 @@
    "S041",
    "S050"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO465",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1085,7 +1277,10 @@
    "L30",
    "L34"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO466",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1097,7 +1292,10 @@
    "L50",
    "S119"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV026",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1109,7 +1307,10 @@
    "S049",
    "S062"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV027",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1121,7 +1322,10 @@
    "L49",
    "S134"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO467",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1132,7 +1336,10 @@
    "L47",
    "S038"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO468",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1143,7 +1350,10 @@
    "L37",
    "S133"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO469",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1154,7 +1364,10 @@
    "L19",
    "S039"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO470",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Bối cảnh",
@@ -1165,7 +1378,10 @@
    "L31",
    "S058"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "BC054",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1176,7 +1392,10 @@
    "L34",
    "L48"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO471",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1187,7 +1406,10 @@
    "L11",
    "L25"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO472",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1198,7 +1420,10 @@
    "S025",
    "S045"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV028",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1209,7 +1434,10 @@
    "L25",
    "S088"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV029",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1220,7 +1448,10 @@
    "S002",
    "S141"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO473",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1231,7 +1462,10 @@
    "L42",
    "S131"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO474",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Nhân vật",
@@ -1241,17 +1475,23 @@
   "video": [
    "L48"
   ],
-  "ta": "Bà cụ lưng còng chống gậy, hạ Ông Đô Vật bằng một câu"
+  "ta": "Bà cụ lưng còng chống gậy, hạ Ông Đô Vật bằng một câu",
+  "ma": "NV130",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
-  "ten": "Bát sành vỡ, ghép liền bông hoa",
+  "ten": "Bát sành ghép liền bông hoa",
   "so": 1,
   "dot": 3,
   "video": [
    "L48"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO475",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Hiệu ứng",
@@ -1261,7 +1501,10 @@
   "video": [
    "S105"
   ],
-  "ta": "Cây đa co rễ, nhấc gốc, chạy"
+  "ta": "Cây đa co rễ, nhấc gốc, chạy",
+  "ma": "HU240",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1271,7 +1514,10 @@
   "video": [
    "S134"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO476",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1281,7 +1527,10 @@
   "video": [
    "S135"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO477",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Nhân vật",
@@ -1291,7 +1540,10 @@
   "video": [
    "L48"
   ],
-  "ta": "Hai anh em một trăm năm trước, áo nâu cũ, dùng cho cảnh hồi tưởng"
+  "ta": "Hai anh em một trăm năm trước, áo nâu cũ, dùng cho cảnh hồi tưởng",
+  "ma": "NV131",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Nhân vật",
@@ -1301,7 +1553,10 @@
   "video": [
    "S056"
   ],
-  "ta": "Ba người da xanh mắt to ngồi trong đĩa bay tròn"
+  "ta": "Ba người da xanh mắt to ngồi trong đĩa bay tròn",
+  "ma": "NV132",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1311,7 +1566,10 @@
   "video": [
    "S126"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO478",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Hiệu ứng",
@@ -1321,7 +1579,10 @@
   "video": [
    "L44"
   ],
-  "ta": "Ba trăm mảnh gương, mỗi mảnh lơ lửng trước mặt một người"
+  "ta": "Ba trăm mảnh gương, mỗi mảnh lơ lửng trước mặt một người",
+  "ma": "HU241",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1331,7 +1592,10 @@
   "video": [
    "S148"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO479",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1341,7 +1605,10 @@
   "video": [
    "S131"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV030",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Con vật",
@@ -1351,7 +1618,10 @@
   "video": [
    "S038"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "SV031",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Hiệu ứng",
@@ -1361,7 +1631,10 @@
   "video": [
    "L50"
   ],
-  "ta": "Cả con sông dựng trên đầu làng, trong như kính, cá bơi bên trong"
+  "ta": "Cả con sông dựng trên đầu làng, trong như kính, cá bơi bên trong",
+  "ma": "HU242",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Đồ vật",
@@ -1371,7 +1644,10 @@
   "video": [
    "S084"
   ],
-  "ta": ""
+  "ta": "",
+  "ma": "DO480",
+  "diem": 8.5,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Hiệu ứng",
@@ -1381,7 +1657,10 @@
   "video": [
    "L43"
   ],
-  "ta": "Mây đen tròn đi theo đám đông"
+  "ta": "Mây đen tròn đi theo đám đông",
+  "ma": "HU243",
+  "diem": 9.0,
+  "trang_thai": "QA_PASS"
  },
  {
   "nhom": "Động tác",
@@ -1391,6 +1670,9 @@
   "video": [
    "L50"
   ],
-  "ta": "Tư thế giơ hai tay giữ, run nhẹ, nón nghiêng"
+  "ta": "Tư thế giơ hai tay giữ, run nhẹ, nón nghiêng",
+  "ma": "DT067",
+  "diem": 8.0,
+  "trang_thai": "QA_PASS"
  }
 ]

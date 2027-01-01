@@ -2384,6 +2384,76 @@
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
 },
 {
+"ma": "NV128",
+"nhom": "Nhân vật",
+"con": "Khách",
+"ten": "Hai Trộm",
+"nguon": "Dựng mới",
+"video": [
+"S012"
+],
+"mo": "Hai tên trộm vườn chuối, một gầy một béo, khăn che mũi, vác bao và ôm nải chuối",
+"tep": "tai-san/anh-mau/NV128.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "NV129",
+"nhom": "Nhân vật",
+"con": "Dân làng",
+"ten": "Ông Cụ Biển",
+"nguon": "Dựng mới",
+"video": [
+"L24"
+],
+"mo": "Ông cụ làng biển, da nâu, râu bạc, áo vá lưới, tay chèo tay xách cá",
+"tep": "tai-san/anh-mau/NV129.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "NV130",
+"nhom": "Nhân vật",
+"con": "Dân làng",
+"ten": "Bà Cụ Làng Bên",
+"nguon": "Dựng mới",
+"video": [
+"L48"
+],
+"mo": "Bà cụ chống gậy, áo tím làng bên, hạ Ông Đô Vật bằng một câu",
+"tep": "tai-san/anh-mau/NV130.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "NV131",
+"nhom": "Nhân vật",
+"con": "Khách",
+"ten": "Hai Anh Em Bát Mắm",
+"nguon": "Dựng mới",
+"video": [
+"L48"
+],
+"mo": "Hai anh em một trăm năm trước, áo nâu vá, giằng nhau bát mắm; dùng cho cảnh hồi tưởng",
+"tep": "tai-san/anh-mau/NV131.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "NV132",
+"nhom": "Nhân vật",
+"con": "Khách",
+"ten": "Khách đĩa bay",
+"nguon": "Dựng mới",
+"video": [
+"S056"
+],
+"mo": "Ba người da xanh có râu anten ngồi trong đĩa bay tròn nắp kính",
+"tep": "tai-san/anh-mau/NV132.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
 "ma": "SV001",
 "nhom": "Con vật",
 "con": "Con vật có vai",
@@ -2482,6 +2552,544 @@
 "tep": "tai-san/anh-mau/SV004.webp",
 "diem": 9.0,
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV005",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Lợn biết đi và biết bay",
+"nguon": "Dựng mới",
+"video": [
+"L02",
+"L05",
+"L13",
+"L18",
+"L21",
+"L24",
+"L25",
+"L26",
+"L27",
+"L29",
+"L30",
+"L35",
+"L38",
+"L42",
+"L43",
+"S028",
+"S032",
+"S044",
+"S046",
+"S050",
+"S052",
+"S056",
+"S073",
+"S089",
+"S118",
+"S130",
+"S131"
+],
+"tep": "tai-san/anh-mau/SV005.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh",
+"mo": "Lợn hồng, tai to quạt được như cánh để bay"
+},
+{
+"ma": "SV006",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Chó làng",
+"nguon": "Dựng mới",
+"video": [
+"L05",
+"L08",
+"L17",
+"L21",
+"L28",
+"L30",
+"L43",
+"L45",
+"S003",
+"S013",
+"S023",
+"S028",
+"S034",
+"S036",
+"S060",
+"S062",
+"S066",
+"S105",
+"S113",
+"S118",
+"S125",
+"S144"
+],
+"tep": "tai-san/anh-mau/SV006.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV007",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Chim sẻ",
+"nguon": "Dựng mới",
+"video": [
+"L07",
+"L12",
+"L20",
+"L25",
+"L26",
+"L38",
+"S011",
+"S025",
+"S026",
+"S045",
+"S049",
+"S054",
+"S058",
+"S060",
+"S061",
+"S117",
+"S129",
+"S132",
+"S135",
+"S143"
+],
+"tep": "tai-san/anh-mau/SV007.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV008",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Chuột",
+"nguon": "Dựng mới",
+"video": [
+"L03",
+"L07",
+"L14",
+"L19",
+"L24",
+"L32",
+"L40",
+"L43",
+"L44",
+"L45",
+"L47",
+"S016",
+"S025",
+"S086",
+"S106",
+"S135",
+"S143",
+"S149"
+],
+"tep": "tai-san/anh-mau/SV008.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV009",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Vịt và vịt con",
+"nguon": "Dựng mới",
+"video": [
+"L01",
+"L10",
+"L18",
+"L26",
+"L35",
+"L36",
+"S001",
+"S002",
+"S006",
+"S013",
+"S047",
+"S054",
+"S066",
+"S082",
+"S085",
+"S096",
+"S107",
+"S135"
+],
+"tep": "tai-san/anh-mau/SV009.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh",
+"mo": "Một vịt mẹ và ba vịt con, tách riêng từng con khi diễn"
+},
+{
+"ma": "SV010",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Ruồi",
+"nguon": "Dựng mới",
+"video": [
+"L04",
+"L08",
+"L21",
+"L29",
+"L50",
+"S007",
+"S022",
+"S029",
+"S040",
+"S074",
+"S077",
+"S079",
+"S098",
+"S125"
+],
+"tep": "tai-san/anh-mau/SV010.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV011",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Nhện",
+"nguon": "Dựng mới",
+"video": [
+"L22",
+"L41",
+"L49",
+"S004",
+"S026",
+"S082",
+"S094",
+"S110",
+"S141"
+],
+"tep": "tai-san/anh-mau/SV011.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV012",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Chim mẹ và chim non",
+"nguon": "Dựng mới",
+"video": [
+"S049"
+],
+"tep": "tai-san/anh-mau/SV012.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh",
+"mo": "Chim mẹ và ba chim non trong tổ, tách riêng từng con khi diễn"
+},
+{
+"ma": "SV013",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Cò",
+"nguon": "Dựng mới",
+"video": [
+"L04",
+"L08",
+"L18",
+"L49",
+"S005",
+"S054",
+"S131"
+],
+"tep": "tai-san/anh-mau/SV013.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV014",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Dế",
+"nguon": "Dựng mới",
+"video": [
+"L01",
+"L08",
+"L19",
+"L24",
+"L42",
+"S074",
+"S114"
+],
+"tep": "tai-san/anh-mau/SV014.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV015",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Bò",
+"nguon": "Dựng mới",
+"video": [
+"L05",
+"L07",
+"L11",
+"L18",
+"S105",
+"S115"
+],
+"tep": "tai-san/anh-mau/SV015.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV016",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Diều hâu",
+"nguon": "Dựng mới",
+"video": [
+"L12",
+"L14",
+"L17",
+"L38",
+"S095",
+"S145"
+],
+"tep": "tai-san/anh-mau/SV016.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV017",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Ong và tổ ong",
+"nguon": "Dựng mới",
+"video": [
+"L03",
+"L12",
+"L19",
+"L43",
+"S036",
+"S065"
+],
+"tep": "tai-san/anh-mau/SV017.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh",
+"mo": "Tổ ong treo cành và ba con ong"
+},
+{
+"ma": "SV018",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Cua",
+"nguon": "Dựng mới",
+"video": [
+"L11",
+"L32",
+"L47",
+"L50",
+"S148"
+],
+"tep": "tai-san/anh-mau/SV018.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV019",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Hổ",
+"nguon": "Dựng mới",
+"video": [
+"L18",
+"L44",
+"S086",
+"S114",
+"S133"
+],
+"tep": "tai-san/anh-mau/SV019.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV020",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Muỗi",
+"nguon": "Dựng mới",
+"video": [
+"L42",
+"L50",
+"S008",
+"S034",
+"S094"
+],
+"tep": "tai-san/anh-mau/SV020.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV021",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Rắn",
+"nguon": "Dựng mới",
+"video": [
+"L15",
+"L38",
+"S032",
+"S110",
+"S128"
+],
+"tep": "tai-san/anh-mau/SV021.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV022",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Ốc sên",
+"nguon": "Dựng mới",
+"video": [
+"L05",
+"L44",
+"L49",
+"S012",
+"S145"
+],
+"tep": "tai-san/anh-mau/SV022.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV023",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Bướm",
+"nguon": "Dựng mới",
+"video": [
+"L44",
+"S012",
+"S026",
+"S106"
+],
+"tep": "tai-san/anh-mau/SV023.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV024",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Đom đóm",
+"nguon": "Dựng mới",
+"video": [
+"L04",
+"L25",
+"L37",
+"L42"
+],
+"tep": "tai-san/anh-mau/SV024.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV025",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Dơi",
+"nguon": "Dựng mới",
+"video": [
+"L27",
+"S086",
+"S143"
+],
+"tep": "tai-san/anh-mau/SV025.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV026",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Ngựa",
+"nguon": "Dựng mới",
+"video": [
+"L49",
+"L50",
+"S119"
+],
+"tep": "tai-san/anh-mau/SV026.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV027",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Quạ",
+"nguon": "Dựng mới",
+"video": [
+"L20",
+"S049",
+"S062"
+],
+"tep": "tai-san/anh-mau/SV027.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV028",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Sóc",
+"nguon": "Dựng mới",
+"video": [
+"S025",
+"S045"
+],
+"tep": "tai-san/anh-mau/SV028.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV029",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Thạch sùng",
+"nguon": "Dựng mới",
+"video": [
+"L25",
+"S088"
+],
+"tep": "tai-san/anh-mau/SV029.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV030",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Rùa",
+"nguon": "Dựng mới",
+"video": [
+"S131"
+],
+"tep": "tai-san/anh-mau/SV030.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "SV031",
+"nhom": "Con vật",
+"con": "Con vật quanh làng",
+"ten": "Rồng mực",
+"nguon": "Dựng mới",
+"video": [
+"S038"
+],
+"tep": "tai-san/anh-mau/SV031.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh",
+"mo": "Rồng vẽ bằng mực, thân đốt cử động được, nhỏ giọt mực"
 },
 {
 "ma": "DD001",
@@ -2794,6 +3402,20 @@
 "mo": "14 bóng mờ, mỗi phái một vị",
 "tep": "tai-san/anh-mau/DD010.webp",
 "diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DD011",
+"nhom": "Đám đông",
+"con": "Dàn nhiều người",
+"ten": "Mười bốn chưởng môn",
+"nguon": "Dựng mới",
+"video": [
+"L07"
+],
+"mo": "14 người đứng hai hàng, mỗi phái một kiểu mũ, một màu đai",
+"tep": "tai-san/anh-mau/DD011.webp",
+"diem": 8.5,
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
 },
 {
@@ -9185,6 +9807,835 @@
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
 },
 {
+"ma": "DO433",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Gậy chống",
+"nguon": "Dựng mới",
+"video": [
+"L07",
+"L09",
+"L10",
+"L11",
+"L13",
+"L22",
+"L35",
+"L37",
+"L43",
+"L48",
+"S004",
+"S071",
+"S089",
+"S126",
+"S133"
+],
+"tep": "tai-san/anh-mau/DO433.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO434",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Thớt gỗ",
+"nguon": "Dựng mới",
+"video": [
+"L01",
+"L07",
+"L12",
+"L13",
+"L27",
+"L31",
+"L37",
+"L50",
+"S007",
+"S096",
+"S111",
+"S112",
+"S148",
+"S150"
+],
+"tep": "tai-san/anh-mau/DO434.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO435",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Rau muống",
+"nguon": "Dựng mới",
+"video": [
+"L01",
+"L18",
+"L24",
+"L27",
+"L33",
+"L44",
+"L48",
+"S006",
+"S012",
+"S054",
+"S072",
+"S079",
+"S080"
+],
+"tep": "tai-san/anh-mau/DO435.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO436",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Thúng",
+"nguon": "Dựng mới",
+"video": [
+"L01",
+"L02",
+"L05",
+"L09",
+"L20",
+"L31",
+"S003",
+"S007",
+"S016",
+"S022",
+"S031",
+"S053",
+"S138"
+],
+"tep": "tai-san/anh-mau/DO436.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO437",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Kẹo que và kẹo bột",
+"nguon": "Dựng mới",
+"video": [
+"L03",
+"L15",
+"L18",
+"L30",
+"L46",
+"S009",
+"S010",
+"S052",
+"S061",
+"S112",
+"S125"
+],
+"tep": "tai-san/anh-mau/DO437.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO438",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Muôi múc canh",
+"nguon": "Dựng mới",
+"video": [
+"L15",
+"L29",
+"L40",
+"L43",
+"S014",
+"S045",
+"S089",
+"S126",
+"S138",
+"S141",
+"S145"
+],
+"tep": "tai-san/anh-mau/DO438.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO439",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Quả trứng rời",
+"nguon": "Dựng mới",
+"video": [
+"L04",
+"L12",
+"L19",
+"L24",
+"L27",
+"S018",
+"S049",
+"S079",
+"S141",
+"S145",
+"S148"
+],
+"tep": "tai-san/anh-mau/DO439.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO440",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cánh cửa rời",
+"nguon": "Dựng mới",
+"video": [
+"L03",
+"L28",
+"L30",
+"L34",
+"L36",
+"L49",
+"S064",
+"S070",
+"S073",
+"S103"
+],
+"tep": "tai-san/anh-mau/DO440.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO441",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Then cửa",
+"nguon": "Dựng mới",
+"video": [
+"L09",
+"L15",
+"L19",
+"L21",
+"L25",
+"L29",
+"L49",
+"S001",
+"S143"
+],
+"tep": "tai-san/anh-mau/DO441.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO442",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Dây pháo",
+"nguon": "Dựng mới",
+"video": [
+"L14",
+"L29",
+"L31",
+"L37",
+"S064",
+"S110",
+"S129",
+"S135"
+],
+"tep": "tai-san/anh-mau/DO442.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO443",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Hành và chậu hành",
+"nguon": "Dựng mới",
+"video": [
+"L13",
+"L22",
+"L28",
+"L47",
+"L50",
+"S006",
+"S054",
+"S098"
+],
+"tep": "tai-san/anh-mau/DO443.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO444",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Nải chuối và vỏ chuối",
+"nguon": "Dựng mới",
+"video": [
+"L02",
+"L09",
+"L43",
+"S012",
+"S069",
+"S105",
+"S119",
+"S123"
+],
+"tep": "tai-san/anh-mau/DO444.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO445",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cân đòn",
+"nguon": "Dựng mới",
+"video": [
+"L05",
+"L09",
+"L22",
+"S067",
+"S081"
+],
+"tep": "tai-san/anh-mau/DO445.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO446",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cối đá",
+"nguon": "Dựng mới",
+"video": [
+"S012"
+],
+"tep": "tai-san/anh-mau/DO446.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO447",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Kim khổng lồ",
+"nguon": "Dựng mới",
+"video": [
+"S013"
+],
+"tep": "tai-san/anh-mau/DO447.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO448",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Ủng vàng",
+"nguon": "Dựng mới",
+"video": [
+"S053"
+],
+"tep": "tai-san/anh-mau/DO448.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO449",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Bánh rán",
+"nguon": "Dựng mới",
+"video": [
+"L35",
+"L45",
+"S015",
+"S024",
+"S083",
+"S091",
+"S136"
+],
+"tep": "tai-san/anh-mau/DO449.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO450",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cung và tên",
+"nguon": "Dựng mới",
+"video": [
+"L02",
+"L10",
+"L12",
+"L27",
+"L44",
+"S066",
+"S079"
+],
+"tep": "tai-san/anh-mau/DO450.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO451",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Tấm ván",
+"nguon": "Dựng mới",
+"video": [
+"L01",
+"L02",
+"L18",
+"L37",
+"L49",
+"S115",
+"S117"
+],
+"tep": "tai-san/anh-mau/DO451.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO452",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Vò rượu và chén",
+"nguon": "Dựng mới",
+"video": [
+"L12",
+"L24",
+"L35",
+"L40",
+"S037",
+"S062",
+"S079"
+],
+"tep": "tai-san/anh-mau/DO452.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO453",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Đá tảng và sỏi",
+"nguon": "Dựng mới",
+"video": [
+"L12",
+"L32",
+"L36",
+"L42",
+"L44",
+"S026",
+"S097"
+],
+"tep": "tai-san/anh-mau/DO453.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO454",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Rương vàng",
+"nguon": "Dựng mới",
+"video": [
+"L22",
+"L30",
+"L47",
+"L50",
+"S092",
+"S118"
+],
+"tep": "tai-san/anh-mau/DO454.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO455",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Ớt và tỏi",
+"nguon": "Dựng mới",
+"video": [
+"L23",
+"L31",
+"L48",
+"S072",
+"S080",
+"S130"
+],
+"tep": "tai-san/anh-mau/DO455.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO456",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Bánh đa",
+"nguon": "Dựng mới",
+"video": [
+"L40",
+"S070",
+"S089",
+"S120",
+"S148"
+],
+"tep": "tai-san/anh-mau/DO456.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO457",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cuốc",
+"nguon": "Dựng mới",
+"video": [
+"L10",
+"L20",
+"L27",
+"S023",
+"S100"
+],
+"tep": "tai-san/anh-mau/DO457.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO458",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Viên gạch",
+"nguon": "Dựng mới",
+"video": [
+"L32",
+"L37",
+"L42",
+"S092",
+"S127"
+],
+"tep": "tai-san/anh-mau/DO458.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO459",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Đòn gánh và quang gánh",
+"nguon": "Dựng mới",
+"video": [
+"L11",
+"L14",
+"L15",
+"L25",
+"S033"
+],
+"tep": "tai-san/anh-mau/DO459.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO460",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Chảo",
+"nguon": "Dựng mới",
+"video": [
+"L32",
+"S003",
+"S040",
+"S130"
+],
+"tep": "tai-san/anh-mau/DO460.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO461",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Củ cải",
+"nguon": "Dựng mới",
+"video": [
+"L19",
+"L28",
+"L33",
+"S128"
+],
+"tep": "tai-san/anh-mau/DO461.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO462",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Liềm",
+"nguon": "Dựng mới",
+"video": [
+"L02",
+"L27",
+"L39",
+"S068"
+],
+"tep": "tai-san/anh-mau/DO462.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO463",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cái cày",
+"nguon": "Dựng mới",
+"video": [
+"L06",
+"L39",
+"S020"
+],
+"tep": "tai-san/anh-mau/DO463.webp",
+"diem": 7.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO464",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cần câu",
+"nguon": "Dựng mới",
+"video": [
+"L26",
+"L34",
+"L37"
+],
+"tep": "tai-san/anh-mau/DO464.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO465",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Kèn",
+"nguon": "Dựng mới",
+"video": [
+"L05",
+"S041",
+"S050"
+],
+"tep": "tai-san/anh-mau/DO465.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO466",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Mặt nạ",
+"nguon": "Dựng mới",
+"video": [
+"L12",
+"L30",
+"L34"
+],
+"tep": "tai-san/anh-mau/DO466.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO467",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Quả mít",
+"nguon": "Dựng mới",
+"video": [
+"L04",
+"L49",
+"S134"
+],
+"tep": "tai-san/anh-mau/DO467.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO468",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Bồ thóc",
+"nguon": "Dựng mới",
+"video": [
+"L47",
+"S038"
+],
+"tep": "tai-san/anh-mau/DO468.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO469",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Cái chày",
+"nguon": "Dựng mới",
+"video": [
+"L37",
+"S133"
+],
+"tep": "tai-san/anh-mau/DO469.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO470",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Kiếm gỗ",
+"nguon": "Dựng mới",
+"video": [
+"L19",
+"S039"
+],
+"tep": "tai-san/anh-mau/DO470.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO471",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Quạt giấy",
+"nguon": "Dựng mới",
+"video": [
+"L34",
+"L48"
+],
+"tep": "tai-san/anh-mau/DO471.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO472",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Quả bí",
+"nguon": "Dựng mới",
+"video": [
+"L11",
+"L25"
+],
+"tep": "tai-san/anh-mau/DO472.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO473",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Trứng nứt phát sáng",
+"nguon": "Dựng mới",
+"video": [
+"S002",
+"S141"
+],
+"tep": "tai-san/anh-mau/DO473.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO474",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Túi lạc rang",
+"nguon": "Dựng mới",
+"video": [
+"L42",
+"S131"
+],
+"tep": "tai-san/anh-mau/DO474.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO475",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Bát sành ghép liền bông hoa",
+"nguon": "Dựng mới",
+"video": [
+"L48"
+],
+"tep": "tai-san/anh-mau/DO475.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO476",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Dao con của Kiếm Lười",
+"nguon": "Dựng mới",
+"video": [
+"S134"
+],
+"tep": "tai-san/anh-mau/DO476.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO477",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Dép khổng lồ",
+"nguon": "Dựng mới",
+"video": [
+"S135"
+],
+"tep": "tai-san/anh-mau/DO477.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO478",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Lọng che",
+"nguon": "Dựng mới",
+"video": [
+"S126"
+],
+"tep": "tai-san/anh-mau/DO478.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO479",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Quả dừa ống hút và kính đen",
+"nguon": "Dựng mới",
+"video": [
+"S148"
+],
+"tep": "tai-san/anh-mau/DO479.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DO480",
+"nhom": "Đồ vật, binh khí",
+"con": "Dựng mới",
+"ten": "Xe áo giáp",
+"nguon": "Dựng mới",
+"video": [
+"S084"
+],
+"tep": "tai-san/anh-mau/DO480.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
 "ma": "BC001",
 "nhom": "Bối cảnh",
 "con": "Ngoài trời",
@@ -10219,6 +11670,177 @@
 ],
 "tep": "tai-san/anh-mau/BC046.webp",
 "diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC047",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đỉnh núi và vực",
+"nguon": "Dựng mới",
+"video": [
+"L02",
+"L04",
+"L13",
+"L16",
+"L18",
+"L19",
+"L22",
+"L27",
+"L29",
+"L33",
+"L42",
+"L49",
+"S016",
+"S019",
+"S025",
+"S027",
+"S059",
+"S065",
+"S091"
+],
+"tep": "tai-san/anh-mau/BC047.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC048",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Ao sen",
+"nguon": "Dựng mới",
+"video": [
+"L07",
+"L10",
+"L14",
+"L21",
+"L25",
+"L26",
+"L41",
+"L43",
+"L44",
+"L49",
+"S007",
+"S031",
+"S081",
+"S085",
+"S117",
+"S122",
+"S125",
+"S149"
+],
+"tep": "tai-san/anh-mau/BC048.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC049",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Bếp nhà Bà Xôi",
+"nguon": "Dựng mới",
+"video": [
+"L02",
+"L40",
+"L43",
+"L45",
+"L49",
+"S024",
+"S031",
+"S060",
+"S122",
+"S136",
+"S141"
+],
+"tep": "tai-san/anh-mau/BC049.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC050",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Vườn rau và giàn mướp",
+"nguon": "Dựng mới",
+"video": [
+"L10",
+"L40",
+"S012",
+"S042",
+"S043",
+"S061",
+"S069",
+"S111",
+"S113",
+"S141"
+],
+"tep": "tai-san/anh-mau/BC050.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC051",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Hang đá",
+"nguon": "Dựng mới",
+"video": [
+"L11",
+"L27",
+"S011",
+"S134",
+"S143"
+],
+"tep": "tai-san/anh-mau/BC051.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC052",
+"nhom": "Bối cảnh",
+"con": "Trong nhà",
+"ten": "Trong chuồng gà và chuồng trâu",
+"nguon": "Dựng mới",
+"video": [
+"L25",
+"L38",
+"L45",
+"S079",
+"S125"
+],
+"tep": "tai-san/anh-mau/BC052.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC053",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Đền cổ",
+"nguon": "Dựng mới",
+"video": [
+"L37",
+"L44",
+"S004",
+"S053",
+"S137"
+],
+"tep": "tai-san/anh-mau/BC053.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "BC054",
+"nhom": "Bối cảnh",
+"con": "Ngoài trời",
+"ten": "Mặt trăng nhìn gần",
+"nguon": "Dựng mới",
+"video": [
+"L31",
+"S058"
+],
+"tep": "tai-san/anh-mau/BC054.webp",
+"diem": 9.0,
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
 },
 {
@@ -13617,6 +15239,62 @@
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
 },
 {
+"ma": "HU240",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Cây đa nhấc gốc chạy",
+"nguon": "Dựng mới",
+"video": [
+"S105"
+],
+"mo": "Cây đa có mặt, rút rễ làm chân, chạy tung bụi",
+"tep": "tai-san/anh-mau/HU240.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "HU241",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Mảnh gương bay theo người",
+"nguon": "Dựng mới",
+"video": [
+"L44"
+],
+"mo": "Mỗi người đi có một mảnh gương lơ lửng ngang mặt",
+"tep": "tai-san/anh-mau/HU241.webp",
+"diem": 8.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "HU242",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Tường nước dựng đứng",
+"nguon": "Dựng mới",
+"video": [
+"L50"
+],
+"mo": "Cả con sông dựng thành tường trong như kính, cá bơi bên trong, dân làng ngửa nhìn",
+"tep": "tai-san/anh-mau/HU242.webp",
+"diem": 8.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "HU243",
+"nhom": "Hiệu ứng hình",
+"con": "Hiệu ứng",
+"ten": "Đám mây bám theo người",
+"nguon": "Dựng mới",
+"video": [
+"L43"
+],
+"mo": "Mây đen có mặt, mưa đúng trên đầu đám người đang chạy",
+"tep": "tai-san/anh-mau/HU243.webp",
+"diem": 9.0,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
 "ma": "DT001",
 "nhom": "Động tác",
 "con": "Võ công",
@@ -14340,6 +16018,20 @@
 "video": [],
 "tep": "tai-san/anh-mau/DT066.webp",
 "diem": 7.5,
+"cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
+},
+{
+"ma": "DT067",
+"nhom": "Động tác",
+"con": "Võ công",
+"ten": "Đỡ nước bằng hai tay",
+"nguon": "Dựng mới",
+"video": [
+"L50"
+],
+"mo": "Giơ hai tay giữ, chân tấn, người run nhẹ",
+"tep": "tai-san/anh-mau/DT067.webp",
+"diem": 8.0,
 "cach_cham": "máy đo + chấm mắt trên ảnh tĩnh"
 },
 {

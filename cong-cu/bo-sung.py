@@ -1,6 +1,7 @@
-"""Đếm tài sản cần bổ sung sau khi có kịch bản.
+"""Đếm tài sản cần bổ sung sau khi có kịch bản, và xem món nào đã dựng xong.
     python3 cong-cu/bo-sung.py
 Đọc matrix/du-lieu/bo-sung.txt (danh sách chọn bằng tay) và 200 kịch bản, ghi kich-ban/can-bo-sung.json.
+Món đã có trong tai-san/danh-muc.json thì ghi kèm mã, điểm QA và trạng thái QA_PASS.
 Đợt 1: từ 8 kịch bản trở lên, hoặc có trong tiêu đề cảnh mà kho chưa có. Đợt 2: 3 đến 7. Đợt 3: 1 đến 2."""
 import re,glob,json,os
 G=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
@@ -20,9 +21,13 @@ for l in open(G+'/matrix/du-lieu/bo-sung.txt',encoding='utf8'):
     R.append({'nhom':a[0],'ten':a[1],'so':len(v),'dot':1 if len(v)>=8 or a[1] in tenthieu else 2 if len(v)>=3 else 3,'video':v,'ta':ta})
 con=tenthieu-{r['ten'] for r in R}
 if con: raise SystemExit('Thiếu trong bo-sung.txt: '+', '.join(con))
+CO={d['ten']:d for d in json.load(open(G+'/tai-san/danh-muc.json',encoding='utf8'))};CU={r['ten']:r['dot'] for r in json.load(open(G+'/kich-ban/can-bo-sung.json',encoding='utf8'))} if os.path.exists(G+'/kich-ban/can-bo-sung.json') else {}
+for r in R:
+    d=CO.get(r['ten']);r['dot']=min(r['dot'],CU.get(r['ten'],9));r['ma']=d['ma'] if d else '';r['diem']=d['diem'] if d else None;r['trang_thai']='QA_PASS' if d and d['diem']>=7.5 else 'TODO'
 R=[r for r in R if r['so']];R.sort(key=lambda r:(r['dot'],-r['so'],r['ten']))
 json.dump(R,open(G+'/kich-ban/can-bo-sung.json','w'),ensure_ascii=False,indent=1)
 if __name__=='__main__':
     import collections
     print(len(R),'món |',dict(collections.Counter(r['dot'] for r in R)),'|',dict(collections.Counter(r['nhom'] for r in R)))
+    xong=sum(r['trang_thai']=='QA_PASS' for r in R);print('đã dựng, đạt QA:',xong,'| còn:',len(R)-xong)
     for d in (1,2,3): print(f'Đợt {d}:','; '.join(f"{r['ten']} {r['so']}" for r in R if r['dot']==d))

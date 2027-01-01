@@ -119,7 +119,7 @@ do -Tờ luật | -Sổ phạt | -Túi thư | +Núi giấy luật -2.3,.5 *.8 #n
 "^" máy rộng .8,2.8,10 ; Khách Số 7:nhìn quanh
 "Ở cổng có Lính" máy trung Lính Đầu Nón,Khách Số 7 goc=6 ; Lính Đầu Nón:cầm đồ ; Khách Số 7:ôm ; Khách Số 7:mặt so
 "Đọc xong ký tên" Khách Số 7:viết ; kho Mồ hôi hột @Khách Số 7 *1.0 ~2
-"Tôi chỉ tính" Khách Số 7:chào ; Khách Số 7:mặt lo ; máy toan Khách Số 7,Lính Đầu Nón goc=-6
+"Tôi chỉ tính" lời Khách Số 7 ; Khách Số 7:chào ; Khách Số 7:mặt lo ; máy toan Khách Số 7,Lính Đầu Nón goc=-6
 "Dạ nước là từ" Lính Đầu Nón:chỉ ; Lính Đầu Nón:mặt cuoi ; máy trung Lính Đầu Nón goc=12
 "Anh cứ từ" Lính Đầu Nón:chào
 "Người khách ngồi" Khách Số 7:ngồi ; Khách Số 7:mặt ngu ; máy trung Khách Số 7 goc=-8
@@ -130,17 +130,17 @@ do -Tờ luật | -Sổ phạt | -Túi thư | +Núi giấy luật -2.3,.5 *.8 #n
 "thì nhà người ta" Bưu Tá:khóc ; kho Trái tim bay @Bưu Tá *.9 ~2
 
 [10]
-vai Bác Gạo -3.6,.3 | Hai Ông Ngõ -.1,.9 | Bà Hàng Xén 3.1,.5 | Đám dân làng=Đám luật sư ngoài sân 1.2,-2.0 | +Cô Vải -2.2,.9 | +Gà thường 1.8,1.5
+vai Bác Gạo -3.6,.3 | Hai Ông Ngõ=Ông Ngõ Cam -.65,.9 | Bà Hàng Xén 3.1,.5 | Đám dân làng=Đám luật sư ngoài sân 1.2,-2.0 | +Cô Vải -2.2,.9 | +Gà thường 1.8,1.5 | +Ông Ngõ Xanh .55,.85
 do Áo luật sư -3.0,1.4 *1.0 | -Tờ luật | -Đơn kiện
-"^" máy rộng -.9,2.9,10 ; đám .6
+"^" máy rộng -.9,2.9,10 ; đám .6 ; Hai Ông Ngõ:nhìn Ông Ngõ Xanh ; Ông Ngõ Xanh:nhìn Hai Ông Ngõ
 "Cả làng có ai" máy trung Bác Gạo,Cô Vải goc=10 ; Bác Gạo:gãi đầu ; Bác Gạo:mặt lac
 "Cho nên ai mặc" Cô Vải:chỉ ; Cô Vải:mặt vui
 "Cô Vải bán hết" máy trung Cô Vải goc=12 ; Cô Vải:vẫy ; Cô Vải:cười ; kho Tiền bay @Cô Vải *1.0 ~2.4
 "Tới trưa cả làng" máy rộng 1.0,2.3,8.5 ; đám .9
-"Hai Ông Ngõ kiện" máy trung Hai Ông Ngõ goc=6 ; Hai Ông Ngõ:chỉ ; Gà thường:đi .4,1.9~2.4
-"Mỗi ông thuê mười" kho Chữ cãi nhau bay @0,1.4,-.4 *2.0 ~3 ; đám 1 ; máy toan Hai Ông Ngõ,Bà Hàng Xén goc=-4 ; rung .03
+"Hai Ông Ngõ kiện" máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=6 ; Hai Ông Ngõ:chỉ ; Ông Ngõ Xanh:chỉ ; Gà thường:đi .4,1.9~2.4
+"Mỗi ông thuê mười" kho Chữ cãi nhau bay @0,1.4,-.4 *2.0 ~3 ; đám 1 ; máy toan Hai Ông Ngõ,Ông Ngõ Xanh,Bà Hàng Xén goc=-4 ; rung .03
 "Hai mươi người đó" kho Giấy bay @.5,1.6,-.2 *2.2 ~3 ; kho Chữ lệnh bay @1.0,1.3,-.2 *1.6 ~2.4
-"Vậy… con gà" đám 0 ; máy trung Hai Ông Ngõ goc=-8 ; Hai Ông Ngõ:nhìn quanh
+"Vậy… con gà" đám 0 ; máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=-8 ; Hai Ông Ngõ:nhìn quanh ; Ông Ngõ Xanh:nhìn quanh
 "Con gà về" máy can Gà thường goc=-8 xa=1.3 ; Gà thường:đi 2.3,1.9~2
 "Nó ăn cơm" tiếng AL027 -14 ; Gà thường:đi 1.6,2.0~2
 
@@ -331,16 +331,16 @@ do -Tờ luật | Đèn dầu -3.0,1.2 | +Biển chữ .0,1.2,-.9 *.9 #bien "ĐI
 "Ông ngồi xuống" Minh chủ:ngồi ; Minh chủ:nhìn #bien ; Minh chủ:mặt buon ; máy trung Minh chủ,#bien goc=-4
 
 [24]
-vai Đám dân làng=Đám luật sư ngoài sân 1.0,-2.2 | Hai Ông Ngõ -.2,.8 | Bác Gạo -2.9,.4 | Chú Hóng 2.6,.6 | +Gà thường 3.5,1.2
+vai Đám dân làng=Đám luật sư ngoài sân 1.0,-2.2 | Hai Ông Ngõ=Ông Ngõ Cam -.75,.8 | Bác Gạo -2.9,.4 | Chú Hóng 2.6,.6 | +Gà thường 3.5,1.2 | +Ông Ngõ Xanh .45,.75
 do -Áo luật sư | -Đơn kiện
 "^" máy rộng .8,2.7,9.5 ; đám .1 ; kho Giấy bay @0,1.0,.2 *2.0 ~4 ; Bác Gạo:ngồi
 "Người này gỡ" máy trung Bác Gạo goc=12 ; Bác Gạo:kéo ; Bác Gạo:mặt ngut
-"Ông ơi Hồi đó" máy trung Hai Ông Ngõ goc=6 ; Hai Ông Ngõ:gãi đầu
-"Hai ông nghĩ" máy trung Hai Ông Ngõ goc=-8 ; Hai Ông Ngõ:nhìn lên
+"Ông ơi Hồi đó" máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=6 ; Hai Ông Ngõ:gãi đầu ; Ông Ngõ Xanh:gãi đầu
+"Hai ông nghĩ" máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=-8 ; Hai Ông Ngõ:nhìn lên ; Ông Ngõ Xanh:nhìn lên
 "Đúng rồi con gà" tiếng AL027 -10 ; máy trung Chú Hóng,Gà thường goc=-10 ; Chú Hóng:mặt hoe ; Chú Hóng:huýt sáo
 "chẳng phải của ông" Chú Hóng:gãi đầu ; Chú Hóng:mặt ngut
-"Hai ông nhìn nhau" máy can Hai Ông Ngõ goc=4 xa=1.2
-"Hai ông cười" Hai Ông Ngõ:cười ; đám 1 ; kho Cười lăn @Hai Ông Ngõ *1.3 ~4 ; máy rộng -.6,2.4,8.6 ; Bác Gạo:cười ; Chú Hóng:cười ; Bác Gạo:mặt vui ; Chú Hóng:mặt vui
+"Hai ông nhìn nhau" máy can Hai Ông Ngõ,Ông Ngõ Xanh goc=4 xa=1.2
+"Hai ông cười" Hai Ông Ngõ:cười ; Ông Ngõ Xanh:cười ; đám 1 ; kho Cười lăn @Hai Ông Ngõ *1.3 ~4 ; máy rộng -.6,2.4,8.6 ; Bác Gạo:cười ; Chú Hóng:cười ; Bác Gạo:mặt vui ; Chú Hóng:mặt vui
 
 [25]
 vai Minh chủ -.5,.7 | Bà Bán Cá 1.2,.7 | Bộ Đầu Chậm 2.8,.5 | Thầy Đồ -2.3,.6 | -Đám dân làng | +Đám trong nhà 2 3.3,-1.0 | +Cu Hỏi -3.3,1.0
@@ -407,7 +407,7 @@ cảnh Trong đình | tối
 vai Minh chủ .7,1.1 | Cu Hỏi 2.1,1.2 | Thầy Đồ -.6,-.2
 do Núi giấy luật .6,-1.3 *2.0 | Biển chữ .72,1.52,1.42 *.3 "CẤM"
 "^" Minh chủ:giật mình ; Minh chủ:mặt het ; Cu Hỏi:chỉ ; Cu Hỏi:mặt ngo ; Thầy Đồ:né ; Thầy Đồ:mặt het
-"^"+.2 kho Chữ cãi nhau bay @1.0,1.5,-.2 *1.7 ~2.4 ; kho Giấy bay @.5,1.5,.1 *1.8 ~3 ; máy đặt .1,1.2,5.4 -.35,1.6,-.6 f=46
+"^"+.2 kho Giấy bay @.5,1.5,.1 *1.8 ~3 ; máy đặt .1,1.2,5.4 -.35,1.6,-.6 f=46
 giây 1.0
 đặt trái
 chữ 1.000 ĐIỀU|LUẬT!

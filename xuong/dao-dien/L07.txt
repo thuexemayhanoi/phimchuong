@@ -74,7 +74,7 @@ do -Tờ rơi tranh cử | Bục phát biểu -2.6,1.5 *.7 | Loa kéo 1.8,1.5 *.
 "Ông Vé Số hứa" máy trung Ông Vé Số goc=-6 ; Ông Vé Số:vẫy ; Ông Vé Số:mặt vui
 "Bà Thầy Bói hứa" máy trung Bà Thầy Bói goc=-10 ; Bà Thầy Bói:đếm ; Bà Thầy Bói:mặt liec
 "Bầu cho tôi ngày" máy trung Ông Vé Số goc=-8 ; Ông Vé Số:vẫy ; Ông Vé Số:mặt cuoi ; kho Giấy bay @1.1,1.7,1.0 *.8 ~2
-"Tới chiều cộng" máy rộng .2,2.6,9 ; kho Số đếm bay @.0,1.9,.4 *1.2 ~4
+"Tới chiều cộng" máy rộng .2,2.6,9 ; Cụ Đếm:đếm ; Ông Vé Số:vẫy~2.4 ; Ông Một Mình:chỉ ; kho Số đếm bay @.0,1.9,.4 *1.2 ~4
 "Mà tối đó nhà" máy can Cụ Đếm goc=34 ; Cụ Đếm:xoa bụng ; Cụ Đếm:mặt buon
 "hỏi chín ứng" Minh chủ:phất tay ; Ông Một Mình:phất tay ; Ông Vé Số:phất tay ; Cụ Đếm:nhìn Minh chủ ; máy toan Cụ Đếm,Minh chủ goc=8
 "không ai rảnh" máy can Mèo Mướp goc=-10 ; Mèo Mướp:nhìn trái
@@ -82,7 +82,7 @@ do -Tờ rơi tranh cử | Bục phát biểu -2.6,1.5 *.7 | Loa kéo 1.8,1.5 *.
 [6]
 vai Tèo -1.2,.6 | Cu Hỏi .6,.8 | Mèo Mướp 4.6,-.6 *.9
 do -Mâm cơm | Tờ rơi tranh cử Cu Hỏi.tayP *.9 | Nến -1.9,1.3 | +Bát cơm trắng 2.2,1.4 *.7 #bat | +Đống lá 1.9,.3 *.9 #dong | +Bếp than -.3,1.5 *.8 #bep
-"^" máy rộng .2,2.1,7.2 ; Tèo:ngồi ; Cu Hỏi:ngồi ; lửa @-.3,.3,1.5 *.5 ; Mèo Mướp:ẩn
+"^" máy rộng .2,2.1,7.2 ; Tèo:ngồi ; Cu Hỏi:ngồi ; Tèo:xoa bụng ; Cu Hỏi:nhìn quanh~2.4 ; lửa @-.3,.3,1.5 *.5 ; Mèo Mướp:ẩn
 "Cu Hỏi ngồi đọc" máy trung Cu Hỏi goc=-8 ; Cu Hỏi:cầm đồ
 "Anh Tèo ơi Vì" máy can Cu Hỏi goc=10 ; Cu Hỏi:mặt ngo ; Cu Hỏi:nhìn Tèo
 "mà không ai tới" máy trung Tèo,Cu Hỏi goc=0 ; Tèo:nhìn Cu Hỏi ; Tèo:mặt ngu
@@ -460,7 +460,7 @@ do -Loa làng | Lịch xé 1.2,.2,1.1 *1.1 | -Hộp quà | +Chổi tre -2.3,1.4 
 
 [bìa]
 cảnh Sân đình | sáng
-vai Mèo đội mũ minh chủ .1,1.2,.35 *1.35 | Minh chủ=x -9,-9
+vai Mèo đội mũ minh chủ .1,1.2,.35 *1.35
 do Ghế minh chủ .1,.7 *1.15
 "^" kho Hoa giấy @.1,1.9,.9 *1.5 ~4 ; máy đặt .1,1.35,4.6 .1,1.05,.6 f=46
 giây 1.2

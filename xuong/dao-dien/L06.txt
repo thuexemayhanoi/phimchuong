@@ -330,7 +330,8 @@ do Túi thư Tiểu Nhị.than *.8 | Mâm cơm Bưu Tá.tayP *.6 | -Đèn lồng
 "Lần đầu tiên trong" Bà Giặt:vỗ tay ; Bà Giặt:mặt cuoi ; Bưu Tá:vẫy ; máy toan Bưu Tá,Bà Giặt goc=-8 ; kho Hoa giấy @1.6,2.0,.9 *1.0 ~3
 "mà còn kèm" Bà Giặt:chào
 "Ơ làm thế này" máy can Tiểu Nhị goc=8 ; Tiểu Nhị:mặt cuoi ; Tiểu Nhị:nhìn Bưu Tá
-"Anh Thợ Ngói thì" bụi @0,0,-6 *.1 ; Anh Thợ Ngói:hiện ; Trâu Đồng:hiện ; Anh Thợ Ngói:bay -4.5,2.0,-2.8~.05 ; Trâu Đồng:mặt nham ; máy đặt -1.8,2.4,2.4 -2.1,3.0,-3 f=42
+"Anh Thợ Ngói thì"+.12 Anh Thợ Ngói:hiện
+"Anh Thợ Ngói thì" bụi @0,0,-6 *.1 ; Trâu Đồng:hiện ; Anh Thợ Ngói:bay -4.5,2.0,-2.8~.05 ; Trâu Đồng:mặt nham ; máy đặt -1.8,2.4,2.4 -2.1,3.0,-3 f=42
 "chỉ cho nó từng" Anh Thợ Ngói:chỉ ; Anh Thợ Ngói:nhìn Trâu Đồng ; Anh Thợ Ngói:mặt vui
 "Con trâu đưa" Trâu Đồng:cúi~1.4 ; máy đặt -2.4,2.6,.6 -2.3,2.9,-3 f=42
 "Nhưng nó không" Trâu Đồng:mặt vui
@@ -452,10 +453,10 @@ cảnh Lò rèn | sáng
 vai Bà Bán Cá .2,1.0 | Thợ Rèn 2.1,1.0 | Trâu Đồng -2.3,-.1 *.8
 do Búa Bà Bán Cá.tayP *1.1 | Đe -.6,1.7 *.8 | Cá to 2.1,1.0,1.72 *1.0 | +Chồng ngói -2.2,1.0 *.9
 "^" Bà Bán Cá:gõ ; Bà Bán Cá:mặt gan ; Thợ Rèn:ôm ; Thợ Rèn:mặt het ; Trâu Đồng:run ; Trâu Đồng:mặt so
-"^"+.2 kho Tia lửa @-.5,.9,1.8 *1.3 ~3 ; phun @2.1,1.7,1.1 *.6 ~3 ; máy đặt .1,1.25,5.2 .05,1.3,.4 f=46
+"^"+.2 kho Tia lửa @-.5,.9,1.8 *1.3 ~3 ; phun @2.1,1.7,1.1 *.6 ~3 ; máy đặt .1,1.25,5.2 .05,1.05,.4 f=46
 giây .9
-đặt trên
-chữ ĐỔI NGHỀ|1 NGÀY!
+đặt dưới
+chữ ĐỔI NGHỀ 1 NGÀY!
 
 [seo]
 tiêu đề: Ngày cả làng đổi nghề: bà bán cá đi rèn, trâu lợp mái nhà | Hoạt hình hài Làng Chưởng

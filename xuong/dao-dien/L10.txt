@@ -161,7 +161,8 @@ do Mẹt bánh Chị Giao Bánh.tayP *.9 | -Biển phân luồng | -Còi | -Bi�
 "Chị gõ cửa" Chị Giao Bánh:quay 180~.3 ; Chị Giao Bánh:gõ ; tiếng AT160 -3 ; máy rộng .0,1.9,6.4
 "Đúng là nhà" Chị Giao Bánh:quay 0~.3 ; Chị Giao Bánh:mặt ngo ; máy trung Chị Giao Bánh goc=8
 "Ơ Vậy tôi" Chị Giao Bánh:mặt ngu ; Chị Giao Bánh:gãi đầu ; máy can Chị Giao Bánh goc=-8
-"Anh Xe Ôm bay" Chị Giao Bánh:ẩn ; Anh Xe Ôm:chạy 2.4,.8~.5 ; Anh Xe Ôm:lên 3.2~1 ; Anh Xe Ôm:lơ lửng ; máy toan Anh Xe Ôm goc=-6
+"Anh Xe Ôm bay" Chị Giao Bánh:ẩn ; Anh Xe Ôm:chạy 2.4,.8~.5 ; Anh Xe Ôm:lên 3.2~1 ; máy toan Anh Xe Ôm goc=-6
+"Anh Xe Ôm bay"+.7 Anh Xe Ôm:lơ lửng
 "Nhìn xong anh" Anh Xe Ôm:mặt lac ; Anh Xe Ôm:xoay 1~1 ; kho Sao xoay quanh đầu @Anh Xe Ôm *.8 ~1.6 ; máy can Anh Xe Ôm goc=8
 "Anh đáp xuống một" #nha:trôi -6.4,0,-.4~.9 ; Anh Xe Ôm:bay .2,-.45,-1.6~.7 ; Anh Xe Ôm:đứng ; Anh Xe Ôm:mặt ngo ; máy rộng .6,2.6,8.4 ; tiếng AT139 -6
 "mái nhà đang" #nha:trôi -6,0,0~3 ; Anh Xe Ôm:bay -6,0,0~3 ; Anh Xe Ôm:mặt het
@@ -244,14 +245,14 @@ do Đèn lồng Tèo.tayP *.7 | -Biển chỉ đường | +Đèn lồng Bác G�
 "Gọi nhau thì" Bác Gạo:vẫy ; Bác Gạo:mặt lo ; máy trung Bác Gạo goc=8
 "Ở đâu đó" Cu Hỏi:nhìn quanh ; máy can Cu Hỏi goc=-10
 "Mẹ nó cũng" Tèo:mặt buon ; Bà Xôi:mặt hoe ; máy can Bà Xôi goc=10
-"Mẹ nó không" máy rộng .0,2.4,8.6
+"Mẹ nó không" máy rộng .0,2.4,8.6 ; Bác Gạo:vẫy ; Tèo:nhìn quanh ; Bà Xôi:lắc đầu
 
 [15]
 vai Thầy Đồ -.5,.6 | Cu Hỏi 1.7,1.0
 do -Bản đồ làng | Bút lông to Thầy Đồ.tayP *.75 #but | Nến -2.0,1.3 | +Bản đồ sàn đen .2,1.6 *1.1 #bd | +Nét mực .9,2.2,.035 *.8 @40 #net | +Nửa bút trên .3,1.7,.25 *1.0 @40 #b1 | +Nửa bút dưới -.4,1.8,.25 *1.0 @-50 #b2 | +Khăn lau Thầy Đồ.tayT *.9 #khan
-"^" #b1:ẩn ; #b2:ẩn ; #khan:ẩn ; Thầy Đồ:quỳ ; Thầy Đồ:mặt so ; máy đặt .2,2.9,4.3 .1,.1,1.3 f=46
+"^" #b1:ẩn ; #b2:ẩn ; #khan:ẩn ; Thầy Đồ:quỳ ; Thầy Đồ:mặt so ; Cu Hỏi:nhìn quanh~2.4 ; máy đặt .2,2.9,4.3 .1,.1,1.3 f=46
 "Ba trăm con" máy trung Thầy Đồ goc=8 ; Thầy Đồ:nhìn xuống
-"nét nào cũng vì" Thầy Đồ:mặt buon ; máy can Thầy Đồ goc=-6
+"nét nào cũng vì" Thầy Đồ:mặt buon ; Thầy Đồ:lắc đầu~1.8 ; máy can Thầy Đồ goc=-6
 "Để thầy xóa" Thầy Đồ:mặt het ; Cu Hỏi:mặt lo ; máy can Thầy Đồ goc=10
 "Thầy lấy khăn" #khan:hiện ; Thầy Đồ:đẩy ; máy đặt .2,2.0,3.8 .0,.3,1.1 f=44
 "Thầy lấy dao" #bd:rung ; tiếng AT160 -3

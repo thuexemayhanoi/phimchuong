@@ -43,7 +43,7 @@ do Biển cấm võ -3.5,.5 *1.0 #bien | +Bàn học tre -1.9,1.5 *.7 | +Ấn ng
 "Nói xong ông định" Râu Cong:phất tay ; gió @Râu Cong *1.2 ; Râu Cong:lên .5~.3
 "Ông nhớ ra" Râu Cong:lên 0~.25 ; Râu Cong:mặt ngo ; máy can Râu Cong goc=-10
 "Ông đi bộ về" Râu Cong:đi 7.5,-.6~5 ; Râu Cong:mặt buon ; máy lia Râu Cong,Tèo goc=-4 ; Tèo:vẫy
-"Nhà ông ở trên núi" máy can Tèo goc=-12 ; Tèo:gãi đầu ; Tèo:mặt lac
+"Nhà ông ở trên núi" máy can Tèo goc=-12 ; Tèo:nhìn quanh~2 ; Tèo:gãi đầu ; Tèo:mặt lac
 
 [4]
 vai Chú Cày -.9,.9 | Anh Mạ 2.2,.6 | Tèo -2.9,-.2 | -Đám dân làng
@@ -411,7 +411,8 @@ vai Chú Cày -1.9,.9 | Anh Mạ 2.7,.5 | Anh Ba 3.9,.1 | -Đám dân làng | Qu
 do Bó lúa 1.9,1.3 *.9 | Cái bừa -1.2,1.2
 "^" máy trung Chú Cày goc=12 ; Chú Cày:cầm đồ ; Chú Cày:mặt gan ; Quan Huyện:ẩn
 "Chú hít một hơi" Chú Cày:gồng ; hào quang @Chú Cày ~1.6
-"Nhưng trước khi" máy toan Chú Cày,Anh Mạ goc=0 xa=1.3 ; Quan Huyện:hiện
+"Nhưng trước khi" máy toan Chú Cày,Anh Mạ goc=0 xa=1.3
+"có một bóng người"+.1 Quan Huyện:hiện
 "có một bóng người" Quan Huyện:bay -6,2.4,1.4~.05 ; Quan Huyện:phi thân khinh công ; kho Khinh công vệt gió @.5,1.9,.4 *1.4 ~2 ; tiếng AL012 -3
 "bay vọt qua" Quan Huyện:bay 7.6,-.4,-1.6~1.3 ; Chú Cày:né~1.4 ; Chú Cày:mặt ngo ; Anh Mạ:nhìn lên
 "Tròn tròn" Quan Huyện:bay -1.4,-1.0,.4~.9 ; máy trung Quan Huyện goc=-8 ngua=-6

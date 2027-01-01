@@ -8,11 +8,12 @@ do Cọc gỗ tập -.5,.3 *.9 #coc | -Băng cá nhân
 "thì trúng Bác Gạo" Tèo:chưởng #coc lệch Bác Gạo ; máy đặt -.2,2.0,6.6 -.3,1.2,.4 f=46 ~2
 "trúng Bác Gạo"+.55 Bác Gạo:đánh bay~1.2 ; Bác Gạo:bay 0,1.5,0~.3 ; Bác Gạo:mặt het
 "Nhắm Bác Gạo cho" Bác Gạo:lên 0~.25 ; Bác Gạo:đứng ; Bác Gạo:mặt ngo ; máy trung Bác Gạo goc=-10 ; kho Sao xoay quanh đầu @Bác Gạo *.9 ~2
-"trúng Thầy Đồ" Tèo:chưởng Bác Gạo lệch Thầy Đồ ; máy trung Thầy Đồ goc=-12 xa=1.2
+"trúng Thầy Đồ" Tèo:chưởng Bác Gạo lệch Thầy Đồ ; máy đặt 2.6,1.5,4.9 3.1,1.15,-.4 f=42
 "trúng Thầy Đồ"+.5 Thầy Đồ:văng sau ; Thầy Đồ:mặt het
 "!BÙM!"-.45 Tèo:chưởng #coc lệch Bác Gạo ; máy đặt .6,1.5,6.0 .3,1.4,.3 f=46 ~1.8
 "!BÙM!"+.05 Bác Gạo:văng phải ; Tèo:mặt ngut
-"Hôm nay lệch ít" Bác Gạo:rơi ; Bác Gạo:cười ; Bác Gạo:mặt cuoi ; máy trung Bác Gạo goc=-8
+"Hôm nay lệch ít"+.5 Bác Gạo:rơi
+"Hôm nay lệch ít" Bác Gạo:cười ; Bác Gạo:mặt cuoi ; máy đặt .9,1.35,5.0 1.25,1.1,1.1 f=38
 "Hôm qua bác bay" Bác Gạo:chỉ ; Bác Gạo:nhìn lên ; máy can Bác Gạo goc=-14
 "Cả sân cười" đám 1 ; kho Cười lăn @1.6,1.0,.4 *1.3 ~2.6 ; Bà Xôi:cười ; máy toan Bác Gạo,Bà Xôi,Tèo goc=4
 "Tèo cũng cười" Tèo:cười~1.6 ; Tèo:mặt cuoi ; máy trung Tèo goc=12
@@ -264,7 +265,7 @@ do Cúp nắp nồi .9,1.1 *1.3 #cup | Áo choàng đỏ 2.0,-.5 | -Gương
 "Ra nhưng mà xanh" Tèo:chưởng 1.0,4.2,-2.4 màu=#3fb8ff,#bff0ff,#ffffff ; Tèo:mặt ngo ; máy đặt -1.6,1.1,4.6 .2,1.9,-.8 f=44
 "Nó xuyên đúng" máy can Tèo goc=8 ngua=-10 ; Tèo:nhìn lên ; Tèo:mặt ngo ; sao @.9,2.7,-1.6 *.6
 "Tèo ngồi xuống" Tèo:ngồi ; Tèo:mặt buon ; máy trung Tèo,#cup goc=6
-"phản chiếu một gương" máy can #cup,Tèo goc=-4 ; kho Sạch lấp lánh #cup *.6 ~2.5
+"phản chiếu một gương" máy can #cup,Tèo goc=-4 ; Tèo:lắc đầu~2 ; kho Sạch lấp lánh #cup *.6 ~2.5
 "Tèo cố nhớ" máy can Tèo goc=14 ; Tèo:mặt lac
 "Nhớ mãi không" Tèo:mặt hoe
 "Hóa ra bàn tay" máy can Tèo goc=-8 ngua=6 ; Tèo:nhìn xuống ; hào quang Tèo.tayP màu=#3fb8ff,#bff0ff *.5 ~6
@@ -492,13 +493,13 @@ do -Sách bí kíp | +Bí kíp trơn Râu Cong.tayP *1.0 #sach | Đèn dầu 1.4
 
 [bìa]
 cảnh Sân đình | sáng
-vai Tèo -.9,1.3 | Bác Gạo 2.0,.4,.9 @-20
+vai Tèo -.9,1.3 | Bác Gạo 1.7,.7,.5 @-20
 do Cọc gỗ tập .9,-.6 *.9
 "^" Tèo:đẩy chưởng hai tay ; Tèo:mặt het ; Bác Gạo:bị chưởng đánh bay ; Bác Gạo:mặt het ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a,#fff0c8 *1.4 ~4
-"^"+.2 kho Chưởng cam lệch @.5,1.2,.9 *1.7 ~3 ; nổ @2.0,1.9,.3 *1.1 màu=#ff9a3a,#ffd27a,#fff6c8 ; máy đặt .2,1.3,5.3 .4,1.55,.3 f=46
+"^"+.2 kho Chưởng cam lệch @.5,1.2,.9 *1.7 ~3 ; nổ @2.0,1.9,.3 *1.1 màu=#ff9a3a,#ffd27a,#fff6c8 ; máy đặt .3,1.25,5.2 .45,1.12,.3 f=46
 giây .8
-đặt trên
-chữ NHẮM CỌC|TRÚNG NGƯỜI!
+đặt dưới
+chữ CHƯỞNG LỆCH!
 
 [seo]
 tiêu đề: Tèo học được chiêu thứ hai: đánh đâu trúng đó mà mất bạn | Hoạt hình hài Làng Chưởng

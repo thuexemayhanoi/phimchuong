@@ -280,7 +280,7 @@ do Xe bò 4.4,-1.6 *1.1 @-60 | Bao gạo 4.2,-1.2,.75 *.8 | $CỔNG
 "Tôi bị kiến" Râu Cong:cười ; Bá Hộ:mặt ngut ; Bác Gạo:cười ; máy trung Râu Cong,Bá Hộ goc=6
 
 [17]
-vai Hai Ông Ngõ -2.6,-.4 | Bà Cân Điêu 1.1,-.4 | Thợ May Kim 2.9,-.7 | Cô Vải 4.0,-.2 | Đám dân làng 5.6,-2.2 | +Chú Hóng .1,-1.4
+vai Hai Ông Ngõ=Ông Ngõ Cam -3.2,-.4 | Bà Cân Điêu 1.1,-.4 | Thợ May Kim 2.9,-.7 | Cô Vải 4.0,-.2 | Đám dân làng 5.6,-2.2 | +Chú Hóng .1,-1.4 | +Ông Ngõ Xanh -2.0,-.4
 do Cân treo to 1.9,.3 *.8 #can | $CỔNG | -Hàng rào
 "^" #ct:quay 20~.05 ; #cp:quay -20~.05 ; #khoa:trôi -.13,0,-.72~.05 ; #khoa:quay 20~.05 ; máy trung Bà Cân Điêu,#can goc=-6 ; Bà Cân Điêu:cúi ; tiếng AT294 -6
 "Bà nói ba chục" máy can Bà Cân Điêu goc=-10 ; Bà Cân Điêu:mặt ngut ; kho Số cân nhảy @1.9,1.5,.2 *.7 ~2.4
@@ -289,12 +289,12 @@ do Cân treo to 1.9,.3 *.8 #can | $CỔNG | -Hàng rào
 "Trả Tôi trả" máy can Bà Cân Điêu goc=-8 ; Bà Cân Điêu:mặt buon
 "Mỗi lần bà con" Bà Cân Điêu:đếm ; máy trung Bà Cân Điêu goc=8
 "Chắc tới lúc" Bà Cân Điêu:mặt ngut ; Cô Vải:cười ; Thợ May Kim:cười ; đám .8
-"Hai Ông Ngõ đứng" máy trung Hai Ông Ngõ goc=10 ; Hai Ông Ngõ:khoanh tay
-"Một ông ho" Hai Ông Ngõ:cúi~.8 ; máy can Hai Ông Ngõ goc=14
-"Sáng nào tôi" Hai Ông Ngõ:mặt ngut ; máy trung Hai Ông Ngõ goc=4
-"Tôi qua xem" Hai Ông Ngõ:mặt hoe ; máy day Hai Ông Ngõ goc=8
-"Ông kia lau" Hai Ông Ngõ:khóc ; máy trung Hai Ông Ngõ goc=16
-"tôi pha sẵn" Hai Ông Ngõ:cười ; Chú Hóng:khóc ; Chú Hóng:mặt hoe ; máy toan Hai Ông Ngõ,Chú Hóng goc=6
+"Hai Ông Ngõ đứng" máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=10 ; Hai Ông Ngõ:khoanh tay ; Ông Ngõ Xanh:khoanh tay
+"Một ông ho" Hai Ông Ngõ:cúi~.8 ; Hai Ông Ngõ:nhìn Ông Ngõ Xanh ; máy can Hai Ông Ngõ,Ông Ngõ Xanh goc=14
+"Sáng nào tôi" Hai Ông Ngõ:mặt ngut ; Ông Ngõ Xanh:mặt ngut ; máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=4
+"Tôi qua xem" Hai Ông Ngõ:mặt hoe ; Ông Ngõ Xanh:mặt hoe ; máy day Hai Ông Ngõ,Ông Ngõ Xanh goc=8
+"Ông kia lau" Ông Ngõ Xanh:khóc ; máy trung Hai Ông Ngõ,Ông Ngõ Xanh goc=16
+"tôi pha sẵn" Hai Ông Ngõ:cười ; Ông Ngõ Xanh:cười ; Chú Hóng:khóc ; Chú Hóng:mặt hoe ; máy toan Hai Ông Ngõ,Ông Ngõ Xanh,Chú Hóng goc=6
 
 [18]
 vai Minh chủ=Minh chủ đầu trần -.9,-1.0,.28 | Cu Hỏi 1.0,-.5 | Bà Ru Cháu 2.3,-.4 | Bé Út Khóc 3.1,.2 | Đám dân làng 4.9,-1.9 | +Anh Xe Ôm .9,-1.7 | +Thầy Lang -2.9,-.5

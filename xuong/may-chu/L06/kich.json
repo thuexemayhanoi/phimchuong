@@ -1,0 +1,9241 @@
+{
+ "id": "L06",
+ "ten": "Ngày cả làng đổi nghề cho nhau",
+ "nhap": true,
+ "kho": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "loi": [
+  {
+   "id": "l1",
+   "ai": "MC",
+   "chu": "Chuyện này do một câu nói mà ra.",
+   "t": 0.35
+  },
+  {
+   "id": "l2",
+   "ai": "MC",
+   "chu": "Hôm đó Bà Bán Cá đi ngang lò rèn. Thợ Rèn đang quai búa, mồ hôi chảy thành dòng. Ông thấy bà gánh cá đi thong thả, ông chép miệng.",
+   "t": "@l1.het+0.32"
+  },
+  {
+   "id": "l3",
+   "ai": "Thợ Rèn",
+   "chu": "Bán cá sướng thật. Ngồi mát, chặt vài nhát, là có tiền.",
+   "t": "@l2.het+0.32",
+   "cam": "mỉa mai",
+   "vai": "c1v0"
+  },
+  {
+   "id": "l4",
+   "ai": "Bà Bán Cá",
+   "chu": "Ông sướng hơn chứ. Đập đập mấy cái, là thành con dao.",
+   "t": "@l3.het+0.32",
+   "cam": "bình tĩnh",
+   "vai": "c1v1"
+  },
+  {
+   "id": "l5",
+   "ai": "MC",
+   "chu": "Thầy Đồ đi tới, than rằng hai người đều sướng, chỉ có dạy học là khổ. Thầy Lang thò đầu ra, bảo dạy học thì chỉ cần nói, khổ gì. Một lúc sau cả đường làng đứng lại cãi, người nào cũng thấy người khác sướng hơn mình.",
+   "t": "@l4.het+0.32"
+  },
+  {
+   "id": "l6",
+   "ai": "MC",
+   "chu": "Minh chủ nghe hết. Ông có một đặc điểm là hễ nghe cãi nhau, thì ông có sáng kiến.",
+   "t": "@l5.het+0.55"
+  },
+  {
+   "id": "l7",
+   "ai": "Minh chủ",
+   "chu": "Vậy thì đổi! Một ngày thôi! Ai cũng bốc thăm, bốc trúng nghề nào thì làm nghề đó, từ sáng tới tối!",
+   "t": "@l6.het+0.32",
+   "cam": "quyết đoán",
+   "vai": "c2v0"
+  },
+  {
+   "id": "l8",
+   "ai": "MC",
+   "chu": "Nghe xong ai cũng mừng. Ai cũng nghĩ mình sắp được nghỉ một ngày.",
+   "t": "@l7.het+0.32"
+  },
+  {
+   "id": "l9",
+   "ai": "MC",
+   "chu": "Nghề có phép của nghề. Ai bốc lá thăm nào, lá thăm đó lóe sáng một cái. Võ công của nghề cũ chạy ra, võ công của nghề mới chạy vào. Đúng một ngày mới trả lại.",
+   "t": "@l8.het+0.32"
+  },
+  {
+   "id": "l10",
+   "ai": "Cô Bảy",
+   "chu": "Loa làng xin đọc kết quả! Thợ Rèn… đi bán cá! Bà Bán Cá… đi rèn!",
+   "t": "@l9.het+0.55",
+   "cam": "vui",
+   "vai": "c3v6"
+  },
+  {
+   "id": "l11",
+   "ai": "MC",
+   "chu": "Hai người nhìn nhau, cười đắc chí. Ông thấy trời thương ông. Bà cũng vậy.",
+   "t": "@l10.het+0.32"
+  },
+  {
+   "id": "l12",
+   "ai": "MC",
+   "chu": "Thầy Đồ bốc trúng nghề lang. Thầy Lang bốc trúng nghề dạy học. Tiểu Nhị đi đưa thư. Bưu Tá đi bưng bê ở quán.",
+   "t": "@l11.het+0.32"
+  },
+  {
+   "id": "l13",
+   "ai": "MC",
+   "chu": "Con Trâu Đồng đi ngang, thấy vui, cũng thò mõm vào hòm. Nó ngậm ra một lá. Cô Bảy đọc, dụi mắt, đọc lại.",
+   "t": "@l12.het+0.32"
+  },
+  {
+   "id": "l14",
+   "ai": "Cô Bảy",
+   "chu": "Trâu Đồng… đi lợp mái nhà?",
+   "t": "@l13.het+0.32",
+   "cam": "tò mò",
+   "vai": "c3v6"
+  },
+  {
+   "id": "l15",
+   "ai": "MC",
+   "chu": "Con trâu nhìn lên mái đình. Con trâu này sợ độ cao. Nó ngất.",
+   "t": "@l14.het+0.32"
+  },
+  {
+   "id": "l16",
+   "ai": "MC",
+   "chu": "Thợ Rèn ngồi xuống cái ghế của bà. Gió sông mát rượi. Ông vắt chân lên, huýt sáo. Mười phút đầu tiên là mười phút sướng nhất đời ông.",
+   "t": "@l15.het+0.55"
+  },
+  {
+   "id": "l17",
+   "ai": "MC",
+   "chu": "Rồi khách tới. Khách bảo lấy con cá này.",
+   "t": "@l16.het+0.32"
+  },
+  {
+   "id": "l18",
+   "ai": "MC",
+   "chu": "Ông thò tay vào chậu. Con cá nhìn ông. Con cá biết ngay ông không phải bà.",
+   "t": "@l17.het+0.32"
+  },
+  {
+   "id": "l19",
+   "ai": "MC",
+   "chu": "Nó quất cái đuôi vào má trái ông. Ông đổi tay. Nó quất má phải. Ông dùng hai tay ôm. Nó trườn qua nách, qua cổ, đứng trên đầu ông, rồi nhảy xuống sông.",
+   "t": "@l18.het+1.05"
+  },
+  {
+   "id": "l20",
+   "ai": "Thợ Rèn",
+   "chu": "Chị chờ tôi chút. Nó… nó vừa đi công chuyện.",
+   "t": "@l19.het+0.32",
+   "cam": "lo lắng",
+   "vai": "c4v0"
+  },
+  {
+   "id": "l21",
+   "ai": "MC",
+   "chu": "Bên lò rèn, Bà Bán Cá buộc lại tóc, cầm cái búa. Bà thấy nó hơi nhẹ.",
+   "t": "@l20.het+0.55"
+  },
+  {
+   "id": "l22",
+   "ai": "MC",
+   "chu": "Người ta đặt một thanh kiếm. Bà nung đỏ, đặt lên đe. Bà đập một cái, nhè nhẹ thôi.",
+   "t": "@l21.het+0.32"
+  },
+  {
+   "id": "l23",
+   "ai": "MC",
+   "chu": "Cái đe lún xuống đất một gang. Thanh kiếm dẹp lép, mỏng như cái lá, nhìn xuyên qua thấy được cả sông.",
+   "t": "@l22.het+1.05"
+  },
+  {
+   "id": "l24",
+   "ai": "MC",
+   "chu": "Kiếm Lười đang dựa tường ngủ gật gần đó, mở mắt ra, thấy cảnh ấy. Nó rón rén lùi ra cửa. Mười năm nay lần đầu tiên nó tự giác đi.",
+   "t": "@l23.het+0.32"
+  },
+  {
+   "id": "l25",
+   "ai": "Bà Bán Cá",
+   "chu": "Chắc tôi chưa quen tay. Để tôi đập mạnh hơn.",
+   "t": "@l24.het+0.32",
+   "cam": "bình tĩnh",
+   "vai": "c5v0"
+  },
+  {
+   "id": "l26",
+   "ai": "MC",
+   "chu": "Thầy Lang bước vào lớp. Hai mươi đứa bé đứng lên chào. Thầy thấy sung sướng. Chỉ cần nói thôi mà, có gì khó.",
+   "t": "@l25.het+0.55"
+  },
+  {
+   "id": "l27",
+   "ai": "Thầy Lang",
+   "chu": "Hôm nay ta học… chữ nhân. Chữ nhân là…",
+   "t": "@l26.het+0.32",
+   "cam": "vui",
+   "vai": "c6v0"
+  },
+  {
+   "id": "l28",
+   "ai": "Cu Hỏi",
+   "chu": "Vì sao có hai nét ạ? Vì sao không phải ba nét ạ? Người có hai chân, vậy tay đâu ạ?",
+   "t": "@l27.het+0.32",
+   "cam": "tò mò",
+   "vai": "c6v1"
+  },
+  {
+   "id": "l29",
+   "ai": "MC",
+   "chu": "Thầy bắt mạch nó. Mạch nó bình thường. Thầy bắt mạch cả lớp. Đứa nào cũng khỏe quá, đó chính là vấn đề.",
+   "t": "@l28.het+0.32"
+  },
+  {
+   "id": "l30",
+   "ai": "MC",
+   "chu": "Một cục giấy bay trúng gáy thầy. Thầy quay lại, hai mươi gương mặt thiên thần. Thầy quay đi. Cục thứ hai.",
+   "t": "@l29.het+0.32"
+  },
+  {
+   "id": "l31",
+   "ai": "MC",
+   "chu": "Còn Thầy Đồ thì mở cửa nhà thuốc, cẩn thận trải giấy, mài mực. Thầy nghĩ bắt bệnh cũng như chấm bài thôi, sai chỗ nào sửa chỗ đó.",
+   "t": "@l30.het+0.55"
+  },
+  {
+   "id": "l32",
+   "ai": "MC",
+   "chu": "Ông Đô Vật vào, kêu đau vai.",
+   "t": "@l31.het+0.32"
+  },
+  {
+   "id": "l33",
+   "ai": "Thầy Đồ",
+   "chu": "Anh đọc to, rõ ràng, có chủ ngữ, cái câu anh vừa nói.",
+   "t": "@l32.het+0.32",
+   "cam": "bình tĩnh",
+   "vai": "c7v0"
+  },
+  {
+   "id": "l34",
+   "ai": "Ông Đô Vật",
+   "chu": "Dạ… tôi, đau, vai.",
+   "t": "@l33.het+0.32",
+   "cam": "căng thẳng",
+   "vai": "c7v1"
+  },
+  {
+   "id": "l35",
+   "ai": "MC",
+   "chu": "Thầy khen câu gọn. Thầy châm cho một kim vào chỗ sơ đồ ghi là vai. Mà thầy cầm sơ đồ ngược. Chân phải Ông Đô Vật tự động đá lên. Đá đều đều. Đá suốt buổi sáng, không dừng lại được.",
+   "t": "@l34.het+0.32"
+  },
+  {
+   "id": "l36",
+   "ai": "MC",
+   "chu": "Tiểu Nhị khoác túi thư lên vai, chạy khắp làng. Anh chạy bàn quen rồi, chạy đường thì có khác gì.",
+   "t": "@l35.het+0.55"
+  },
+  {
+   "id": "l37",
+   "ai": "MC",
+   "chu": "Khác. Tới nhà nào anh cũng quen tay, rút lá thư ra, đọc to lên cho khách nghe, như đọc thực đơn.",
+   "t": "@l36.het+0.32"
+  },
+  {
+   "id": "l38",
+   "ai": "Tiểu Nhị",
+   "chu": "Dạ thưa cô Ngại, hôm nay có một thư của anh Thợ Mộc, nóng hổi! Anh nói anh thương cô từ hồi…",
+   "t": "@l37.het+0.32",
+   "cam": "vui",
+   "vai": "c8v0"
+  },
+  {
+   "id": "l39",
+   "ai": "MC",
+   "chu": "Cô Ngại biến mất luôn tại chỗ. Cả ngõ mở cửa sổ ra nghe. Chú Hóng bê cả ghế ra ngồi.",
+   "t": "@l38.het+0.32"
+  },
+  {
+   "id": "l40",
+   "ai": "MC",
+   "chu": "Hết buổi sáng, chuyện kín của cả làng không còn chuyện nào kín nữa. Có ba đám cưới được định ngày, và hai ông cạch mặt nhau.",
+   "t": "@l39.het+0.32"
+  },
+  {
+   "id": "l41",
+   "ai": "MC",
+   "chu": "Trưa nắng. Thợ Rèn mới biết cá có mùi.",
+   "t": "@l40.het+0.55"
+  },
+  {
+   "id": "l42",
+   "ai": "MC",
+   "chu": "Gió mát thì mát thật. Nhưng gió thổi qua ba chục con cá, rồi mới tới mũi ông. Ruồi bay tới, mỗi con nếm thử ông một cái.",
+   "t": "@l41.het+0.32"
+  },
+  {
+   "id": "l43",
+   "ai": "MC",
+   "chu": "Ông cầm dao lên. Dao của Bà Bán Cá nặng lạ lùng, chặt hai nhát đã mỏi rã tay. Ông không hiểu bà già đó chặt cả ngày bằng cách nào.",
+   "t": "@l42.het+0.32"
+  },
+  {
+   "id": "l44",
+   "ai": "MC",
+   "chu": "Khách giục. Ông luống cuống quá, làm theo thói quen cũ. Ông lấy búa.",
+   "t": "@l43.het+0.32"
+  },
+  {
+   "id": "l45",
+   "ai": "MC",
+   "chu": "Con cá dẹp lép như tờ giấy. Khách cầm lên, lật qua lật lại.",
+   "t": "@l44.het+1.05"
+  },
+  {
+   "id": "l46",
+   "ai": "Chị Lưới",
+   "chu": "Anh ơi, con này… em gấp đôi lại mang về được hả?",
+   "t": "@l45.het+0.32",
+   "cam": "tò mò",
+   "vai": "c9v1"
+  },
+  {
+   "id": "l47",
+   "ai": "MC",
+   "chu": "Bà Bán Cá cũng không khá hơn. Nóng quá. Lửa táp vào mặt. Bà quen nước, không quen lửa. Bà múc nước sông vào tôi kiếm, tôi luôn cả rong, cả tép.",
+   "t": "@l46.het+0.55"
+  },
+  {
+   "id": "l48",
+   "ai": "MC",
+   "chu": "Kiếm ra lò, sáng loáng, mà thoang thoảng mùi cá.",
+   "t": "@l47.het+0.32"
+  },
+  {
+   "id": "l49",
+   "ai": "MC",
+   "chu": "Đệ tử các phái lãnh kiếm về, vừa rút khỏi vỏ, mười con mèo chạy theo. Có anh đang đấu kiếm dở, phải xin dừng, vì con mèo ngồi lên mũi kiếm.",
+   "t": "@l48.het+0.32"
+  },
+  {
+   "id": "l50",
+   "ai": "MC",
+   "chu": "Bà lỡ tay làm rơi con cá vào lò. Bà gắp ra, đập theo thói quen. Keng. Con cá thành sắt. Bà nhìn con cá sắt, thở dài, bỏ vào giỏ. Cá thì vẫn là cá.",
+   "t": "@l49.het+0.32"
+  },
+  {
+   "id": "l51",
+   "ai": "MC",
+   "chu": "Trên mái đình thì có con trâu.",
+   "t": "@l50.het+0.55"
+  },
+  {
+   "id": "l52",
+   "ai": "MC",
+   "chu": "Người ta phải dùng tám sợi dây mới kéo được nó lên. Nó đứng trên nóc, bốn chân bám chặt, mắt nhắm nghiền. Mỗi lần gió thổi, nó kêu một tiếng rất nhỏ.",
+   "t": "@l51.het+0.32"
+  },
+  {
+   "id": "l53",
+   "ai": "MC",
+   "chu": "Anh Thợ Ngói bốc thăm trúng đi cày, đang kéo cái bừa dưới ruộng, nói vọng lên.",
+   "t": "@l52.het+0.32"
+  },
+  {
+   "id": "l54",
+   "ai": "Anh Thợ Ngói",
+   "chu": "Đừng nhìn xuống! Trâu ơi! Đừng nhìn xuống!",
+   "t": "@l53.het+0.32",
+   "cam": "lo lắng",
+   "vai": "c11v2"
+  },
+  {
+   "id": "l55",
+   "ai": "MC",
+   "chu": "Nghe vậy, nó nhìn xuống.",
+   "t": "@l54.het+0.32"
+  },
+  {
+   "id": "l56",
+   "ai": "MC",
+   "chu": "Cái mái đình có thêm một lỗ thủng hình con trâu. Từ trong lỗ nhìn lên, trời rất xanh.",
+   "t": "@l55.het+1.05"
+  },
+  {
+   "id": "l57",
+   "ai": "MC",
+   "chu": "Ở quán trọ, Bưu Tá bưng mâm ra. Anh có cái tật hay lạc địa chỉ. Hóa ra tật đó không thuộc về nghề. Nó thuộc về anh.",
+   "t": "@l56.het+0.55"
+  },
+  {
+   "id": "l58",
+   "ai": "MC",
+   "chu": "Bàn một gọi bún, anh đem cho bàn sáu. Bàn sáu gọi cháo, anh đem ra chợ. Khách Số 7 gọi một ấm trà lúc sáng, tới trưa anh mới mang tới, mà là mang tới nhà ông.",
+   "t": "@l57.het+0.32"
+  },
+  {
+   "id": "l59",
+   "ai": "Chủ Quán",
+   "chu": "Cái bàn đó ở ngay trước mặt cậu!",
+   "t": "@l58.het+0.32",
+   "cam": "căng thẳng",
+   "vai": "c12v1"
+  },
+  {
+   "id": "l60",
+   "ai": "Bưu Tá",
+   "chu": "Dạ… trên bàn không có ghi số nhà.",
+   "t": "@l59.het+0.32",
+   "cam": "mệt mỏi",
+   "vai": "c12v0"
+  },
+  {
+   "id": "l61",
+   "ai": "MC",
+   "chu": "Còn Tiểu Nhị đi đưa thư, theo thói quen cứ tới nhà nào cũng hỏi: dạ anh chị dùng gì ạ?",
+   "t": "@l60.het+0.32"
+  },
+  {
+   "id": "l62",
+   "ai": "MC",
+   "chu": "Dưới ruộng, Anh Thợ Ngói kéo bừa thay trâu. Anh quen đi trên mái, chỗ nào khô là bước. Ruộng thì không có chỗ nào khô.",
+   "t": "@l61.het+0.55"
+  },
+  {
+   "id": "l63",
+   "ai": "MC",
+   "chu": "Anh đi một bước, lún một bước. Chân rút lên được, dép ở lại.",
+   "t": "@l62.het+0.32"
+  },
+  {
+   "id": "l64",
+   "ai": "MC",
+   "chu": "Còn Chú Cày bốc trúng nghề hớt tóc. Chú chỉ biết đi thẳng. Chú cầm kéo, đặt ở trán khách, đẩy một đường từ trước ra sau. Rồi chú quay đầu, đẩy một đường nữa.",
+   "t": "@l63.het+0.32"
+  },
+  {
+   "id": "l65",
+   "ai": "Chú Cày",
+   "chu": "Xong! Thẳng tắp! Anh muốn gieo gì lên đó thì gieo!",
+   "t": "@l64.het+0.32",
+   "cam": "vui",
+   "vai": "c13v2"
+  },
+  {
+   "id": "l66",
+   "ai": "MC",
+   "chu": "Ông khách soi gương. Trên đầu ông có bốn luống. Ông không khóc, ông chỉ hỏi bao giờ thì tới mùa.",
+   "t": "@l65.het+0.32"
+  },
+  {
+   "id": "l67",
+   "ai": "MC",
+   "chu": "Tới chiều thì bụng cả làng cùng réo.",
+   "t": "@l66.het+0.55"
+  },
+  {
+   "id": "l68",
+   "ai": "MC",
+   "chu": "Cá thì dẹp lép. Bún thì ở nhà người khác. Bà Xôi bốc trúng nghề đánh trống, giờ đang ngồi trên đình đánh trống. Người bốc trúng nghề nấu xôi là Ông Trưởng Ca. Ông gác đêm cả đời, chưa từng thấy hạt nếp.",
+   "t": "@l67.het+0.32"
+  },
+  {
+   "id": "l69",
+   "ai": "Ông Trưởng Ca",
+   "chu": "Tôi nấu theo giờ. Ba canh giờ. Nó thành… cái này.",
+   "t": "@l68.het+0.32",
+   "cam": "lo lắng",
+   "vai": "c14v1"
+  },
+  {
+   "id": "l70",
+   "ai": "MC",
+   "chu": "Cái này là một cục đen thui, gõ vào nghe cốc cốc. Ông Đô Vật đang đá chân, đá trúng, què luôn chân đó. Coi như khỏi bệnh.",
+   "t": "@l69.het+0.32"
+  },
+  {
+   "id": "l71",
+   "ai": "MC",
+   "chu": "Trong lớp, Thầy Lang ngồi dưới gầm bàn.",
+   "t": "@l70.het+0.55"
+  },
+  {
+   "id": "l72",
+   "ai": "MC",
+   "chu": "Thầy đã thử hết cách. Thầy kê đơn cho cả lớp uống nước lá cho bớt nghịch. Chúng uống xong thì nghịch khỏe hơn.",
+   "t": "@l71.het+0.32"
+  },
+  {
+   "id": "l73",
+   "ai": "MC",
+   "chu": "Cu Hỏi chui xuống gầm bàn ngồi cạnh thầy.",
+   "t": "@l72.het+0.32"
+  },
+  {
+   "id": "l74",
+   "ai": "Cu Hỏi",
+   "chu": "Thầy ơi, vì sao thầy trốn ạ?",
+   "t": "@l73.het+0.32",
+   "cam": "tò mò",
+   "vai": "c15v1"
+  },
+  {
+   "id": "l75",
+   "ai": "Thầy Lang",
+   "chu": "Ta không trốn. Ta đang tĩnh dưỡng. Con cho ta hỏi. Thầy Đồ các con… ngày nào cũng thế này hả?",
+   "t": "@l74.het+0.32",
+   "cam": "mệt mỏi",
+   "vai": "c15v0"
+  },
+  {
+   "id": "l76",
+   "ai": "MC",
+   "chu": "Cu Hỏi gật đầu. Thầy Lang ngồi ngẩn ra. Hai mươi năm nay, Thầy Đồ tối nào cũng ghé mua thuốc đau đầu. Thầy cứ tưởng ông ấy đọc sách nhiều quá.",
+   "t": "@l75.het+0.32"
+  },
+  {
+   "id": "l77",
+   "ai": "MC",
+   "chu": "Bên nhà thuốc, Bà Ru Cháu bế Bé Út vào. Đứa bé nóng ran, ho khò khè. Bà không cười đùa. Bà nhìn thẳng vào Thầy Đồ.",
+   "t": "@l76.het+0.55"
+  },
+  {
+   "id": "l78",
+   "ai": "Bà Ru Cháu",
+   "chu": "Thầy ơi, cháu nó sao thế thầy? Có nặng không thầy?",
+   "t": "@l77.het+0.32",
+   "cam": "lo lắng",
+   "vai": "c16v1"
+  },
+  {
+   "id": "l79",
+   "ai": "MC",
+   "chu": "Thầy Đồ lật sách. Chữ nào thầy cũng đọc được. Mà thầy không biết chữ nào là chữ đúng. Tay thầy cầm cái kim, run lên.",
+   "t": "@l78.het+0.32"
+  },
+  {
+   "id": "l80",
+   "ai": "MC",
+   "chu": "Chấm bài sai thì gạch đi, viết lại. Còn đây là đứa bé. Không có mực đỏ nào gạch lại được.",
+   "t": "@l79.het+0.32"
+  },
+  {
+   "id": "l81",
+   "ai": "Thầy Đồ",
+   "chu": "Chị chờ tôi. Tôi… tôi đi gọi thầy lang. Thầy lang thật.",
+   "t": "@l80.het+0.32",
+   "cam": "sợ hãi",
+   "vai": "c16v0"
+  },
+  {
+   "id": "l82",
+   "ai": "MC",
+   "chu": "Thầy Đồ chạy ra đường. Thầy Lang cũng vừa từ lớp chạy ra, tóc dính đầy giấy. Hai người đâm sầm vào nhau giữa ngõ.",
+   "t": "@l81.het+0.55"
+  },
+  {
+   "id": "l83",
+   "ai": "Thầy Đồ",
+   "chu": "Ông ơi cứu đứa bé!",
+   "t": "@l82.het+0.32",
+   "cam": "căng thẳng",
+   "vai": "c17v0"
+  },
+  {
+   "id": "l84",
+   "ai": "Thầy Lang",
+   "chu": "Ông ơi cứu tôi!",
+   "t": "@l83.het+0.32",
+   "cam": "căng thẳng",
+   "vai": "c17v1"
+  },
+  {
+   "id": "l85",
+   "ai": "MC",
+   "chu": "Họ nhìn nhau. Không ai cười nổi. Nhưng võ công thì phải tới nửa đêm mới đổi về. Bây giờ cái tay bắt mạch giỏi nhất làng đang nằm ở người ông đồ. Còn cái đầu biết mạch nào là mạch nào, thì nằm ở ông lang.",
+   "t": "@l84.het+0.32"
+  },
+  {
+   "id": "l86",
+   "ai": "Thầy Lang",
+   "chu": "Vậy thì mình đi chung. Ông cầm kim. Tôi nói, ông làm.",
+   "t": "@l85.het+0.32",
+   "cam": "quyết đoán",
+   "vai": "c17v1"
+  },
+  {
+   "id": "l87",
+   "ai": "MC",
+   "chu": "Trên đình, Bà Xôi đánh trống. Nghề này nghe nói dễ nhất, chỉ cần có tay.",
+   "t": "@l86.het+0.55"
+  },
+  {
+   "id": "l88",
+   "ai": "MC",
+   "chu": "Bà đánh như giã nếp. Bịch, bịch, bịch. Đều, nặng, không nghỉ. Dưới làng, người nghe một hồi tưởng có giặc, chạy ra gốc đa. Nghe hai hồi tưởng có cưới, chạy về thay áo. Nghe ba hồi, có bà cụ đem chiếu ra ngồi chờ hát chèo.",
+   "t": "@l87.het+0.32"
+  },
+  {
+   "id": "l89",
+   "ai": "Cụ Chuông",
+   "chu": "Bà ơi, trống giờ Ngọ có ba tiếng thôi bà. Bà đánh bốn trăm rồi.",
+   "t": "@l88.het+0.32",
+   "cam": "lo lắng",
+   "vai": "c18v3"
+  },
+  {
+   "id": "l90",
+   "ai": "Bà Xôi",
+   "chu": "Trời ơi tôi có biết đâu! Ở bếp thì giã tới khi nào dẻo mới được ngừng!",
+   "t": "@l89.het+0.32",
+   "cam": "mệt mỏi",
+   "vai": "c18v0"
+  },
+  {
+   "id": "l91",
+   "ai": "MC",
+   "chu": "Bà ngồi thở. Bụng bà réo. Bà nhìn xuống chợ, không thấy khói bếp của mình. Lần đầu tiên bà biết, cái chợ không có khói bếp nó trống tới mức nào.",
+   "t": "@l90.het+0.32"
+  },
+  {
+   "id": "l92",
+   "ai": "Thầy Lang",
+   "chu": "Dưới xương đòn, hai lóng tay. Nghiêng kim. Đừng nhìn tôi, nhìn đứa bé.",
+   "t": "@l91.het+0.55",
+   "cam": "bình tĩnh",
+   "vai": "c19v1"
+  },
+  {
+   "id": "l93",
+   "ai": "MC",
+   "chu": "Bàn tay Thầy Đồ không run nữa. Lạ lắm, có người nói bên tai thì tay nó yên.",
+   "t": "@l92.het+0.32"
+  },
+  {
+   "id": "l94",
+   "ai": "MC",
+   "chu": "Từng cây kim xuống. Bé Út ho một tiếng, rồi thở ra, êm dần. Mồ hôi rịn trên trán nó.",
+   "t": "@l93.het+0.32"
+  },
+  {
+   "id": "l95",
+   "ai": "MC",
+   "chu": "Bà Ru Cháu ngồi thụp xuống, ôm con, khóc không thành tiếng. Hai ông thầy cũng ngồi bệt xuống đất, lưng dựa vào nhau.",
+   "t": "@l94.het+0.32"
+  },
+  {
+   "id": "l96",
+   "ai": "Thầy Đồ",
+   "chu": "Hai mươi năm nay, đêm nào ông cũng run như thế à?",
+   "t": "@l95.het+0.32",
+   "cam": "ấm áp",
+   "vai": "c19v0"
+  },
+  {
+   "id": "l97",
+   "ai": "Thầy Lang",
+   "chu": "Đêm nào cũng run. Chỉ là tôi không nói cho ai biết.",
+   "t": "@l96.het+0.32",
+   "cam": "ấm áp",
+   "vai": "c19v1"
+  },
+  {
+   "id": "l98",
+   "ai": "MC",
+   "chu": "Chuyện hai ông thầy chạy khắp làng trước cả hai ông. Ngoài đường, người ta bắt đầu đi tìm nhau.",
+   "t": "@l97.het+0.55"
+  },
+  {
+   "id": "l99",
+   "ai": "MC",
+   "chu": "Tiểu Nhị đi tìm Bưu Tá. Người biết đường thì không biết bưng, người biết bưng thì không biết đường. Hai người khoác vai nhau đi từng nhà, một người chỉ, một người bưng. Lần đầu tiên trong lịch sử, thư tới đúng nhà, mà còn kèm theo bún.",
+   "t": "@l98.het+0.32"
+  },
+  {
+   "id": "l100",
+   "ai": "Tiểu Nhị",
+   "chu": "Ơ, làm thế này nhanh hơn mọi ngày luôn anh!",
+   "t": "@l99.het+0.32",
+   "cam": "vui",
+   "vai": "c20v3"
+  },
+  {
+   "id": "l101",
+   "ai": "MC",
+   "chu": "Anh Thợ Ngói thì leo lên nóc đình, ngồi cạnh con trâu, chỉ cho nó từng viên một. Con trâu đưa ngói bằng sừng. Nó vẫn nhắm mắt. Nhưng nó không kêu nữa.",
+   "t": "@l100.het+0.32"
+  },
+  {
+   "id": "l102",
+   "ai": "MC",
+   "chu": "Ngoài bến sông, Thợ Rèn ngồi cạnh cái sạp tan hoang. Mặt ông in đầy vảy cá. Ông đang cố gắp một cái xương ra khỏi ngón tay.",
+   "t": "@l101.het+0.55"
+  },
+  {
+   "id": "l103",
+   "ai": "MC",
+   "chu": "Bà Bán Cá đi tới, hai bàn tay quấn khăn. Bà bị bỏng.",
+   "t": "@l102.het+0.32"
+  },
+  {
+   "id": "l104",
+   "ai": "MC",
+   "chu": "Họ không ai nói câu hồi sáng nữa. Họ ngồi xuống cạnh nhau, nhìn ra sông.",
+   "t": "@l103.het+0.32"
+  },
+  {
+   "id": "l105",
+   "ai": "Thợ Rèn",
+   "chu": "Bà dậy mấy giờ để lấy cá?",
+   "t": "@l104.het+0.32",
+   "cam": "buồn",
+   "vai": "c21v1"
+  },
+  {
+   "id": "l106",
+   "ai": "Bà Bán Cá",
+   "chu": "Hai giờ sáng. Còn ông, đứng lò từ mấy giờ?",
+   "t": "@l105.het+0.32",
+   "cam": "bình tĩnh",
+   "vai": "c21v0"
+  },
+  {
+   "id": "l107",
+   "ai": "Thợ Rèn",
+   "chu": "Ba giờ.",
+   "t": "@l106.het+0.32",
+   "cam": "bình tĩnh",
+   "vai": "c21v1"
+  },
+  {
+   "id": "l108",
+   "ai": "MC",
+   "chu": "Hai người nghĩ một lúc. Hóa ra mấy chục năm nay, khi cả làng còn ngủ, chỉ có hai cái bếp sáng đèn. Một cái ở bến sông. Một cái ở đầu ngõ. Cách nhau có một con đường, mà không ai biết.",
+   "t": "@l107.het+0.32"
+  },
+  {
+   "id": "l109",
+   "ai": "MC",
+   "chu": "Còn hai canh giờ nữa mới tới nửa đêm. Ngoài lò còn một việc chưa xong. Cái lưỡi cày của Chú Cày, mai phải ra đồng.",
+   "t": "@l108.het+0.55"
+  },
+  {
+   "id": "l110",
+   "ai": "MC",
+   "chu": "Thợ Rèn đắp lá thuốc lên tay bà, buộc lại. Ông kéo cái bễ. Ông không có sức, nhưng ông còn con mắt.",
+   "t": "@l109.het+0.32"
+  },
+  {
+   "id": "l111",
+   "ai": "Thợ Rèn",
+   "chu": "Chờ đã. Đỏ quá thì chưa được. Chờ nó ngả sang màu cam, như vỏ quýt. Rồi. Giờ thì đập. Nhẹ thôi. Như bà vỗ trẻ con.",
+   "t": "@l110.het+0.32",
+   "cam": "bình tĩnh",
+   "vai": "c22v1"
+  },
+  {
+   "id": "l112",
+   "ai": "MC",
+   "chu": "Bà đập. Keng. Keng. Từng tiếng một, nhỏ và đều.",
+   "t": "@l111.het+0.32"
+  },
+  {
+   "id": "l113",
+   "ai": "MC",
+   "chu": "Kiếm Lười đứng ngoài cửa sổ nhìn vào. Nó thấy một bà bán cá với một ông thợ rèn chụm đầu bên ánh lửa. Nó nhìn mãi, quên cả đi ngủ.",
+   "t": "@l112.het+0.32"
+  },
+  {
+   "id": "l114",
+   "ai": "MC",
+   "chu": "Cái lưỡi cày đó, sau này Chú Cày dùng được mười hai năm.",
+   "t": "@l113.het+0.32"
+  },
+  {
+   "id": "l115",
+   "ai": "MC",
+   "chu": "Nửa đêm, trống đình đánh mười hai tiếng. Cả làng đứng quanh cái hòm thăm, mặt mũi lem luốc, tóc tai cháy sém, áo dính mực, dính vảy, dính xôi.",
+   "t": "@l114.het+0.55"
+  },
+  {
+   "id": "l116",
+   "ai": "MC",
+   "chu": "Ba trăm lá thăm cùng lóe sáng. Võ của ai về nhà người nấy.",
+   "t": "@l115.het+0.32"
+  },
+  {
+   "id": "l117",
+   "ai": "MC",
+   "chu": "Thợ Rèn nắm bàn tay lại. Búa của ông, sức của ông. Ông suýt hôn cái bàn tay.",
+   "t": "@l116.het+1.05"
+  },
+  {
+   "id": "l118",
+   "ai": "MC",
+   "chu": "Thầy Đồ chạm vào cây thước. Thầy Lang chạm vào gối bắt mạch. Ai cũng thở ra một hơi, như người đi xa về tới ngõ nhà mình.",
+   "t": "@l117.het+0.32"
+  },
+  {
+   "id": "l119",
+   "ai": "MC",
+   "chu": "Việc đầu tiên là ăn. Bà Xôi bỏ dùi trống, chạy về nhóm bếp lúc nửa đêm. Bà Bán Cá chặt cá. Cô Bún nhúng bún.",
+   "t": "@l118.het+0.55"
+  },
+  {
+   "id": "l120",
+   "ai": "MC",
+   "chu": "Ba trăm người ngồi ăn dưới đèn lồng. Không ai kêu mặn, không ai chê nhạt. Ông Trưởng Ca cầm nắm xôi, nhìn từng hạt, ăn rất chậm.",
+   "t": "@l119.het+0.32"
+  },
+  {
+   "id": "l121",
+   "ai": "Ông Trưởng Ca",
+   "chu": "Dẻo quá bà ơi. Xưa nay tôi ăn xôi bà, mà tôi không biết là nó khó tới vậy.",
+   "t": "@l120.het+0.32",
+   "cam": "ấm áp",
+   "vai": "c24v1"
+  },
+  {
+   "id": "l122",
+   "ai": "MC",
+   "chu": "Bà Xôi quay đi, giả vờ thổi lửa. Ba chục năm nấu xôi, hôm nay bà mới nghe câu đó.",
+   "t": "@l121.het+0.32"
+  },
+  {
+   "id": "l123",
+   "ai": "MC",
+   "chu": "Dọn dẹp mất hai tuần. Cái lỗ hình con trâu phải lợp lại. Ba chục thanh kiếm phải ngâm chanh. Bốn chục lá thư giao nhầm, phải đi xin lỗi bốn chục nhà.",
+   "t": "@l122.het+0.55"
+  },
+  {
+   "id": "l124",
+   "ai": "MC",
+   "chu": "Còn Ông Đô Vật, chân đã khỏi, nhưng hễ nghe ai nói câu có chủ ngữ là chân ông lại giật một cái.",
+   "t": "@l123.het+0.32"
+  },
+  {
+   "id": "l125",
+   "ai": "MC",
+   "chu": "Thầy Lang từ đó không bao giờ tính tiền thuốc đau đầu của Thầy Đồ nữa.",
+   "t": "@l124.het+0.32"
+  },
+  {
+   "id": "l126",
+   "ai": "MC",
+   "chu": "Ba giờ sáng hôm sau, trời còn tối mịt. Bà Bán Cá đang dọn hàng thì thấy có ánh đèn đi tới.",
+   "t": "@l125.het+0.55"
+  },
+  {
+   "id": "l127",
+   "ai": "MC",
+   "chu": "Thợ Rèn xách một ấm chè nóng. Trong tay kia là con dao của bà, ông đã mài lại.",
+   "t": "@l126.het+0.32"
+  },
+  {
+   "id": "l128",
+   "ai": "Thợ Rèn",
+   "chu": "Tôi thấy nó hơi cùn. Với lại… tôi dậy rồi, cũng phải đi ngang.",
+   "t": "@l127.het+0.32",
+   "cam": "ấm áp",
+   "vai": "c26v1"
+  },
+  {
+   "id": "l129",
+   "ai": "MC",
+   "chu": "Lò rèn ở hướng ngược lại. Bà không nói gì. Bà rót hai chén chè.",
+   "t": "@l128.het+0.32"
+  },
+  {
+   "id": "l130",
+   "ai": "MC",
+   "chu": "Nhìn từ xa thì nghề ai cũng nhẹ. Phải đứng vào đúng chỗ người ta đứng, mới biết cái bóng mát đó nóng tới cỡ nào.",
+   "t": "@l129.het+0.32"
+  },
+  {
+   "id": "l131",
+   "ai": "MC",
+   "chu": "Cả làng đồng lòng khóa cái hòm thăm lại. Nhưng có một người chưa đổi. Hôm đó ông bận chủ trì.",
+   "t": "@l130.het+0.55"
+  },
+  {
+   "id": "l132",
+   "ai": "Cô Bảy",
+   "chu": "Loa làng thông báo! Dân làng đề nghị, Minh chủ cũng phải bốc thăm!",
+   "t": "@l131.het+0.32",
+   "cam": "vui",
+   "vai": "c27v1"
+  },
+  {
+   "id": "l133",
+   "ai": "MC",
+   "chu": "Minh chủ tái mặt, thò tay vào hòm. Ông rút ra một lá. Ông mở ra. Ông ngồi phịch xuống.",
+   "t": "@l132.het+0.32"
+  },
+  {
+   "id": "l134",
+   "ai": "MC",
+   "chu": "Ba giờ sáng mai ông phải lên nóc nhà gáy rồi bà con ơi! Đăng ký kênh Võ Lâm Luận Kiếm, rồi nhớ đặt đồng hồ dậy nghe Minh chủ gáy với tôi nhé!",
+   "t": "@l133.het+0.32"
+  }
+ ],
+ "moc": {},
+ "canh": [
+  {
+   "id": "c1",
+   "t": 0,
+   "boi_canh": "Lò rèn",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c1v0",
+     "ten": "Thợ Rèn",
+     "cho": [
+      -1.35,
+      0,
+      0.55
+     ],
+     "huong": 0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l3-.05",
+       "dt": "Khoanh tay lườm"
+      },
+      {
+       "t": "@l3.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l3-.1",
+       "nm": "ranh"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l4",
+       "ai": "c1v1"
+      }
+     ]
+    },
+    {
+     "id": "c1v1",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      0.0,
+      0,
+      0.37
+     ],
+     "huong": -0.0,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l2-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l2.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l2:Ông-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l2.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l4.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l4-.1",
+       "nm": "cuoi"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l3",
+       "ai": "c1v0"
+      }
+     ]
+    },
+    {
+     "id": "c1v2",
+     "ten": "Thầy Đồ",
+     "cho": [
+      1.35,
+      0,
+      0.55
+     ],
+     "huong": -0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l5-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l5.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l3",
+       "ai": "c1v0"
+      },
+      {
+       "t": "@l4",
+       "ai": "c1v1"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Búa",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Đe",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Cá to",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Tia lửa",
+     "t": "@l5",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l5+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "chu",
+     "t": 0.25,
+     "dai": 2.6,
+     "chu": "Hòm thăm",
+     "o": "man:0,-.66",
+     "rong": 0.32,
+     "vien": "#3a1f12",
+     "long": "#fff3cf",
+     "dap": 0
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": 0,
+     "kieu": "toan",
+     "ai": [
+      "c1v0",
+      "c1v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l2-.12",
+     "kieu": "hat",
+     "ai": [
+      "c1v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l2:Thợ-.06",
+     "kieu": "lia",
+     "ai": [
+      "c1v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l2:Ông-.06",
+     "kieu": "vong",
+     "ai": [
+      "c1v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l3-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c1v0"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l4-.12",
+     "kieu": "trung",
+     "ai": [
+      "c1v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l5-.12",
+     "kieu": "tren",
+     "ai": [
+      "c1v2"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l5:Một-.06",
+     "kieu": "trung",
+     "ai": [
+      "c1v2"
+     ],
+     "goc": 8
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "t": "@l6-.2",
+   "boi_canh": "Sân đình",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c2v0",
+     "ten": "Minh chủ",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l7-.05",
+       "dt": "chỉ tay"
+      },
+      {
+       "t": "@l7.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l9:Võ-.06",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l9.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l7-.1",
+       "nm": "gan"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c2v1",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l7",
+       "ai": "c2v0"
+      }
+     ]
+    },
+    {
+     "id": "c2v2",
+     "ten": "Thợ Rèn",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l7",
+       "ai": "c2v0"
+      }
+     ]
+    },
+    {
+     "id": "c2v3",
+     "ten": "Thầy Đồ",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l7",
+       "ai": "c2v0"
+      }
+     ]
+    },
+    {
+     "id": "c2v4",
+     "ten": "Thầy Lang",
+     "cho": [
+      1.0,
+      0,
+      -1.15
+     ],
+     "huong": -0.32,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l7",
+       "ai": "c2v0"
+      }
+     ]
+    },
+    {
+     "id": "c2v5",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l7",
+       "ai": "c2v0"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l6-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l6:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l8-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l9-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l9:Ai-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l9:Võ-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Hòm thăm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Ấn ngọc",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Loa làng",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Dấu mộc rơi",
+     "t": "@l9",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c2v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l6:Ông-.06",
+     "kieu": "day",
+     "ai": [
+      "c2v0",
+      "c2v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l7-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c2v0"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l8-.12",
+     "kieu": "hat",
+     "ai": [
+      "c2v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l9-.12",
+     "kieu": "lia",
+     "ai": [
+      "c2v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l9:Ai-.06",
+     "kieu": "vong",
+     "ai": [
+      "c2v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l9:Võ-.06",
+     "kieu": "tren",
+     "ai": [
+      "c2v0"
+     ],
+     "goc": -26
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "t": "@l10-.2",
+   "boi_canh": "Sân đình",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c3v0",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ]
+    },
+    {
+     "id": "c3v1",
+     "ten": "Thợ Rèn",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ]
+    },
+    {
+     "id": "c3v2",
+     "ten": "Thầy Đồ",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ]
+    },
+    {
+     "id": "c3v3",
+     "ten": "Thầy Lang",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ]
+    },
+    {
+     "id": "c3v4",
+     "ten": "Tiểu Nhị",
+     "cho": [
+      1.0,
+      0,
+      -1.15
+     ],
+     "huong": -0.32,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l12:Bưu-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l12.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l13-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l13.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ]
+    },
+    {
+     "id": "c3v5",
+     "ten": "Bưu Tá",
+     "cho": [
+      -1.0,
+      0,
+      -1.4
+     ],
+     "huong": 0.32,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ]
+    },
+    {
+     "id": "c3v6",
+     "ten": "Cô Bảy",
+     "cho": [
+      1.8,
+      0,
+      -1.15
+     ],
+     "huong": -0.58,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l10-.05",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l10.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l11-.12",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l11.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l14-.05",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l14.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l15-.12",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l15.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l10-.1",
+       "nm": "vui"
+      },
+      {
+       "t": "@l14-.1",
+       "nm": "ngo"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c3v7",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l10",
+       "ai": "c3v6"
+      },
+      {
+       "t": "@l14",
+       "ai": "c3v6"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l11-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l11:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l11:Bà-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l12-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l12:Tiểu-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l12:Bưu-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l13-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l13:Nó-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l13:Cô-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l15-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l15:Nó-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Hòm thăm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Tạp dề",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Kim châm",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Búa",
+     "tu_dat": 3
+    },
+    {
+     "id": "d4",
+     "ten": "Thước kẻ",
+     "tu_dat": 4
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Đổi vai lóe sáng",
+     "t": "@l15",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "trung",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l11-.12",
+     "kieu": "tren",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l11:Ông-.06",
+     "kieu": "trung",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l11:Bà-.06",
+     "kieu": "day",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l12-.12",
+     "kieu": "trung",
+     "ai": [
+      "c3v2"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l12:Tiểu-.06",
+     "kieu": "day",
+     "ai": [
+      "c3v3"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l12:Bưu-.06",
+     "kieu": "hat",
+     "ai": [
+      "c3v4"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l13-.12",
+     "kieu": "day",
+     "ai": [
+      "c3v4"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l13:Nó-.06",
+     "kieu": "hat",
+     "ai": [
+      "c3v4"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l13:Cô-.06",
+     "kieu": "lia",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l14-.12",
+     "kieu": "trung",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l15-.12",
+     "kieu": "lia",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l15:Nó-.06",
+     "kieu": "vong",
+     "ai": [
+      "c3v6"
+     ],
+     "goc": 18
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "t": "@l16-.2",
+   "boi_canh": "Bến sông",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c4v0",
+     "ten": "Thợ Rèn",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l16+.05",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l16-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l16.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l18:Con-.06",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l18.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l20-.05",
+       "dt": "Gãi đầu ngơ ngác"
+      },
+      {
+       "t": "@l20.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l20-.1",
+       "nm": "lo"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c4v1",
+     "ten": "Cô Hai Rau Răm",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l20",
+       "ai": "c4v0"
+      }
+     ]
+    },
+    {
+     "id": "c4v2",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l20",
+       "ai": "c4v0"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l16-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l16:Gió-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l16:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l17-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l18-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l18:Con-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l19-.12",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Sạp cá",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Cá to",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Dao phay",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "chu",
+     "t": "@l18.het+.02",
+     "dai": 0.95,
+     "chu": "BẸP",
+     "o": "man:0,.50",
+     "rong": 0.6
+    },
+    {
+     "loai": "kho:Cá nhảy",
+     "t": "@l20",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Nước bắn",
+     "t": "@l20+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "chu",
+     "t": "@l16+0.050",
+     "dai": 2.6,
+     "chu": "Buổi sáng dễ dàng",
+     "o": "man:0,-.66",
+     "rong": 0.59,
+     "vien": "#3a1f12",
+     "long": "#fff3cf",
+     "dap": 0
+    }
+   ],
+   "rung": [
+    {
+     "t": "@l18.het+.02",
+     "k": 0.05,
+     "d": 0.4
+    }
+   ],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l16:Gió-.06",
+     "kieu": "tren",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l16:Ông-.06",
+     "kieu": "trung",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l17-.12",
+     "kieu": "tren",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l18-.12",
+     "kieu": "trung",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l18:Con-.06",
+     "kieu": "day",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l19-.12",
+     "kieu": "day",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l20-.12",
+     "kieu": "trung",
+     "ai": [
+      "c4v0"
+     ],
+     "goc": 16
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "t": "@l21-.2",
+   "boi_canh": "Lò rèn",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c5v0",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l21-.12",
+       "dt": "cầm đồ"
+      },
+      {
+       "t": "@l21.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l23:Thanh-.06",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l23.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l25.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l25-.1",
+       "nm": "cuoi"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c5v1",
+     "ten": "Kiếm Lười",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l24-.12",
+       "dt": "ngủ"
+      },
+      {
+       "t": "@l24.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l24:Nó-.06",
+       "dt": "rón rén"
+      },
+      {
+       "t": "@l24.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l24:Mười-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l24.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l25",
+       "ai": "c5v0"
+      }
+     ]
+    },
+    {
+     "id": "c5v2",
+     "ten": "Đệ tử các phái",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l25",
+       "ai": "c5v0"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l21-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l22-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l22:Bà-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l23-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l23:Thanh-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l24-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l24:Nó-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l24:Mười-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Búa",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Đe",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Bễ lò",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Kiếm cũ",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "chu",
+     "t": "@l22.het+.02",
+     "dai": 0.95,
+     "chu": "KEEENG",
+     "o": "man:0,.50",
+     "rong": 0.8
+    },
+    {
+     "loai": "kho:Tia lửa",
+     "t": "@l25",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Rung đất",
+     "t": "@l25+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [
+    {
+     "t": "@l22.het+.02",
+     "k": 0.05,
+     "d": 0.4
+    }
+   ],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c5v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l22-.12",
+     "kieu": "vong",
+     "ai": [
+      "c5v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l22:Bà-.06",
+     "kieu": "tren",
+     "ai": [
+      "c5v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l23-.12",
+     "kieu": "tren",
+     "ai": [
+      "c5v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l23:Thanh-.06",
+     "kieu": "trung",
+     "ai": [
+      "c5v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l24-.12",
+     "kieu": "trung",
+     "ai": [
+      "c5v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l24:Nó-.06",
+     "kieu": "day",
+     "ai": [
+      "c5v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l24:Mười-.06",
+     "kieu": "hat",
+     "ai": [
+      "c5v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l25-.12",
+     "kieu": "can",
+     "ai": [
+      "c5v0"
+     ],
+     "goc": -16
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "t": "@l26-.2",
+   "boi_canh": "Lớp Thầy Đồ",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c6v0",
+     "ten": "Thầy Lang",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l26-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l26.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l27-.05",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l27.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l27-.1",
+       "nm": "vui"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l28",
+       "ai": "c6v1"
+      }
+     ]
+    },
+    {
+     "id": "c6v1",
+     "ten": "Cu Hỏi",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l28-.05",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l28.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l28-.1",
+       "nm": "ngo"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l27",
+       "ai": "c6v0"
+      }
+     ]
+    },
+    {
+     "id": "c6v2",
+     "ten": "Trò Thước",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l27",
+       "ai": "c6v0"
+      },
+      {
+       "t": "@l28",
+       "ai": "c6v1"
+      }
+     ]
+    },
+    {
+     "id": "c6v3",
+     "ten": "Trò Phấn",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l27",
+       "ai": "c6v0"
+      },
+      {
+       "t": "@l28",
+       "ai": "c6v1"
+      }
+     ]
+    },
+    {
+     "id": "c6v4",
+     "ten": "Trẻ con làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l27",
+       "ai": "c6v0"
+      },
+      {
+       "t": "@l28",
+       "ai": "c6v1"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l26-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l26:Hai-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l26:Chỉ-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l29-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l29:Đứa-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l30-.12",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Bàn học tre",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Phấn",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Siêu thuốc",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Dấu hỏi quanh đầu",
+     "t": "@l30",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l30+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c6v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l26:Hai-.06",
+     "kieu": "lia",
+     "ai": [
+      "c6v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l26:Chỉ-.06",
+     "kieu": "vong",
+     "ai": [
+      "c6v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l27-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c6v0"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l28-.12",
+     "kieu": "trung",
+     "ai": [
+      "c6v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l29-.12",
+     "kieu": "tren",
+     "ai": [
+      "c6v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l29:Đứa-.06",
+     "kieu": "trung",
+     "ai": [
+      "c6v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l30-.12",
+     "kieu": "trung",
+     "ai": [
+      "c6v1"
+     ],
+     "goc": 8
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "t": "@l31-.2",
+   "boi_canh": "Nhà Thầy Lang",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c7v0",
+     "ten": "Thầy Đồ",
+     "cho": [
+      -1.35,
+      0,
+      0.55
+     ],
+     "huong": 0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l33.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l33-.1",
+       "nm": "cuoi"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l34",
+       "ai": "c7v1"
+      }
+     ]
+    },
+    {
+     "id": "c7v1",
+     "ten": "Ông Đô Vật",
+     "cho": [
+      0.0,
+      0,
+      0.37
+     ],
+     "huong": -0.0,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l34-.05",
+       "dt": "run sợ"
+      },
+      {
+       "t": "@l34.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l35:Mà-.06",
+       "dt": "viết"
+      },
+      {
+       "t": "@l35.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l35:Chân-.06",
+       "dt": "cầm đồ"
+      },
+      {
+       "t": "@l35.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l34-.1",
+       "nm": "so"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l33",
+       "ai": "c7v0"
+      }
+     ]
+    },
+    {
+     "id": "c7v2",
+     "ten": "Bà Trứng",
+     "cho": [
+      1.35,
+      0,
+      0.55
+     ],
+     "huong": -0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l33",
+       "ai": "c7v0"
+      },
+      {
+       "t": "@l34",
+       "ai": "c7v1"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Kim châm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Sách thuốc",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Đơn thuốc",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Sơ đồ huyệt",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Kim bay",
+     "t": "@l35",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l35+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c7v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l32-.12",
+     "kieu": "hat",
+     "ai": [
+      "c7v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l33-.12",
+     "kieu": "can",
+     "ai": [
+      "c7v0"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l34-.12",
+     "kieu": "trung",
+     "ai": [
+      "c7v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l35-.12",
+     "kieu": "tren",
+     "ai": [
+      "c7v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l35:Mà-.06",
+     "kieu": "trung",
+     "ai": [
+      "c7v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l35:Chân-.06",
+     "kieu": "day",
+     "ai": [
+      "c7v1"
+     ],
+     "goc": -18
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "t": "@l36-.2",
+   "boi_canh": "Đường làng",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c8v0",
+     "ten": "Tiểu Nhị",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l36-.12",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l36.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l36:Anh-.06",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l36.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l38-.05",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l38.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l38-.1",
+       "nm": "vui"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c8v1",
+     "ten": "Cô Ngại",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l38",
+       "ai": "c8v0"
+      }
+     ]
+    },
+    {
+     "id": "c8v2",
+     "ten": "Bà Thầy Bói",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l38",
+       "ai": "c8v0"
+      }
+     ]
+    },
+    {
+     "id": "c8v3",
+     "ten": "Chú Hóng",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l39:Chú-.06",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l39.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l38",
+       "ai": "c8v0"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Túi thư",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Lá thư",
+     "tu_dat": 1
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Má đỏ",
+     "t": "@l40",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Dấu hỏi quanh đầu",
+     "t": "@l40+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c8v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l36:Anh-.06",
+     "kieu": "day",
+     "ai": [
+      "c8v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l37-.12",
+     "kieu": "day",
+     "ai": [
+      "c8v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l37:Tới-.06",
+     "kieu": "hat",
+     "ai": [
+      "c8v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l38-.12",
+     "kieu": "trung",
+     "ai": [
+      "c8v0"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l39-.12",
+     "kieu": "lia",
+     "ai": [
+      "c8v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l39:Cả-.06",
+     "kieu": "vong",
+     "ai": [
+      "c8v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l39:Chú-.06",
+     "kieu": "tren",
+     "ai": [
+      "c8v3"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l40-.12",
+     "kieu": "vong",
+     "ai": [
+      "c8v3"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l40:Có-.06",
+     "kieu": "tren",
+     "ai": [
+      "c8v3"
+     ],
+     "goc": -26
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "t": "@l41-.2",
+   "boi_canh": "Bến sông",
+   "gio": "trưa",
+   "vai": [
+    {
+     "id": "c9v0",
+     "ten": "Thợ Rèn",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l43-.12",
+       "dt": "cầm đồ"
+      },
+      {
+       "t": "@l43.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l45:Khách-.06",
+       "dt": "cầm đồ"
+      },
+      {
+       "t": "@l45.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l46",
+       "ai": "c9v1"
+      }
+     ]
+    },
+    {
+     "id": "c9v1",
+     "ten": "Chị Lưới",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l46-.05",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l46.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l46-.1",
+       "nm": "ngo"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c9v2",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l46",
+       "ai": "c9v1"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l41-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l41:Thợ-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l42-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l42:Nhưng-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l42:Ruồi-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l43-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l44-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l44:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l45-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l45:Khách-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Sạp cá",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Cá to",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Búa",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Xô nước",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "chu",
+     "t": "@l44.het+.02",
+     "dai": 0.95,
+     "chu": "BỐP",
+     "o": "man:0,.50",
+     "rong": 0.6
+    },
+    {
+     "loai": "kho:Mùi hiện hình",
+     "t": "@l46",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Nắng gắt",
+     "t": "@l46+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "chu",
+     "t": "@l41+0.050",
+     "dai": 2.6,
+     "chu": "Buổi trưa khó dần",
+     "o": "man:0,-.66",
+     "rong": 0.59,
+     "vien": "#3a1f12",
+     "long": "#fff3cf",
+     "dap": 0
+    }
+   ],
+   "rung": [
+    {
+     "t": "@l44.het+.02",
+     "k": 0.05,
+     "d": 0.4
+    }
+   ],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c9v0",
+      "c9v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l41:Thợ-.06",
+     "kieu": "trung",
+     "ai": [
+      "c9v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l42-.12",
+     "kieu": "trung",
+     "ai": [
+      "c9v0",
+      "c9v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l42:Nhưng-.06",
+     "kieu": "day",
+     "ai": [
+      "c9v0",
+      "c9v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l42:Ruồi-.06",
+     "kieu": "hat",
+     "ai": [
+      "c9v0",
+      "c9v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l43-.12",
+     "kieu": "day",
+     "ai": [
+      "c9v0",
+      "c9v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l44-.12",
+     "kieu": "hat",
+     "ai": [
+      "c9v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l44:Ông-.06",
+     "kieu": "lia",
+     "ai": [
+      "c9v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l45-.12",
+     "kieu": "lia",
+     "ai": [
+      "c9v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l45:Khách-.06",
+     "kieu": "vong",
+     "ai": [
+      "c9v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l46-.12",
+     "kieu": "trung",
+     "ai": [
+      "c9v1"
+     ],
+     "goc": 16
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "t": "@l47-.2",
+   "boi_canh": "Lò rèn",
+   "gio": "trưa",
+   "vai": [
+    {
+     "id": "c10v0",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l49:Có-.06",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l49.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c10v1",
+     "ten": "Tèo",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c10v2",
+     "ten": "Đệ tử các phái",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l47-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l47:Nóng-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l47:Lửa-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l48-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l49-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l49:Có-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l50-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l50:Keng-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Kiếm mùi cá",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Đe",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Cá sắt",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Búa",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Mùi hiện hình",
+     "t": "@l50",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Tia lửa",
+     "t": "@l50+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c10v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l47:Nóng-.06",
+     "kieu": "trung",
+     "ai": [
+      "c10v0",
+      "c10v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l47:Lửa-.06",
+     "kieu": "day",
+     "ai": [
+      "c10v0",
+      "c10v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l48-.12",
+     "kieu": "trung",
+     "ai": [
+      "c10v0",
+      "c10v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l49-.12",
+     "kieu": "day",
+     "ai": [
+      "c10v2"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l49:Có-.06",
+     "kieu": "hat",
+     "ai": [
+      "c10v0",
+      "c10v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l50-.12",
+     "kieu": "hat",
+     "ai": [
+      "c10v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l50:Keng-.06",
+     "kieu": "lia",
+     "ai": [
+      "c10v0"
+     ],
+     "goc": -8
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "t": "@l51-.2",
+   "boi_canh": "Mái nhà làng",
+   "gio": "trưa",
+   "vai": [
+    {
+     "id": "c11v0",
+     "ten": "Trâu Đồng",
+     "cho": [
+      -1.35,
+      0,
+      0.55
+     ],
+     "huong": 0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l52-.12",
+       "dt": "đẩy và kéo"
+      },
+      {
+       "t": "@l52.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l54",
+       "ai": "c11v2"
+      }
+     ]
+    },
+    {
+     "id": "c11v1",
+     "ten": "Chú Cày",
+     "cho": [
+      0.0,
+      0,
+      0.37
+     ],
+     "huong": -0.0,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l54",
+       "ai": "c11v2"
+      }
+     ]
+    },
+    {
+     "id": "c11v2",
+     "ten": "Anh Thợ Ngói",
+     "cho": [
+      1.35,
+      0,
+      0.55
+     ],
+     "huong": -0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l53-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l53.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l54-.05",
+       "dt": "Gãi đầu ngơ ngác"
+      },
+      {
+       "t": "@l54.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l55-.12",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l55.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l56:Từ-.06",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l56.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l54-.1",
+       "nm": "lo"
+      }
+     ],
+     "nhin": []
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Thang tre",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Chồng ngói",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Dây thừng",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "chu",
+     "t": "@l55.het+.02",
+     "dai": 0.95,
+     "chu": "RẦM",
+     "o": "man:0,.50",
+     "rong": 0.6
+    },
+    {
+     "loai": "kho:Ngói rơi",
+     "t": "@l56",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l56+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [
+    {
+     "t": "@l55.het+.02",
+     "k": 0.05,
+     "d": 0.4
+    }
+   ],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c11v0",
+      "c11v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l52-.12",
+     "kieu": "vong",
+     "ai": [
+      "c11v0",
+      "c11v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l52:Mỗi-.06",
+     "kieu": "tren",
+     "ai": [
+      "c11v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l53-.12",
+     "kieu": "tren",
+     "ai": [
+      "c11v2"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l54-.12",
+     "kieu": "trung",
+     "ai": [
+      "c11v2"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l55-.12",
+     "kieu": "day",
+     "ai": [
+      "c11v2"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l56-.12",
+     "kieu": "hat",
+     "ai": [
+      "c11v2"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l56:Từ-.06",
+     "kieu": "lia",
+     "ai": [
+      "c11v2"
+     ],
+     "goc": -8
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "t": "@l57-.2",
+   "boi_canh": "Quán trọ",
+   "gio": "trưa",
+   "vai": [
+    {
+     "id": "c12v0",
+     "ten": "Bưu Tá",
+     "cho": [
+      -1.35,
+      0,
+      0.55
+     ],
+     "huong": 0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l60.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l61-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l61.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l60-.1",
+       "nm": "ngu"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l59",
+       "ai": "c12v1"
+      }
+     ]
+    },
+    {
+     "id": "c12v1",
+     "ten": "Chủ Quán",
+     "cho": [
+      0.0,
+      0,
+      0.37
+     ],
+     "huong": -0.0,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l59-.05",
+       "dt": "run sợ"
+      },
+      {
+       "t": "@l59.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l59-.1",
+       "nm": "so"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l60",
+       "ai": "c12v0"
+      }
+     ]
+    },
+    {
+     "id": "c12v2",
+     "ten": "Khách Số 7",
+     "cho": [
+      1.35,
+      0,
+      0.55
+     ],
+     "huong": -0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l59",
+       "ai": "c12v1"
+      },
+      {
+       "t": "@l60",
+       "ai": "c12v0"
+      }
+     ]
+    },
+    {
+     "id": "c12v3",
+     "ten": "Cao thủ trọ",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l59",
+       "ai": "c12v1"
+      },
+      {
+       "t": "@l60",
+       "ai": "c12v0"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l57-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l57:Anh-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l57:Hóa-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l58-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l58:Khách-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l61-.12",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Bát bún",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Chồng bát",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Bàn tính",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Bát bay",
+     "t": "@l61",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Dấu hỏi quanh đầu",
+     "t": "@l61+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c12v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l57:Anh-.06",
+     "kieu": "vong",
+     "ai": [
+      "c12v0",
+      "c12v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l57:Hóa-.06",
+     "kieu": "tren",
+     "ai": [
+      "c12v0",
+      "c12v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l58-.12",
+     "kieu": "vong",
+     "ai": [
+      "c12v0",
+      "c12v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l58:Khách-.06",
+     "kieu": "tren",
+     "ai": [
+      "c12v0",
+      "c12v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l59-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c12v1"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l60-.12",
+     "kieu": "trung",
+     "ai": [
+      "c12v0"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l61-.12",
+     "kieu": "day",
+     "ai": [
+      "c12v0"
+     ],
+     "goc": -18
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "t": "@l62-.2",
+   "boi_canh": "Ruộng trâu",
+   "gio": "trưa",
+   "vai": [
+    {
+     "id": "c13v0",
+     "ten": "Anh Thợ Ngói",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l62-.12",
+       "dt": "đẩy và kéo"
+      },
+      {
+       "t": "@l62.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l63-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l63.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l64:Rồi-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l64.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l65",
+       "ai": "c13v2"
+      }
+     ]
+    },
+    {
+     "id": "c13v1",
+     "ten": "Cô Gội Đầu",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l65",
+       "ai": "c13v2"
+      }
+     ]
+    },
+    {
+     "id": "c13v2",
+     "ten": "Chú Cày",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l65-.05",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l65.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l65-.1",
+       "nm": "vui"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c13v3",
+     "ten": "Anh Hớt Tóc",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l65",
+       "ai": "c13v2"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Cái bừa",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Dây dắt trâu",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Kéo to",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Khăn lau",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Bùn bắn",
+     "t": "@l66",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Nắng gắt",
+     "t": "@l66+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l66+1.6",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c13v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l63-.12",
+     "kieu": "lia",
+     "ai": [
+      "c13v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l63:Chân-.06",
+     "kieu": "vong",
+     "ai": [
+      "c13v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l64-.12",
+     "kieu": "vong",
+     "ai": [
+      "c13v2"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l64:Rồi-.06",
+     "kieu": "tren",
+     "ai": [
+      "c13v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l65-.12",
+     "kieu": "can",
+     "ai": [
+      "c13v2"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l66-.12",
+     "kieu": "trung",
+     "ai": [
+      "c13v2"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l66:Trên-.06",
+     "kieu": "day",
+     "ai": [
+      "c13v2"
+     ],
+     "goc": -18
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "t": "@l67-.2",
+   "boi_canh": "Chợ phiên",
+   "gio": "chiều",
+   "vai": [
+    {
+     "id": "c14v0",
+     "ten": "Bà Hàng Xén",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l68:Bà-.06",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l68.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l69",
+       "ai": "c14v1"
+      }
+     ]
+    },
+    {
+     "id": "c14v1",
+     "ten": "Ông Trưởng Ca",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l69-.05",
+       "dt": "Gãi đầu ngơ ngác"
+      },
+      {
+       "t": "@l69.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l70-.12",
+       "dt": "gõ cửa"
+      },
+      {
+       "t": "@l70.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l69-.1",
+       "nm": "lo"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c14v2",
+     "ten": "Bác Gạo",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l69",
+       "ai": "c14v1"
+      }
+     ]
+    },
+    {
+     "id": "c14v3",
+     "ten": "Ông Đô Vật",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l70:Ông-.06",
+       "dt": "Xoay người đá"
+      },
+      {
+       "t": "@l70.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l69",
+       "ai": "c14v1"
+      }
+     ]
+    },
+    {
+     "id": "c14v4",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l69",
+       "ai": "c14v1"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l67-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l68-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l68:Bún-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l68:Bà-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l70-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l70:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l70:Coi-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Sạp hàng",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Nồi cơm",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Gói xôi",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Bụng réo",
+     "t": "@l70",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Khói bếp",
+     "t": "@l70+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Lá khô lăn",
+     "t": "@l70+1.6",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "chu",
+     "t": "@l67+0.050",
+     "dai": 2.6,
+     "chu": "Không ai có cơm ăn",
+     "o": "man:0,-.66",
+     "rong": 0.62,
+     "vien": "#3a1f12",
+     "long": "#fff3cf",
+     "dap": 0
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c14v0",
+      "c14v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l68-.12",
+     "kieu": "hat",
+     "ai": [
+      "c14v0",
+      "c14v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l68:Bún-.06",
+     "kieu": "lia",
+     "ai": [
+      "c14v0",
+      "c14v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l68:Bà-.06",
+     "kieu": "vong",
+     "ai": [
+      "c14v0",
+      "c14v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l69-.12",
+     "kieu": "can",
+     "ai": [
+      "c14v1"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l70-.12",
+     "kieu": "vong",
+     "ai": [
+      "c14v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l70:Ông-.06",
+     "kieu": "tren",
+     "ai": [
+      "c14v3"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l70:Coi-.06",
+     "kieu": "trung",
+     "ai": [
+      "c14v3"
+     ],
+     "goc": 8
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "t": "@l71-.2",
+   "boi_canh": "Lớp Thầy Đồ",
+   "gio": "chiều",
+   "vai": [
+    {
+     "id": "c15v0",
+     "ten": "Thầy Lang",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l71-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l71.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l75.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l76:Thầy-.06",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l76.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l75-.1",
+       "nm": "ngu"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l74",
+       "ai": "c15v1"
+      }
+     ]
+    },
+    {
+     "id": "c15v1",
+     "ten": "Cu Hỏi",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l73-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l73.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l74-.05",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l74.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l74-.1",
+       "nm": "ngo"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l75",
+       "ai": "c15v0"
+      }
+     ]
+    },
+    {
+     "id": "c15v2",
+     "ten": "Trẻ con làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l74",
+       "ai": "c15v1"
+      },
+      {
+       "t": "@l75",
+       "ai": "c15v0"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l71-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l72-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l72:Chúng-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l73-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l76-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l76:Thầy-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l76:Hai-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Bàn học tre",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Kim châm",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Phấn",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Giấy bay",
+     "t": "@l76",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Khói tai",
+     "t": "@l76+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c15v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l72-.12",
+     "kieu": "trung",
+     "ai": [
+      "c15v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l72:Chúng-.06",
+     "kieu": "day",
+     "ai": [
+      "c15v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l73-.12",
+     "kieu": "day",
+     "ai": [
+      "c15v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l74-.12",
+     "kieu": "trung",
+     "ai": [
+      "c15v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l75-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c15v0"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l76-.12",
+     "kieu": "vong",
+     "ai": [
+      "c15v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l76:Thầy-.06",
+     "kieu": "tren",
+     "ai": [
+      "c15v0"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l76:Hai-.06",
+     "kieu": "trung",
+     "ai": [
+      "c15v0"
+     ],
+     "goc": 8
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "t": "@l77-.2",
+   "boi_canh": "Nhà Thầy Lang",
+   "gio": "chiều",
+   "vai": [
+    {
+     "id": "c16v0",
+     "ten": "Thầy Đồ",
+     "cho": [
+      -1.35,
+      0,
+      0.55
+     ],
+     "huong": 0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l81-.05",
+       "dt": "run sợ"
+      },
+      {
+       "t": "@l81.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l81-.1",
+       "nm": "so"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l78",
+       "ai": "c16v1"
+      }
+     ]
+    },
+    {
+     "id": "c16v1",
+     "ten": "Bà Ru Cháu",
+     "cho": [
+      0.0,
+      0,
+      0.37
+     ],
+     "huong": -0.0,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l78-.05",
+       "dt": "Gãi đầu ngơ ngác"
+      },
+      {
+       "t": "@l78.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l80-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l80.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l78-.1",
+       "nm": "lo"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l81",
+       "ai": "c16v0"
+      }
+     ]
+    },
+    {
+     "id": "c16v2",
+     "ten": "Bé Út Khóc",
+     "cho": [
+      1.35,
+      0,
+      0.55
+     ],
+     "huong": -0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l78",
+       "ai": "c16v1"
+      },
+      {
+       "t": "@l81",
+       "ai": "c16v0"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Sách thuốc",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Đơn thuốc",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Kim châm",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Đèn dầu",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l81",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Nước mắt phun",
+     "t": "@l81+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c16v1",
+      "c16v2"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l77:Đứa-.06",
+     "kieu": "trung",
+     "ai": [
+      "c16v0",
+      "c16v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l78-.12",
+     "kieu": "trung",
+     "ai": [
+      "c16v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l79-.12",
+     "kieu": "day",
+     "ai": [
+      "c16v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l79:Chữ-.06",
+     "kieu": "hat",
+     "ai": [
+      "c16v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l79:Mà-.06",
+     "kieu": "lia",
+     "ai": [
+      "c16v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l80-.12",
+     "kieu": "hat",
+     "ai": [
+      "c16v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l80:Còn-.06",
+     "kieu": "lia",
+     "ai": [
+      "c16v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l80:Không-.06",
+     "kieu": "vong",
+     "ai": [
+      "c16v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l81-.12",
+     "kieu": "can",
+     "ai": [
+      "c16v0"
+     ],
+     "goc": -16
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "t": "@l82-.2",
+   "boi_canh": "Đường làng",
+   "gio": "chiều muộn",
+   "vai": [
+    {
+     "id": "c17v0",
+     "ten": "Thầy Đồ",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l82-.12",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l82.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l83-.05",
+       "dt": "run sợ"
+      },
+      {
+       "t": "@l83.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l83-.1",
+       "nm": "so"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l84",
+       "ai": "c17v1"
+      },
+      {
+       "t": "@l86",
+       "ai": "c17v1"
+      }
+     ]
+    },
+    {
+     "id": "c17v1",
+     "ten": "Thầy Lang",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l82:Hai-.06",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l82.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l84-.05",
+       "dt": "run sợ"
+      },
+      {
+       "t": "@l84.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l85-.12",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l85.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l85:Không-.06",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l85.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l86-.05",
+       "dt": "chỉ tay"
+      },
+      {
+       "t": "@l86.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l84-.1",
+       "nm": "so"
+      },
+      {
+       "t": "@l86-.1",
+       "nm": "gan"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l83",
+       "ai": "c17v0"
+      }
+     ]
+    },
+    {
+     "id": "c17v2",
+     "ten": "Trẻ con làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l83",
+       "ai": "c17v0"
+      },
+      {
+       "t": "@l84",
+       "ai": "c17v1"
+      },
+      {
+       "t": "@l86",
+       "ai": "c17v1"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l82-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l82:Hai-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l85-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l85:Không-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l85:Nhưng-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Kim châm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Thước kẻ",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Sơ đồ huyệt",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Vệt tốc độ",
+     "t": "@l86",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c17v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l82:Hai-.06",
+     "kieu": "tren",
+     "ai": [
+      "c17v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l83-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c17v0"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l84-.12",
+     "kieu": "trung",
+     "ai": [
+      "c17v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l85-.12",
+     "kieu": "day",
+     "ai": [
+      "c17v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l85:Không-.06",
+     "kieu": "hat",
+     "ai": [
+      "c17v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l85:Nhưng-.06",
+     "kieu": "lia",
+     "ai": [
+      "c17v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l86-.12",
+     "kieu": "trung",
+     "ai": [
+      "c17v1"
+     ],
+     "goc": 16
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "t": "@l87-.2",
+   "boi_canh": "Trong đình",
+   "gio": "chiều",
+   "vai": [
+    {
+     "id": "c18v0",
+     "ten": "Bà Xôi",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l90.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l91-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l91.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l91:Lần-.06",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l91.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l90-.1",
+       "nm": "ngu"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l89",
+       "ai": "c18v3"
+      }
+     ]
+    },
+    {
+     "id": "c18v1",
+     "ten": "Ông Mõ",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l89",
+       "ai": "c18v3"
+      },
+      {
+       "t": "@l90",
+       "ai": "c18v0"
+      }
+     ]
+    },
+    {
+     "id": "c18v2",
+     "ten": "Minh chủ",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l89",
+       "ai": "c18v3"
+      },
+      {
+       "t": "@l90",
+       "ai": "c18v0"
+      }
+     ]
+    },
+    {
+     "id": "c18v3",
+     "ten": "Cụ Chuông",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l89-.05",
+       "dt": "Gãi đầu ngơ ngác"
+      },
+      {
+       "t": "@l89.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l89-.1",
+       "nm": "lo"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l90",
+       "ai": "c18v0"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Trống đình",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Mõ canh",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Chuông đồng to",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Gói xôi",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Sóng âm chuông",
+     "t": "@l91",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Khói bếp",
+     "t": "@l91+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Tay run",
+     "t": "@l91+1.6",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c18v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l87:Nghề-.06",
+     "kieu": "vong",
+     "ai": [
+      "c18v0",
+      "c18v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l88-.12",
+     "kieu": "vong",
+     "ai": [
+      "c18v0",
+      "c18v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l88:Bịch-.06",
+     "kieu": "tren",
+     "ai": [
+      "c18v0",
+      "c18v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l88:Đều-.06",
+     "kieu": "trung",
+     "ai": [
+      "c18v0",
+      "c18v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l89-.12",
+     "kieu": "can",
+     "ai": [
+      "c18v3"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l90-.12",
+     "kieu": "trung",
+     "ai": [
+      "c18v0"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l91-.12",
+     "kieu": "day",
+     "ai": [
+      "c18v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l91:Bụng-.06",
+     "kieu": "hat",
+     "ai": [
+      "c18v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l91:Lần-.06",
+     "kieu": "lia",
+     "ai": [
+      "c18v0"
+     ],
+     "goc": -8
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "t": "@l92-.2",
+   "boi_canh": "Nhà Thầy Lang",
+   "gio": "tối",
+   "vai": [
+    {
+     "id": "c19v0",
+     "ten": "Thầy Đồ",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l92+.05",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l93-.12",
+       "dt": "run sợ"
+      },
+      {
+       "t": "@l93.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l96.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l96-.1",
+       "nm": "ngut"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l92",
+       "ai": "c19v1"
+      },
+      {
+       "t": "@l97",
+       "ai": "c19v1"
+      }
+     ]
+    },
+    {
+     "id": "c19v1",
+     "ten": "Thầy Lang",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l92.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l97.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l92-.1",
+       "nm": "cuoi"
+      },
+      {
+       "t": "@l97-.1",
+       "nm": "ngut"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l96",
+       "ai": "c19v0"
+      }
+     ]
+    },
+    {
+     "id": "c19v2",
+     "ten": "Bé Út Khóc",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l92",
+       "ai": "c19v1"
+      },
+      {
+       "t": "@l96",
+       "ai": "c19v0"
+      },
+      {
+       "t": "@l97",
+       "ai": "c19v1"
+      }
+     ]
+    },
+    {
+     "id": "c19v3",
+     "ten": "Bà Ru Cháu",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l95-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l95.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l95:Hai-.06",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l95.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l92",
+       "ai": "c19v1"
+      },
+      {
+       "t": "@l96",
+       "ai": "c19v0"
+      },
+      {
+       "t": "@l97",
+       "ai": "c19v1"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Kim châm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Đèn dầu",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Sơ đồ huyệt",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Siêu thuốc",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Kim bay",
+     "t": "@l97",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Kinh mạch phát sáng",
+     "t": "@l97+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "chu",
+     "t": "@l92+0.050",
+     "dai": 2.6,
+     "chu": "Hai người một nghề",
+     "o": "man:0,-.66",
+     "rong": 0.62,
+     "vien": "#3a1f12",
+     "long": "#fff3cf",
+     "dap": 0
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "trung",
+     "ai": [
+      "c19v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l93-.12",
+     "kieu": "lia",
+     "ai": [
+      "c19v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l93:Lạ-.06",
+     "kieu": "vong",
+     "ai": [
+      "c19v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l94-.12",
+     "kieu": "vong",
+     "ai": [
+      "c19v0"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l94:Bé-.06",
+     "kieu": "tren",
+     "ai": [
+      "c19v2"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l94:Mồ-.06",
+     "kieu": "trung",
+     "ai": [
+      "c19v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l95-.12",
+     "kieu": "tren",
+     "ai": [
+      "c19v3"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l95:Hai-.06",
+     "kieu": "trung",
+     "ai": [
+      "c19v3"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l96-.12",
+     "kieu": "trung",
+     "ai": [
+      "c19v0"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l97-.12",
+     "kieu": "can",
+     "ai": [
+      "c19v1"
+     ],
+     "goc": -16
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "t": "@l98-.2",
+   "boi_canh": "Đường làng",
+   "gio": "tối",
+   "vai": [
+    {
+     "id": "c20v0",
+     "ten": "Thầy Đồ",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l98-.12",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l98.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l98:Ngoài-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l98.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l100",
+       "ai": "c20v3"
+      }
+     ]
+    },
+    {
+     "id": "c20v1",
+     "ten": "Cu Hỏi",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l100",
+       "ai": "c20v3"
+      }
+     ]
+    },
+    {
+     "id": "c20v2",
+     "ten": "Bưu Tá",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l99-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l99.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l99:Hai-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l99.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l100",
+       "ai": "c20v3"
+      }
+     ]
+    },
+    {
+     "id": "c20v3",
+     "ten": "Tiểu Nhị",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l100-.05",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l100.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l100-.1",
+       "nm": "vui"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c20v4",
+     "ten": "Anh Thợ Ngói",
+     "cho": [
+      1.0,
+      0,
+      -1.15
+     ],
+     "huong": -0.32,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l101-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l101.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l100",
+       "ai": "c20v3"
+      }
+     ]
+    },
+    {
+     "id": "c20v5",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l100",
+       "ai": "c20v3"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l98-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l98:Ngoài-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l99-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l99:Người-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l99:Hai-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l101-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l101:Nhưng-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Túi thư",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Mâm cơm",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Đèn lồng",
+     "tu_dat": 2
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Hàng người dài",
+     "t": "@l101",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Gió mát",
+     "t": "@l101+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c20v0",
+      "c20v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l98:Ngoài-.06",
+     "kieu": "lia",
+     "ai": [
+      "c20v0"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l99-.12",
+     "kieu": "lia",
+     "ai": [
+      "c20v2",
+      "c20v3"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l99:Người-.06",
+     "kieu": "vong",
+     "ai": [
+      "c20v2"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l99:Hai-.06",
+     "kieu": "tren",
+     "ai": [
+      "c20v2"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l100-.12",
+     "kieu": "trung",
+     "ai": [
+      "c20v3"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l101-.12",
+     "kieu": "tren",
+     "ai": [
+      "c20v4"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l101:Nhưng-.06",
+     "kieu": "trung",
+     "ai": [
+      "c20v4"
+     ],
+     "goc": 8
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "t": "@l102-.2",
+   "boi_canh": "Bến sông",
+   "gio": "tối",
+   "vai": [
+    {
+     "id": "c21v0",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l103-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l103.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l106.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l106-.1",
+       "nm": "cuoi"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l105",
+       "ai": "c21v1"
+      },
+      {
+       "t": "@l107",
+       "ai": "c21v1"
+      }
+     ]
+    },
+    {
+     "id": "c21v1",
+     "ten": "Thợ Rèn",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l102-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l102.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l105.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l107.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l108:Hóa-.06",
+       "dt": "ngủ"
+      },
+      {
+       "t": "@l108.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l105-.1",
+       "nm": "buon"
+      },
+      {
+       "t": "@l107-.1",
+       "nm": "cuoi"
+      }
+     ],
+     "nhin": [
+      {
+       "t": "@l106",
+       "ai": "c21v0"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Sạp cá",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Cá sắt",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Kiếm mùi cá",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Đèn lồng",
+     "tu_dat": 3
+    },
+    {
+     "id": "d4",
+     "ten": "Dao phay",
+     "tu_dat": 4
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Sóng nước",
+     "t": "@l108",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Gió mát",
+     "t": "@l108+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l102:Mặt-.06",
+     "kieu": "day",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l103-.12",
+     "kieu": "day",
+     "ai": [
+      "c21v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l104-.12",
+     "kieu": "hat",
+     "ai": [
+      "c21v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l105-.12",
+     "kieu": "can",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l106-.12",
+     "kieu": "trung",
+     "ai": [
+      "c21v0"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l107-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l108-.12",
+     "kieu": "trung",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l108:Hóa-.06",
+     "kieu": "day",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l108:Cách-.06",
+     "kieu": "hat",
+     "ai": [
+      "c21v1"
+     ],
+     "goc": 26
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "t": "@l109-.2",
+   "boi_canh": "Lò rèn",
+   "gio": "tối",
+   "vai": [
+    {
+     "id": "c22v0",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -1.35,
+      0,
+      0.55
+     ],
+     "huong": 0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l110:Ông-.06",
+       "dt": "đẩy và kéo"
+      },
+      {
+       "t": "@l110.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l111",
+       "ai": "c22v1"
+      }
+     ]
+    },
+    {
+     "id": "c22v1",
+     "ten": "Thợ Rèn",
+     "cho": [
+      0.0,
+      0,
+      0.37
+     ],
+     "huong": -0.0,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l111.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l111-.1",
+       "nm": "cuoi"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c22v2",
+     "ten": "Kiếm Lười",
+     "cho": [
+      1.35,
+      0,
+      0.55
+     ],
+     "huong": -0.43,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l113-.12",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l113.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l111",
+       "ai": "c22v1"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Búa",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Đe",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Khăn lau",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Lá thuốc",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Tia lửa",
+     "t": "@l114",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Lửa tay",
+     "t": "@l114+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c22v0",
+      "c22v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l109:Ngoài-.06",
+     "kieu": "hat",
+     "ai": [
+      "c22v0",
+      "c22v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l109:Cái-.06",
+     "kieu": "lia",
+     "ai": [
+      "c22v0",
+      "c22v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l110-.12",
+     "kieu": "hat",
+     "ai": [
+      "c22v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l110:Ông-.06",
+     "kieu": "lia",
+     "ai": [
+      "c22v0",
+      "c22v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l111-.12",
+     "kieu": "dacta",
+     "ai": [
+      "c22v1"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l112-.12",
+     "kieu": "vong",
+     "ai": [
+      "c22v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l112:Keng-.06",
+     "kieu": "tren",
+     "ai": [
+      "c22v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l113-.12",
+     "kieu": "tren",
+     "ai": [
+      "c22v2"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l113:Nó-.06",
+     "kieu": "trung",
+     "ai": [
+      "c22v2"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l114-.12",
+     "kieu": "trung",
+     "ai": [
+      "c22v2"
+     ],
+     "goc": 8
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "t": "@l115-.2",
+   "boi_canh": "Sân đình",
+   "gio": "nửa đêm",
+   "vai": [
+    {
+     "id": "c23v0",
+     "ten": "Minh chủ",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v1",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v2",
+     "ten": "Thợ Rèn",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v3",
+     "ten": "Thầy Đồ",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v4",
+     "ten": "Thầy Lang",
+     "cho": [
+      1.0,
+      0,
+      -1.15
+     ],
+     "huong": -0.32,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v5",
+     "ten": "Bưu Tá",
+     "cho": [
+      -1.0,
+      0,
+      -1.4
+     ],
+     "huong": 0.32,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v6",
+     "ten": "Tiểu Nhị",
+     "cho": [
+      1.8,
+      0,
+      -1.15
+     ],
+     "huong": -0.58,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c23v7",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l115-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l115:Cả-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l116-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l116:Võ-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l117-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l117:Búa-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l118-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l118:Ai-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Hòm thăm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Trống đình",
+     "tu_dat": 1
+    }
+   ],
+   "hu": [
+    {
+     "loai": "chu",
+     "t": "@l116.het+.02",
+     "dai": 0.95,
+     "chu": "BỪNG",
+     "o": "man:0,.50",
+     "rong": 0.76
+    },
+    {
+     "loai": "kho:Đổi vai lóe sáng",
+     "t": "@l118",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Vỗ tay",
+     "t": "@l118+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "chu",
+     "t": "@l115+0.050",
+     "dai": 2.6,
+     "chu": "Nửa đêm",
+     "o": "man:0,-.66",
+     "rong": 0.29,
+     "vien": "#3a1f12",
+     "long": "#fff3cf",
+     "dap": 0
+    }
+   ],
+   "rung": [
+    {
+     "t": "@l116.het+.02",
+     "k": 0.05,
+     "d": 0.4
+    }
+   ],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c23v0",
+      "c23v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l115:Cả-.06",
+     "kieu": "hat",
+     "ai": [
+      "c23v0",
+      "c23v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l116-.12",
+     "kieu": "hat",
+     "ai": [
+      "c23v0",
+      "c23v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l116:Võ-.06",
+     "kieu": "lia",
+     "ai": [
+      "c23v0",
+      "c23v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l117-.12",
+     "kieu": "lia",
+     "ai": [
+      "c23v2"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l117:Búa-.06",
+     "kieu": "vong",
+     "ai": [
+      "c23v0",
+      "c23v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l118-.12",
+     "kieu": "vong",
+     "ai": [
+      "c23v3"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l118:Ai-.06",
+     "kieu": "tren",
+     "ai": [
+      "c23v4"
+     ],
+     "goc": -26
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "t": "@l119-.2",
+   "boi_canh": "Làng đêm",
+   "gio": "khuya",
+   "vai": [
+    {
+     "id": "c24v0",
+     "ten": "Bà Xôi",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l119-.12",
+       "dt": "ăn"
+      },
+      {
+       "t": "@l119.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l119:Bà-.06",
+       "dt": "chạy"
+      },
+      {
+       "t": "@l119.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l120-.12",
+       "dt": "ngồi"
+      },
+      {
+       "t": "@l120.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l122-.12",
+       "dt": "đi"
+      },
+      {
+       "t": "@l122.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l121",
+       "ai": "c24v1"
+      }
+     ]
+    },
+    {
+     "id": "c24v1",
+     "ten": "Ông Trưởng Ca",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l120:Ông-.06",
+       "dt": "ăn"
+      },
+      {
+       "t": "@l120.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l121.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l121-.1",
+       "nm": "ngut"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c24v2",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l121",
+       "ai": "c24v1"
+      }
+     ]
+    },
+    {
+     "id": "c24v3",
+     "ten": "Cô Bún",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l121",
+       "ai": "c24v1"
+      }
+     ]
+    },
+    {
+     "id": "c24v4",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l121",
+       "ai": "c24v1"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l119-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l119:Bà-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l119:Cô-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l120-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l120:Không-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l120:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l122-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l122:Ba-.06",
+       "k": 0.3
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Nồi cơm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Cá to",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Gói xôi",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Bát bún",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Mùi thơm hiện hình",
+     "t": "@l122",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Hơi nước",
+     "t": "@l122+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c24v0",
+      "c24v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l119:Bà-.06",
+     "kieu": "trung",
+     "ai": [
+      "c24v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l119:Cô-.06",
+     "kieu": "day",
+     "ai": [
+      "c24v2"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l120-.12",
+     "kieu": "trung",
+     "ai": [
+      "c24v0"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l120:Không-.06",
+     "kieu": "day",
+     "ai": [
+      "c24v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l120:Ông-.06",
+     "kieu": "hat",
+     "ai": [
+      "c24v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l121-.12",
+     "kieu": "can",
+     "ai": [
+      "c24v1"
+     ],
+     "goc": -16
+    },
+    {
+     "t": "@l122-.12",
+     "kieu": "hat",
+     "ai": [
+      "c24v0"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l122:Ba-.06",
+     "kieu": "lia",
+     "ai": [
+      "c24v0"
+     ],
+     "goc": -8
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "t": "@l123-.2",
+   "boi_canh": "Đường làng",
+   "gio": "hai tuần sau",
+   "vai": [
+    {
+     "id": "c25v0",
+     "ten": "Thợ Rèn",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c25v1",
+     "ten": "Anh Thợ Ngói",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c25v2",
+     "ten": "Trâu Đồng",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    },
+    {
+     "id": "c25v3",
+     "ten": "Đệ tử các phái",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l123-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l123:Cái-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l123:Ba-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l124-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l125-.12",
+       "k": 0.3
+      }
+     ]
+    },
+    {
+     "id": "c25v4",
+     "ten": "Mèo Mướp",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": []
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Kiếm mùi cá",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Chồng ngói",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Thang tre",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Xô nước",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Tua nhanh ngày đêm",
+     "t": "@l125",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Mùi hiện hình",
+     "t": "@l125+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c25v0",
+      "c25v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l123:Cái-.06",
+     "kieu": "vong",
+     "ai": [
+      "c25v0",
+      "c25v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l123:Ba-.06",
+     "kieu": "tren",
+     "ai": [
+      "c25v0",
+      "c25v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l124-.12",
+     "kieu": "vong",
+     "ai": [
+      "c25v0",
+      "c25v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l125-.12",
+     "kieu": "tren",
+     "ai": [
+      "c25v0",
+      "c25v1"
+     ],
+     "goc": -26
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "t": "@l126-.2",
+   "boi_canh": "Bến sông",
+   "gio": "rạng sáng",
+   "vai": [
+    {
+     "id": "c26v0",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      -0.68,
+      0,
+      0.55
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l126:Bà-.06",
+       "dt": "đi"
+      },
+      {
+       "t": "@l126.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l128",
+       "ai": "c26v1"
+      }
+     ]
+    },
+    {
+     "id": "c26v1",
+     "ten": "Thợ Rèn",
+     "cho": [
+      0.68,
+      0,
+      0.37
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l127-.12",
+       "dt": "cầm đồ"
+      },
+      {
+       "t": "@l127.het",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l128.het+.15",
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l130-.12",
+       "dt": "nhìn quanh"
+      },
+      {
+       "t": "@l130.het",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l128-.1",
+       "nm": "ngut"
+      }
+     ],
+     "nhin": []
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Dao phay",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Ấm tích",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Sạp cá",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Chén chè",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Hơi nước",
+     "t": "@l130",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Sương mơ",
+     "t": "@l130+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c26v0",
+      "c26v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l126:Bà-.06",
+     "kieu": "day",
+     "ai": [
+      "c26v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l127-.12",
+     "kieu": "day",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l127:Trong-.06",
+     "kieu": "hat",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l128-.12",
+     "kieu": "trung",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l129-.12",
+     "kieu": "lia",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": -8
+    },
+    {
+     "t": "@l129:Bà-.06",
+     "kieu": "vong",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l130-.12",
+     "kieu": "vong",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": 18
+    },
+    {
+     "t": "@l130:Phải-.06",
+     "kieu": "tren",
+     "ai": [
+      "c26v1"
+     ],
+     "goc": -26
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "t": "@l131-.2",
+   "boi_canh": "Sân đình",
+   "gio": "sáng",
+   "vai": [
+    {
+     "id": "c27v0",
+     "ten": "Minh chủ",
+     "cho": [
+      -2.03,
+      0,
+      0.55
+     ],
+     "huong": 0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l133.het+.05",
+       "dt": "nhìn quanh"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l132",
+       "ai": "c27v1"
+      }
+     ]
+    },
+    {
+     "id": "c27v1",
+     "ten": "Cô Bảy",
+     "cho": [
+      -0.68,
+      0,
+      0.37
+     ],
+     "huong": 0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      },
+      {
+       "t": "@l132-.05",
+       "dt": "cười ôm bụng"
+      },
+      {
+       "t": "@l132.het+.15",
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [
+      {
+       "t": "@l132-.1",
+       "nm": "vui"
+      }
+     ],
+     "nhin": []
+    },
+    {
+     "id": "c27v2",
+     "ten": "Đám dân làng",
+     "cho": [
+      3.4,
+      0,
+      -2.3
+     ],
+     "huong": -0.75,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l132",
+       "ai": "c27v1"
+      }
+     ],
+     "soiNoi": 0.25,
+     "soi": [
+      {
+       "t": 0,
+       "k": 0.25
+      },
+      {
+       "t": "@l131-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l131:Nhưng-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l131:Hôm-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l133-.12",
+       "k": 0.3
+      },
+      {
+       "t": "@l133:Ông-.06",
+       "k": 0.3
+      },
+      {
+       "t": "@l134-.12",
+       "k": 0.7
+      },
+      {
+       "t": "@l134:Đăng-.06",
+       "k": 0.7
+      }
+     ]
+    },
+    {
+     "id": "c27v3",
+     "ten": "Bà Bán Cá",
+     "cho": [
+      0.68,
+      0,
+      0.55
+     ],
+     "huong": -0.22,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l132",
+       "ai": "c27v1"
+      }
+     ]
+    },
+    {
+     "id": "c27v4",
+     "ten": "Thợ Rèn",
+     "cho": [
+      2.03,
+      0,
+      0.37
+     ],
+     "huong": -0.65,
+     "lam": [
+      {
+       "t": 0,
+       "dt": "đứng thở"
+      }
+     ],
+     "mat": [],
+     "nhin": [
+      {
+       "t": "@l132",
+       "ai": "c27v1"
+      }
+     ]
+    }
+   ],
+   "do": [
+    {
+     "id": "d0",
+     "ten": "Hòm thăm",
+     "tu_dat": 0
+    },
+    {
+     "id": "d1",
+     "ten": "Loa làng",
+     "tu_dat": 1
+    },
+    {
+     "id": "d2",
+     "ten": "Ấn ngọc",
+     "tu_dat": 2
+    },
+    {
+     "id": "d3",
+     "ten": "Mũ rèm",
+     "tu_dat": 3
+    }
+   ],
+   "hu": [
+    {
+     "loai": "kho:Mồ hôi hột",
+     "t": "@l134",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "kho:Vệt tốc độ",
+     "t": "@l134+0.8",
+     "dai": 2.4,
+     "o": [
+      0,
+      0,
+      -0.35
+     ],
+     "co": 0.9
+    },
+    {
+     "loai": "cta",
+     "t": "@l134:Đăng",
+     "dai": 8,
+     "o": "man:0,-.50",
+     "rong": 0.34
+    }
+   ],
+   "rung": [],
+   "goc": [
+    {
+     "t": "+0",
+     "kieu": "toan",
+     "ai": [
+      "c27v0",
+      "c27v1"
+     ],
+     "goc": -26
+    },
+    {
+     "t": "@l131:Nhưng-.06",
+     "kieu": "trung",
+     "ai": [
+      "c27v0",
+      "c27v1"
+     ],
+     "goc": 8
+    },
+    {
+     "t": "@l131:Hôm-.06",
+     "kieu": "day",
+     "ai": [
+      "c27v0",
+      "c27v1"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l132-.12",
+     "kieu": "trung",
+     "ai": [
+      "c27v1"
+     ],
+     "goc": 16
+    },
+    {
+     "t": "@l133-.12",
+     "kieu": "day",
+     "ai": [
+      "c27v0"
+     ],
+     "goc": -18
+    },
+    {
+     "t": "@l133:Ông-.06",
+     "kieu": "hat",
+     "ai": [
+      "c27v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l134-.12",
+     "kieu": "hat",
+     "ai": [
+      "c27v1"
+     ],
+     "goc": 26
+    },
+    {
+     "t": "@l134:Đăng-.06",
+     "kieu": "lia",
+     "ai": [
+      "c27v0"
+     ],
+     "goc": -8
+    }
+   ]
+  }
+ ],
+ "tieng": [
+  {
+   "ma": "AL017",
+   "t": "@l5",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l5",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL044",
+   "t": 0,
+   "dai": "@l5.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL037",
+   "t": "@l9",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT100",
+   "t": "@l6-.2",
+   "dai": "@l9.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT041",
+   "t": "@l15",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT100",
+   "t": "@l10-.2",
+   "dai": "@l15.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l18.het+.02",
+   "db": -4
+  },
+  {
+   "ma": "AT064",
+   "t": "@l20",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT015",
+   "t": "@l20",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT029",
+   "t": "@l16-.2",
+   "dai": "@l20.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l22.het+.02",
+   "db": -4
+  },
+  {
+   "ma": "AL017",
+   "t": "@l25",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT336",
+   "t": "@l25",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL044",
+   "t": "@l21-.2",
+   "dai": "@l25.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l30",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l30",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT004",
+   "t": "@l26-.2",
+   "dai": "@l30.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL021",
+   "t": "@l35",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l35",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT105",
+   "t": "@l31-.2",
+   "dai": "@l35.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT168",
+   "t": "@l40",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l40",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT007",
+   "t": "@l36-.2",
+   "dai": "@l40.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l44.het+.02",
+   "db": -4
+  },
+  {
+   "ma": "AL035",
+   "t": "@l46",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT091",
+   "t": "@l46",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT029",
+   "t": "@l41-.2",
+   "dai": "@l46.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL035",
+   "t": "@l50",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL017",
+   "t": "@l50",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL044",
+   "t": "@l47-.2",
+   "dai": "@l50.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l55.het+.02",
+   "db": -4
+  },
+  {
+   "ma": "AL043",
+   "t": "@l56",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l56",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT104",
+   "t": "@l51-.2",
+   "dai": "@l56.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT158",
+   "t": "@l61",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l61",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT115",
+   "t": "@l57-.2",
+   "dai": "@l61.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l66",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT091",
+   "t": "@l66",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l66",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT082",
+   "t": "@l62-.2",
+   "dai": "@l66.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT283",
+   "t": "@l70",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT159",
+   "t": "@l70",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT034",
+   "t": "@l70",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL049",
+   "t": "@l67-.2",
+   "dai": "@l70.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL039",
+   "t": "@l76",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT452",
+   "t": "@l76",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT004",
+   "t": "@l71-.2",
+   "dai": "@l76.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l81",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT334",
+   "t": "@l81",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT105",
+   "t": "@l77-.2",
+   "dai": "@l81.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT073",
+   "t": "@l86",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT007",
+   "t": "@l82-.2",
+   "dai": "@l86.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL032",
+   "t": "@l91",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT159",
+   "t": "@l91",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT373",
+   "t": "@l91",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT112",
+   "t": "@l87-.2",
+   "dai": "@l91.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL021",
+   "t": "@l97",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL010",
+   "t": "@l97",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT105",
+   "t": "@l92-.2",
+   "dai": "@l97.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT356",
+   "t": "@l101",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT202",
+   "t": "@l101",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT007",
+   "t": "@l98-.2",
+   "dai": "@l101.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT086",
+   "t": "@l108",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT202",
+   "t": "@l108",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT029",
+   "t": "@l102-.2",
+   "dai": "@l108.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL017",
+   "t": "@l114",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT035",
+   "t": "@l114",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL044",
+   "t": "@l109-.2",
+   "dai": "@l114.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT163",
+   "t": "@l116.het+.02",
+   "db": -4
+  },
+  {
+   "ma": "AT041",
+   "t": "@l118",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT145",
+   "t": "@l118",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT100",
+   "t": "@l115-.2",
+   "dai": "@l118.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT024",
+   "t": "@l122",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT454",
+   "t": "@l122",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT402",
+   "t": "@l119-.2",
+   "dai": "@l122.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT018",
+   "t": "@l125",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AL035",
+   "t": "@l125",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT007",
+   "t": "@l123-.2",
+   "dai": "@l125.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT454",
+   "t": "@l130",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT071",
+   "t": "@l130",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT029",
+   "t": "@l126-.2",
+   "dai": "@l130.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT464",
+   "t": "@l134",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT073",
+   "t": "@l134",
+   "db": -6,
+   "dai": 2.5,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT100",
+   "t": "@l131-.2",
+   "dai": "@l134.het+.3",
+   "db": -15,
+   "lap": true,
+   "vao": 0.4,
+   "ra": 0.5
+  }
+ ],
+ "nhac": [
+  {
+   "ma": "NH007",
+   "t": 0,
+   "den_t": "@l16-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT127",
+   "t": "@l16-.2",
+   "den_t": "@l31-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "NH114",
+   "t": "@l31-.2",
+   "den_t": "@l47-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "NH005",
+   "t": "@l47-.2",
+   "den_t": "@l62-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "NH116",
+   "t": "@l62-.2",
+   "den_t": "@l77-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT136",
+   "t": "@l77-.2",
+   "den_t": "@l92-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "NH007",
+   "t": "@l92-.2",
+   "den_t": "@l109-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "AT127",
+   "t": "@l109-.2",
+   "den_t": "@l123-.2",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  },
+  {
+   "ma": "NH114",
+   "t": "@l123-.2",
+   "den_t": "@l134.het+.8",
+   "db": 0,
+   "vao": 0.3,
+   "ra": 0.5
+  }
+ ],
+ "can_dao_dien": [
+  "c2: \"Hòm thăm bằng tre đặt giữa sân, ba trăm bàn tay thò vào\"",
+  "c10: \"Một con cá rơi từ giỏ của bà vào lò nung, bà gắp ra, nó đỏ rực rồi nguội thành cá sắt\""
+ ],
+ "dai": "@l134.het+.8",
+ "chuong": [
+  {
+   "t": 0,
+   "ten": "Hòm thăm"
+  },
+  {
+   "t": "@l16-.2",
+   "ten": "Buổi sáng dễ dàng"
+  },
+  {
+   "t": "@l41-.2",
+   "ten": "Buổi trưa khó dần"
+  },
+  {
+   "t": "@l67-.2",
+   "ten": "Không ai có cơm ăn"
+  },
+  {
+   "t": "@l92-.2",
+   "ten": "Hai người một nghề"
+  },
+  {
+   "t": "@l115-.2",
+   "ten": "Nửa đêm"
+  }
+ ],
+ "dao_dien": false
+}

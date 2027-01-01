@@ -1,0 +1,96 @@
+# Nhóm|Tên|mẫu tìm trong kịch bản (biểu thức) hoặc @ID,ID|tả hình để dựng
+Nhân vật|Hai Trộm|@S012|Hai tên trộm vườn chuối, một gầy một béo, khăn che mũi
+Nhân vật|Mười bốn chưởng môn|@L07|Một nhóm 14 người, mỗi người một kiểu mũ và màu đai
+Nhân vật|Ông Cụ Biển|@L24|Ông cụ làng biển, da nâu, râu bạc, áo vá lưới
+Nhân vật|Bà Cụ Làng Bên|@L48|Bà cụ lưng còng chống gậy, hạ Ông Đô Vật bằng một câu
+Nhân vật|Hai Anh Em Bát Mắm|@L48|Hai anh em một trăm năm trước, áo nâu cũ, dùng cho cảnh hồi tưởng
+Nhân vật|Khách đĩa bay|@S056|Ba người da xanh mắt to ngồi trong đĩa bay tròn
+Con vật|Chó làng|con chó|chó sủa|chó nhà|chó dữ
+Con vật|Lợn biết đi, biết bay|con lợn|đàn lợn|lợn bay
+Con vật|Vịt và vịt con|con vịt|đàn vịt|vịt con
+Con vật|Chim sẻ|con chim|đàn chim|chim sẻ|chim bay
+Con vật|Chuột|con chuột|chuột
+Con vật|Ruồi|con ruồi|đàn ruồi
+Con vật|Ếch|(?<!\w)ếch(?!\w)
+Con vật|Nhện|nhện
+Con vật|Dế|con dế|tiếng dế|dế kêu
+Con vật|Diều hâu|diều hâu
+Con vật|Ong và tổ ong|(?<!\w)ong(?!\w)
+Con vật|Bò|con bò(?!\w)
+Con vật|Ốc sên|ốc sên|con ốc
+Con vật|Rắn|con rắn
+Con vật|Cua|con cua|cua cá|cua 
+Con vật|Hổ|con hổ
+Con vật|Muỗi|muỗi
+Con vật|Đom đóm|đom đóm
+Con vật|Bướm|con bướm|đàn bướm|bươm bướm
+Con vật|Rùa|(?<!mai )rùa(?!\w)
+Con vật|Cò|con cò(?!\w)|đàn cò(?!\w)
+Con vật|Quạ|con quạ|đàn quạ
+Con vật|Ngựa|(?<!\w)ngựa
+Con vật|Dơi|(?<!\w)dơi(?!\w)
+Con vật|Thạch sùng|thạch sùng
+Con vật|Sóc|con sóc
+Con vật|Chim mẹ và chim non|@S049
+Con vật|Rồng mực|@S038
+Đồ vật|Thớt gỗ|(?<!\w)thớt(?!\w)
+Đồ vật|Muôi múc canh|(?<!\w)muôi(?!\w)
+Đồ vật|Rau muống|rau muống
+Đồ vật|Thúng|(?<!\w)thúng(?!\w)
+Đồ vật|Quả trứng rời|quả trứng|trứng lăn
+Đồ vật|Trứng nứt phát sáng|@S002,S141
+Đồ vật|Kẹo que, kẹo bột|(?<!\w)kẹo(?!\w)
+Đồ vật|Quả mít|quả mít|múi mít|cây mít|vỏ mít
+Đồ vật|Rương vàng|(?<!\w)rương
+Đồ vật|Cánh cửa rời|cánh cửa
+Đồ vật|Then cửa|then cửa|cài then|cái then
+Đồ vật|Hành và chậu hành|củ hành|chậu hành|hành lá
+Đồ vật|Nải chuối và vỏ chuối|nải chuối|vỏ chuối|quả chuối
+Đồ vật|Dây pháo|(?<!\w)pháo(?! hoa)(?!\w)
+Đồ vật|Bánh rán|bánh rán
+Đồ vật|Vò rượu và chén|(?<!\w)rượu
+Đồ vật|Đá tảng và sỏi|tảng đá|hòn đá|hòn sỏi|ném sỏi
+Đồ vật|Tấm ván|tấm ván
+Đồ vật|Cung và tên|cung tên|mũi tên(?! màu)
+Đồ vật|Ớt và tỏi|quả ớt|(?<!\w)tỏi
+Đồ vật|Đòn gánh và quang gánh|đòn gánh|quang gánh|quẩy gánh
+Đồ vật|Cuốc|(?<!\w)cuốc(?!\w)
+Đồ vật|Bánh đa|bánh đa
+Đồ vật|Cân đòn|cái cân|đòn cân
+Đồ vật|Gậy chống|chống gậy|cái gậy|gậy đầu rồng
+Đồ vật|Viên gạch|viên gạch|chồng gạch
+Đồ vật|Cái chày|cái chày|làm chày|chày đá
+Đồ vật|Liềm|(?<!\w)liềm
+Đồ vật|Chảo|(?<!\w)chảo
+Đồ vật|Củ cải|củ cải
+Đồ vật|Cái cày|cái cày|lưỡi cày
+Đồ vật|Cần câu|cần câu
+Đồ vật|Kèn|(?<!\w)kèn(?!\w)
+Đồ vật|Mặt nạ|mặt nạ
+Đồ vật|Quạt giấy|quạt giấy
+Đồ vật|Kiếm gỗ|kiếm gỗ
+Đồ vật|Bồ thóc|bồ thóc|cái bồ
+Đồ vật|Quả bí|quả bí
+Đồ vật|Túi lạc rang|lạc rang|túi lạc
+Đồ vật|Cối đá|@S012
+Đồ vật|Kim khổng lồ|@S013
+Đồ vật|Ủng vàng|@S053
+Đồ vật|Dao con của Kiếm Lười|@S134
+Đồ vật|Dép khổng lồ|@S135
+Đồ vật|Quả dừa ống hút và kính đen|@S148
+Đồ vật|Lọng che|@S126
+Đồ vật|Xe áo giáp|@S084
+Đồ vật|Bát sành vỡ, ghép liền bông hoa|@L48
+Bối cảnh|Ao sen|ao sen|bờ ao|xuống ao|cái ao
+Bối cảnh|Đỉnh núi và vực|đỉnh núi|(?<!\w)vực(?!\w)|xuống núi|trên núi|chân núi
+Bối cảnh|Bếp nhà Bà Xôi|nhà bà xôi|bếp bà xôi
+Bối cảnh|Vườn rau, giàn mướp|(?<!\w)vườn(?!\w)
+Bối cảnh|Mặt trăng nhìn gần|@L31,S058
+Bối cảnh|Hang đá|(?<!\w)hang(?!\w)
+Bối cảnh|Trong chuồng gà, chuồng trâu|trong chuồng
+Bối cảnh|Đền cổ|(?<!\w)chùa(?!\w)|cái đền|ngôi đền|(?<!\w)miếu
+Hiệu ứng|Tường nước dựng đứng|@L50|Cả con sông dựng trên đầu làng, trong như kính, cá bơi bên trong
+Hiệu ứng|Mảnh gương bay theo người|@L44|Ba trăm mảnh gương, mỗi mảnh lơ lửng trước mặt một người
+Hiệu ứng|Đám mây bám theo người|@L43|Mây đen tròn đi theo đám đông
+Hiệu ứng|Cây đa nhấc gốc chạy|@S105|Cây đa co rễ, nhấc gốc, chạy
+Động tác|Đỡ nước bằng hai tay|@L50|Tư thế giơ hai tay giữ, run nhẹ, nón nghiêng

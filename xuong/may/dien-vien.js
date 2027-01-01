@@ -14,6 +14,9 @@ export const CHAM={'Tung chưởng một tay':1.16,'Đẩy chưởng hai tay':1.
 // giữ thế ở giây nào khi động tác chỉ làm một lần
 export const GIU={'Tung chưởng một tay':1.6,'Đẩy chưởng hai tay':1.7,'Rút kiếm bên hông':1.6,'Xoay người đá':1.25,'Bị chưởng đánh bay':1.15,'Ngất lăn quay':1.9,'Thu công hạ tay':2.3,'ngã':1.6};
 const BUOC={'đi':.865,'chạy':2.36,'rón rén':.5},KHOP=['hong','than','co','dau','vaiP','vaiT','khuyuP','khuyuT','banP','banT','chanP','chanT','goiP','goiT'],XA={khuyuP:.035,khuyuT:.035,banP:.06,banT:.06,dau:.03,co:.02},_v=new THREE.Vector3(),_w=new THREE.Vector3();
+// riêng cho phim: nét mặt ngáp (nhắm mắt, há miệng) và động tác vươn vai ngáp
+NM.ngap={mieng:'het',mat:'v'};
+DT['ngáp']=(J,t)=>{const a=min(1,t/2.0),k=sin(a*PI)**.8;for(const q of KHOP)J[q]?.rotation.set(0,0,0);J.than.rotation.set(-.16*k,0,.03*sin(t*2));J.dau?.rotation.set(-.34*k,0,0);J.vaiP?.rotation.set(-1.5*k,0,-.95*k-.06);J.vaiT?.rotation.set(-.5*k,0,1.05*k+.06);J.khuyuP?.rotation.set(-1.75*k,0,.35*k);J.khuyuT?.rotation.set(-1.3*k,0,0);return{y:.02*k,m:k>.35?'ngap':'ngu'};};
 const netMat=m=>typeof m==='string'?(NM[m]||{}):(m||{});
 // bo: nhún thân, gập, lắc đầu, tay; đơn vị rad hoặc mét. Kho tài sản giữ nguyên, lớp này chỉ cộng thêm lúc diễn.
 const THEM={
@@ -54,7 +57,7 @@ export class DienVien{
    // dồn hông luôn đặt lại theo t: trước đây chỉ đặt lúc rảnh nên lúc khác giữ số của khung vẽ trước, hai Chrome quay hai khúc thì lệch nhau gần 2 cm
    J.hong.position.x=this.hong0+.018*sin(t*.8+this.seed)*dung;
    J.dau.scale.copy(this.dau0);if(noi){J.dau.scale.y*=1+.045*to;J.dau.scale.x*=1-.018*to;J.dau.rotation.x+=-.085*to+.03*sin(t*7+this.seed);J.dau.rotation.z+=.035*nhieu(t*2.4,this.seed);J.than.rotation.x-=.022*to;}}
-  else{for(const k in this.J0)J[k].quaternion.copy(this.J0[k]);/* con vật: trả mọi khớp về gốc trước khi diễn, kẻo thân xoay dồn từ khung này sang khung khác */R=dienKhac(this,t,{v:D.v,s:D.s,to,soi:kep(khoa(c.soi,t,q=>q.k,c.soiNoi||0)),seed:this.seed,co,bay:c.bay||0});p.g.scale.copy(this.k0);p.g.scale.y*=1+.03*to;for(const l of c.lam||[])if(l.dt&&t>=l.t&&t<l.t+(l.trong||1.2)){const u=(t-l.t)/(l.trong||1.2);R.y+=.35*sin(u*PI);R.rz+=.25*sin(u*PI*4)*(1-u);}}
+  else{for(const k in this.J0)J[k].quaternion.copy(this.J0[k]);/* con vật: trả mọi khớp về gốc trước khi diễn, kẻo thân xoay dồn từ khung này sang khung khác */R=dienKhac(this,t,{v:D.v,s:D.s,to,soi:kep(khoa(c.soi,t,q=>q.k,c.soiNoi||0)),seed:this.seed,co,bay:c.bay||0});p.g.scale.copy(this.k0);p.g.scale.y*=1+.03*to;if(c.the4&&J.chanTP)this.bonChan(t,R);for(const l of c.the4?[]:c.lam||[])if(l.dt&&t>=l.t&&t<l.t+(l.trong||1.2)){const u=(t-l.t)/(l.trong||1.2);R.y+=.35*sin(u*PI);R.rz+=.25*sin(u*PI*4)*(1-u);}}
   // nhìn theo ai
   if(c.nhin?.length&&J.dau?.rotation){let gy=0,gx=0;const h=D.h+R.ry;const gocT=n=>{if(!n||n.ai==null&&!n.diem)return[0,0];const q=n.diem||ctx.dau(n.ai);if(!q)return[0,0];const dx=q[0]-D.x,dz=q[2]-D.z,dy=q[1]-this.cao*.8;const M=c.nhinToi,hh=gocNgan(0,h),g=gocNgan(h,atan2(dx,dz));return[M&&abs(hh)<.9?kep(g,-M-hh,M-hh):kep(g,-1.15,1.15),kep(-atan2(dy,hypot(dx,dz)),-.5,.5)];};let i=-1;while(i+1<c.nhin.length&&t>=c.nhin[i+1].t)i++;const a=gocT(c.nhin[i]),b=i>0?gocT(c.nhin[i-1]):[0,0],k=em((t-(c.nhin[i]?.t??0))/.35);gy=tron(b[0],a[0],k);gx=tron(b[1],a[1],k);if(c.nhinToi)gy*=1-.8*(this._nq||0);J.dau.rotation.y+=gy*.66;J.dau.rotation.x+=gx*.7;if(J.co)J.co.rotation.y+=gy*.2;if(J.than)J.than.rotation.y+=gy*.14;}
   // xê dịch tay của đạo diễn
@@ -63,10 +66,16 @@ export class DienVien{
   if(this.coKhop&&J.giayP&&J.giayT){this.g.updateMatrixWorld(true);const day=min(J.giayP.getWorldPosition(_v).y,J.giayT.getWorldPosition(_w).y)-this.g.position.y,can=.030*co*this.k0.y;if(day<can)p.g.position.y+=(can-day)/(co*max(.2,sy));}
   this.g.visible=!(c.an||[]).some(([a,b])=>t>=a&&t<b);
   // nét mặt + chớp mắt + miệng
-  if(this.mat){let e={...netMat(m)};const M=c.mat||[];let i=-1;while(i+1<M.length&&t>=M[i+1].t)i++;if(i>=0&&M[i].nm!=null)e={...netMat(M[i].nm)};let ch=null;for(let a=-1,s=this.seed;a<t+1;s++){const d=2.1+2.6*ngau(s,3);a+=d;if(t>=a&&t<a+.15){ch=(t-a)/.15;break;}}if(ch!=null&&typeof(e.mat??1)==='number')e={...e,mat:(e.mat??1)*(ch<.35||ch>.75?.45:.06)};this.mat.dat(e,K&&!noi.ngam?K:null);this.to=to;}
+  if(this.mat){let e={...netMat(m)};const M=c.mat||[];let i=-1;while(i+1<M.length&&t>=M[i+1].t)i++;if(i>=0&&M[i].nm!=null)e={...netMat(M[i].nm)};let ch=null;for(let a=-1,s=this.seed;a<t+1;s++){const d=2.1+2.6*ngau(s,3);a+=d;if(t>=a&&t<a+.15){ch=(t-a)/.15;break;}}if(ch!=null&&typeof(e.mat??1)==='number')e={...e,mat:(e.mat??1)*(ch<.35||ch>.75?.45:.06)};if(c.quang)e={...e,quang:1};this.mat.dat(e,K&&!noi.ngam?K:null);this.to=to;}
  }
+ // con bốn chân: nằm cuộn ngủ, ngồi chồm hổm; bắt đầu đi thì tự đứng dậy
+ bonChan(t,R){const c=this.c,J=this.p.J,T=c.the4;let i=-1;while(i+1<T.length&&t>=T[i+1].t)i++;if(i<0)return;const k=em((t-T[i].t)/.45),di=q=>this.D.some(d=>d.t>q.t-.05&&t>=d.t)?0:1,h=(J.chanTP.getWorldPosition(_v).y-this.p.g.getWorldPosition(_w).y)/this.g.scale.y||.16;
+  const lam=(q,w)=>{if(!q||w<=0)return;if(q.dt==='ngủ'){for(const n of['chanTP','chanTT'])J[n].rotation.x-=1.45*w;for(const n of['chanSP','chanST'])J[n].rotation.x-=1.3*w;R.y-=(h-.035)*w;J.dau.rotation.x+=(.20+.05*sin(t*1.5))*w;J.dau.rotation.z+=.10*w;}else if(q.dt==='ngồi'){for(const n of['chanTP','chanTT'])J[n].rotation.x+=.42*w;for(const n of['chanSP','chanST'])J[n].rotation.x-=.85*w;R.rx-=.42*w;R.y+=.012*w;J.dau.rotation.x+=.36*w;}};
+  lam(T[i-1],(1-k)*di(T[i-1]||T[i]));lam(T[i],k*di(T[i]));this.mi??=this.miMat();if(this.mi)this.mi.visible=T[i].dt==='ngủ'&&k>.6&&!!di(T[i])||T[i].dt!=='ngủ'&&T[i-1]?.dt==='ngủ'&&k<.3;}
+ miMat(){if(!/Mèo/.test(c_(this)))return null;const G=new THREE.Group(),a=new THREE.MeshStandardMaterial({color:'#c98a4a',roughness:.9}),b=new THREE.MeshStandardMaterial({color:'#33180a',roughness:.8});for(const x of[-1,1]){const m=new THREE.Mesh(new THREE.SphereGeometry(.071,18,12),a);m.position.set(x*.115,.19,.186);G.add(m);const d=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[-.052,.012,.050],[-.025,-.010,.068],[0,-.016,.073],[.025,-.010,.068],[.052,.012,.050]].map(q=>new THREE.Vector3(...q))),16,.009,8),b);d.position.copy(m.position);G.add(d);}G.visible=false;this.p.J.dau.add(G);return G;}
  // tọa độ khớp để soát chuyển động
  doKhop(){const J=this.p.J||{},o={},v=V();this.g.updateMatrixWorld(true);for(const k of['hong','dau','banP','banT','giayP','giayT'])if(J[k]?.getWorldPosition){J[k].getWorldPosition(v);o[k]=[v.x,v.y,v.z].map(q=>+q.toFixed(4));}if(!this.coKhop){const N=this.p.nhip||this.p.g.children.filter(c=>c.type==='Group').slice(0,6);N.forEach((g,i)=>{g.getWorldPosition(v);o['n'+i]=[v.x,v.y,v.z].map(q=>+q.toFixed(4));});(J.chan?dsChan(J.chan):[]).slice(0,8).forEach((g,i)=>{g.localToWorld(v.set(.45,-.15,.05));o['c'+i]=[v.x,v.y,v.z].map(q=>+q.toFixed(4));});for(const k of['chanTP','chanTT','chanP','chanT','canhP','canhT','duoi','dau'])if(J[k]?.localToWorld){J[k].localToWorld(v.set(0,-.2,.2));o['k'+k]=[v.x,v.y,v.z].map(q=>+q.toFixed(4));}}if(!o.hong){this.p.g.getWorldPosition(v);o.hong=[v.x,v.y,v.z].map(q=>+q.toFixed(4));}return o;}
 }
+const c_=d=>d.c.ten;
 const p_=p=>!!p.nhip;   // đám đông thì giảm lưới
 const h1=(r,h)=>{r.h=h;};

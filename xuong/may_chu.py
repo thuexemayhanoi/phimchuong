@@ -46,9 +46,11 @@ def giong(phim, may=8, chi=None):
         chay('git', 'add', '-f', 'xuong/may-chu', cwd=T); chay('git', 'commit', '-q', '-m', f"Thu giọng {', '.join(p.name for p in phim)}", cwd=T); chay('git', 'push', '-q', '-f', 'origin', 'HEAD:refs/heads/giong/lo', cwd=T); sha = chay('git', 'rev-parse', 'HEAD', cwd=T)
     finally: chay('git', 'worktree', 'remove', '--force', str(T))
     SG.write_text(json.dumps(dict(sha=(json.loads(SG.read_text('utf8'))['sha'] if chi else []) + [sha], phim=[p.name for p in phim])), 'utf8'); print('đã gửi giong/lo', sha[:8])
-def lay_giong():
+def lay_giong(xong=False):  # xong: chỉ lấy lượt đã chạy hết, lượt còn chờ thì để sau
     Y = json.loads(SG.read_text('utf8')); D = Path(tempfile.mkdtemp())
-    for i, sha in enumerate(Y['sha']): w = doi(sha); chay('gh', 'run', 'download', str(w['id']), '-R', KHO, '-D', str(D / str(i)))
+    for i, sha in enumerate(Y['sha']):
+        if xong and json.loads(chay('gh', 'run', 'list', '-R', KHO, '-c', sha, '--json', 'status') or '[{}]')[0].get('status') != 'completed': continue
+        w = doi(sha); chay('gh', 'run', 'download', str(w['id']), '-R', KHO, '-D', str(D / str(i)))
     for p in Y['phim']:
         R = G / 'production' / p / 'ra'; (R / 'giong').mkdir(parents=True, exist_ok=True); T = R / 'giong.json'; cu = json.loads(T.read_text('utf8')) if T.exists() else {}
         for f in D.glob(f'*/*/{p}/ra/giong-*.json'): cu.update(json.loads(f.read_text('utf8')))
@@ -57,4 +59,4 @@ def lay_giong():
         print(p, len(thu), 'câu, thiếu', [a for a in thu if a not in cu or not (R / 'giong' / f'{a}.wav').exists()], 'chưa đạt', [(a, cu[a]['ai']) for a in thu if a in cu and not cu[a]['dat']], f"{sum(cu[a]['giay'] for a in thu if a in cu):.0f} giây tiếng")
     shutil.rmtree(D)
 if __name__ == '__main__':
-    a = sys.argv[1:]; may = a.pop(a.index('--may') + 1) if '--may' in a else 8; chi = [int(x) for x in a.pop(a.index('--chi') + 1).split(',')] if '--chi' in a else None; a = [x for x in a if x not in ('--may', '--chi')]; {'gui': lambda: gui(a[1], may), 'lay': lambda: lay(a[1]), 'giong': lambda: giong(a[1:], may, chi), 'lay-giong': lay_giong}[a[0]]()
+    a = sys.argv[1:]; may = a.pop(a.index('--may') + 1) if '--may' in a else 8; chi = [int(x) for x in a.pop(a.index('--chi') + 1).split(',')] if '--chi' in a else None; a = [x for x in a if x not in ('--may', '--chi', '--xong')]; {'gui': lambda: gui(a[1], may), 'lay': lambda: lay(a[1]), 'giong': lambda: giong(a[1:], may, chi), 'lay-giong': lambda: lay_giong('--xong' in sys.argv)}[a[0]]()

@@ -420,7 +420,7 @@ do +Cánh cổng trái -2.1,-3.3 #ct | +Cánh cổng phải 2.1,-3.3 #cp | Lều
 "Lính Đầu Nón mang" #che:hiện ; Lính Đầu Nón:đi .2,-.2~1 ; Lính Đầu Nón:cầm đồ ; máy toan Lính Đầu Nón,Du khách goc=-4
 "Giờ ông nhớ" máy can Lính Đầu Nón goc=10 ; Lính Đầu Nón:mặt vui ; Lính Đầu Nón:nhìn Du khách
 "Ông khách nhìn" Du khách:quay 160 ; máy đặt 2.4,1.8,4.2 .2,1.5,-5 f=46 ~5
-"Tiếng trẻ con" tiếng AT143 -16 ; kho Khói bếp @-2.0,1.6,-8 *1.3 ~5
+"Tiếng trẻ con" tiếng AT143 -16 ; kho Hơi nước @-2.2,2.4,-9 *1.4 ~5
 "Tôi cãi nhau" Du khách:quay 0 ; máy can Du khách goc=-10 ; Du khách:mặt buon
 "Tôi bỏ đi" Du khách:nhìn xuống ; máy day Du khách goc=-4
 "Gặp cổng nào" Lính Đầu Nón:mặt buon ; máy toan Du khách,Lính Đầu Nón goc=6

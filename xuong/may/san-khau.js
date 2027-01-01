@@ -9,12 +9,16 @@ import {CANH} from '../../tai-san/kho/lang/tong.js';
 import {DienVien} from './dien-vien.js';
 import {mayTai} from './may-quay.js';
 import {HieuUng} from './hieu-ung.js';
+import {TROI,DEN} from '../../tai-san/kho/troi.js';
+// L08: đêm mà còn một mặt trời cam treo trên trời
+DEN['đêm cam']={sun:[.55,1.0,.75],sunI:2.6,sunMau:'#ff9a4a',troi:'#8a62b8',troiI:1.25,vien:.18,expo:1.08};DEN['khuya cam']={sun:[.9,1.0,.7],sunI:2.3,sunMau:'#ff9648',troi:'#7a5aa8',troiI:1.15,vien:.24,expo:1.08};
+TROI['đêm cam']={g:[[0,'#1a1246'],[.24,'#4a2a72'],[.40,'#a8486a'],[.5,'#f08a52'],[1,'#e07a4a']],sao:130,may:['#8a4a7a','#5a3070',8],suong:'#b8607a',den:DEN['đêm cam']};
 // giờ ghi trong kịch bản → bầu trời và ánh sáng; cảnh trong nhà giữ đèn riêng của nó
 export const gioTroi=g=>{g=(g||'').toLowerCase();if(/khuya|đêm|tối|gần sáng/.test(g)&&!/chiều tối/.test(g))return{troi:'đêm đầy sao',den:'đêm đèn đường'};if(/mưa/.test(g))return{troi:'mưa làng'};if(/hoàng hôn|chiều/.test(g))return{troi:'nắng chiều'};return{};};
 export class SanKhau{
  constructor(P){this.P=P;this.i=-1;}
  canhTai(t){const C=this.P.canh;let i=0;while(i+1<C.length&&t>=C[i+1].t)i++;return i;}
- async dung(i){if(i===this.i)return;this.bo();const c=this.P.canh[i];if(!CANH[c.boi_canh])throw Error('không có bối cảnh: '+c.boi_canh);const goc=CANH[c.boi_canh]();const Q=canhQuay(goc,c.bien||(goc.troi==='nắng trưa'||goc.troi==='mưa làng'&&c.boi_canh==='Bờ đê'&&c.gio&&!/mưa/.test(c.gio.toLowerCase())?{troi:'nắng trưa',...gioTroi(c.gio)}:goc.troi==='nắng chiều'?(/sáng|trưa/.test((c.gio||'').toLowerCase())&&!/gần sáng/.test(c.gio.toLowerCase())?{troi:'nắng trưa'}:gioTroi(c.gio)):{}));this.Q=Q;this.c=c;this.i=i;
+ async dung(i){if(i===this.i)return;this.bo();const c=this.P.canh[i];if(!CANH[c.boi_canh])throw Error('không có bối cảnh: '+c.boi_canh);const goc=CANH[c.boi_canh]();const Q=canhQuay(goc,c.bien||(/cam/.test(c.gio||'')?(goc.troi?{troi:'đêm cam',den:'đêm cam'}:{den:'khuya cam'}):goc.troi==='nắng trưa'||goc.troi==='mưa làng'&&c.boi_canh==='Bờ đê'&&c.gio&&!/mưa/.test(c.gio.toLowerCase())?{troi:'nắng trưa',...gioTroi(c.gio)}:goc.troi==='nắng chiều'?(/sáng|trưa/.test((c.gio||'').toLowerCase())&&!/gần sáng/.test(c.gio.toLowerCase())?{troi:'nắng trưa'}:gioTroi(c.gio)):{}));this.Q=Q;this.c=c;this.i=i;
   // bày thêm cho góc máy quay ngược lại phía không có sẵn cảnh: xep = đồ vật, nui/nha/rom/cay = nền làng
   for(const a of c.them||[]){const G=new THREE.Group();G.name=a.ten||'';if(a.cho)G.position.set(...a.cho);G.rotation.y=(a.huong||0)*PI/180;if(a.xep)xep(G,a.xep);if(a.nui)KL.nui(G,{sd:a.nui});for(const h of a.nha||[])KL.N(G,...h);for(const h of a.rom||[])KL.R(G,...h);if(a.cay)KL.cayT(G,a.cay);if(a.tuong)for(const w of a.tuong)KL.tuong(G,...w);if(a.cong){const g=KL.cong();g.scale.setScalar(a.cong);G.add(g);}Q.c.g.add(G);}
   if(c.net!==1)this.luoi=giam(Q.c.g,c.net||.035,1500);
@@ -35,7 +39,7 @@ export class SanKhau{
  ketThuc(){return this.P.canh[this.i+1]?.t??this.P.dai;}
  // đặt mọi thứ vào đúng chỗ của giây t; he = có dựng hiệu ứng không (soát chuyển động thì bỏ cho nhanh)
  dat(t,asp,he=true){this.t=t;const{Q,c}=this;if(this.co)this.co.dat(t);for(const d of this.V.values())d.dat(t,this.ctx);
-  for(const{d,g}of this.Do.values()){const k=d.khoa,f=(n,m=0)=>khoa(k,t,q=>q[n],m);if(d.gan){const J=this.V.get(d.gan.ai).p.J[d.gan.khop];J.add(g);g.position.set(...(d.gan.cho||[0,-.06,.04]));g.rotation.set(...(d.gan.xoay||[0,0,0]));}else{const p=d.cho||[0,0,0];g.position.set(p[0]+f('x'),p[1]+f('y'),p[2]+f('z'));g.rotation.set(f('rx'),(d.huong||0)+f('ry'),f('rz'));g.scale.setScalar(max(.0001,(d.co||1)*f('k',1)));}g.visible=!(d.an||[]).some(([a,b])=>t>=a&&t<b);}
+  for(const{d,g}of this.Do.values()){const k=d.khoa,f=(n,m=0)=>khoa(k,t,q=>q[n],m);if(d.gan){const J=this.V.get(d.gan.ai)?.p.J?.[d.gan.khop];if(!J)throw Error(`cảnh ${c.id}: không gắn được "${d.ten}" vào ${d.gan.khop} của ${this.V.get(d.gan.ai)?.c.ten}`);J.add(g);g.position.set(...(d.gan.cho||[0,-.06,.04]));g.rotation.set(...(d.gan.xoay||[0,0,0]));}else{const p=d.cho||[0,0,0];g.position.set(p[0]+f('x'),p[1]+f('y'),p[2]+f('z'));g.rotation.set(f('rx'),(d.huong||0)+f('ry'),f('rz'));g.scale.setScalar(max(.0001,(d.co||1)*f('k',1)));}g.visible=!(d.an||[]).some(([a,b])=>t>=a&&t<b);}
   const[s,t1,gi]=this.gocTai(t),m=mayTai(s,t,t1,this.ctx,asp),cam=Q.cam;cam.aspect=asp;cam.fov=m.f;cam.position.set(...m.o);cam.up.set(0,1,0);cam.lookAt(...m.n);if(m.ng)cam.rotateZ(m.ng);cam.near=.06;cam.far=160;cam.updateProjectionMatrix();cam.updateMatrixWorld(true);this.m=m;this.gi=gi;this.sangGoc=s.sang;for(const g of Q.c.g.children)if(g.name&&this.coTen?.has(g.name))g.visible=!(s.giau||[]).includes(g.name);if(he)this.hu.dat(c.hu||[],t,this.ctx,cam.quaternion);}
  // số đo để soát: máy quay, khớp từng người, từng quân cờ
  do(t,asp){this.dat(t,asp,false);const o={t:+t.toFixed(4),canh:this.i,goc:this.gi,may:[...this.m.o,...this.m.n,this.m.f].map(x=>+x.toFixed(4)),vai:{},co:null};for(const[k,d]of this.V)o.vai[k]={...d.doKhop(),mieng:+(d.to||0).toFixed(3),hien:d.g.visible};if(this.co)o.co=this.co.Q.map(q=>q.g.visible?q.g.position.toArray().map(x=>+x.toFixed(3)):null);return o;}

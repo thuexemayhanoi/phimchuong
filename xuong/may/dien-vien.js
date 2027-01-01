@@ -17,6 +17,7 @@ const BUOC={'đi':.865,'chạy':2.36,'rón rén':.5},KHOP=['hong','than','co','d
 // riêng cho phim: nét mặt ngáp (nhắm mắt, há miệng) và động tác vươn vai ngáp
 NM.ngap={mieng:'het',mat:'v'};
 DT['ngáp']=(J,t)=>{const a=min(1,t/2.0),k=sin(a*PI)**.8;for(const q of KHOP)J[q]?.rotation.set(0,0,0);J.than.rotation.set(-.16*k,0,.03*sin(t*2));J.dau?.rotation.set(-.34*k,0,0);J.vaiP?.rotation.set(-1.5*k,0,-.95*k-.06);J.vaiT?.rotation.set(-.5*k,0,1.05*k+.06);J.khuyuP?.rotation.set(-1.75*k,0,.35*k);J.khuyuT?.rotation.set(-1.3*k,0,0);return{y:.02*k,m:k>.35?'ngap':'ngu'};};
+DT['nắm áo']=(J,t)=>{for(const q of KHOP)J[q]?.rotation.set(0,0,0);J.vaiP?.rotation.set(-1.25+.04*sin(t*2.3),0,.10);J.khuyuP?.rotation.set(-.18,0,0);J.vaiT?.rotation.set(-.15,0,.16);J.than.rotation.set(.05,0,.02*sin(t*1.7));J.dau?.rotation.set(.06,0,0);return{};};
 const netMat=m=>typeof m==='string'?(NM[m]||{}):(m||{});
 // bo: nhún thân, gập, lắc đầu, tay; đơn vị rad hoặc mét. Kho tài sản giữ nguyên, lớp này chỉ cộng thêm lúc diễn.
 const THEM={
@@ -66,7 +67,7 @@ export class DienVien{
   if(this.coKhop&&J.giayP&&J.giayT){this.g.updateMatrixWorld(true);const day=min(J.giayP.getWorldPosition(_v).y,J.giayT.getWorldPosition(_w).y)-this.g.position.y,can=.030*co*this.k0.y;if(day<can)p.g.position.y+=(can-day)/(co*max(.2,sy));}
   this.g.visible=!(c.an||[]).some(([a,b])=>t>=a&&t<b);
   // nét mặt + chớp mắt + miệng
-  if(this.mat){let e={...netMat(m)};const M=c.mat||[];let i=-1;while(i+1<M.length&&t>=M[i+1].t)i++;if(i>=0&&M[i].nm!=null)e={...netMat(M[i].nm)};let ch=null;for(let a=-1,s=this.seed;a<t+1;s++){const d=2.1+2.6*ngau(s,3);a+=d;if(t>=a&&t<a+.15){ch=(t-a)/.15;break;}}if(ch!=null&&typeof(e.mat??1)==='number')e={...e,mat:(e.mat??1)*(ch<.35||ch>.75?.45:.06)};if(c.quang)e={...e,quang:1};this.mat.dat(e,K&&!noi.ngam?K:null);this.to=to;}
+  if(this.mat){let e={...netMat(m)};const M=c.mat||[];let i=-1;while(i+1<M.length&&t>=M[i+1].t)i++;if(i>=0&&M[i].nm!=null)e={...netMat(M[i].nm)};let ch=null;for(let a=-1,s=this.seed;a<t+1;s++){const d=2.1+2.6*ngau(s,3);a+=d;if(t>=a&&t<a+.15){ch=(t-a)/.15;break;}}if(ch!=null&&typeof(e.mat??1)==='number')e={...e,mat:(e.mat??1)*(ch<.35||ch>.75?.45:.06)};if(c.quang)e={...e,quang:2};this.mat.dat(e,K&&!noi.ngam?K:null);this.to=to;}
  }
  // con bốn chân: nằm cuộn ngủ, ngồi chồm hổm; bắt đầu đi thì tự đứng dậy
  bonChan(t,R){const c=this.c,J=this.p.J,T=c.the4;let i=-1;while(i+1<T.length&&t>=T[i+1].t)i++;if(i<0)return;const k=em((t-T[i].t)/.45),di=q=>this.D.some(d=>d.t>q.t-.05&&t>=d.t)?0:1,h=(J.chanTP.getWorldPosition(_v).y-this.p.g.getWorldPosition(_w).y)/this.g.scale.y||.16;

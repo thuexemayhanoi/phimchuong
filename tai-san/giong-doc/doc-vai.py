@@ -57,10 +57,10 @@ class Doc:
         return np.where(m, np.sign(x) * (tr * .7 + tr * .3 * np.tanh((np.abs(x) - tr * .7) / (tr * .3))), x)
 
     def cau(s, ai, chu, **o):
-        k, goc, v = s.tra(ai, o); cam = v.get('cam', 'bình tĩnh')
+        l0 = o.pop('luot0', 0); k, goc, v = s.tra(ai, o); cam = v.get('cam', 'bình tĩnh')
         if cam not in s.cx: sys.exit(f'Không có cảm xúc "{cam}". Có: {", ".join(s.cx)}')
         cx = s.cx[cam]; noi = s.tp.to_spoken(chu, s.lex); chuan = s.may.norm(noi); so = s.tp.count_syllables(chuan); tot = None
-        for luot in range(5):
+        for luot in range(l0, l0 + 5):
             hat = 1000 * (k or 90) + 7 * luot + sum(map(ord, chu)) % 997; s.np.random.seed(hat)
             x = s.may.tts.infer(noi, voice=goc, apply_watermark=False, temperature=s.GD.NHIET[cx], **({'phoneme_dict': s.lex.phoneme} if s.lex.phoneme else {}))
             y = s.dien(x, k, cx, v, so, hat); nghe = s.asr.transcribe(y.astype(s.np.float32), 48000); sai = s.aq.cer(chuan, s.may.norm(s.tp.to_spoken(nghe, s.lex)))

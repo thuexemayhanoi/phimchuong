@@ -1,1 +1,446 @@
-// L09
+// L09 Một ngày không có Bà Bán Cá. Chỗ của bà luôn để trống trong khung hình cho tới khi bà về.
+[1]
+vai Bà Bán Cá -1.5,.8 | Tèo .2,.8 | +Lão Đò 3.6,-2.6,-.25 *.95
+do Tay nải Bà Bán Cá.tayP *.9 #nai | Nón lá Bà Bán Cá.dau *1.1 | Sạp cá trống -2.8,.2 *1.0 #sap | Biển "Nghỉ một hôm" -2.6,1.1 *1.0 #bien | +Thuyền nan 2.9,-2.6,-.50 *1.3 #do | +Thuyền nan -5.2,-15,-.5 *1.1 | +Thuyền nan -2.0,-16.5,-.5 *1.1 | +Thuyền nan 1.0,-15.5,-.5 *1.1
+"^" #bien:ẩn ; máy rộng .0,2.1,8.6
+"trên sạp cá có" #bien:hiện ; Bà Bán Cá:gõ ; tiếng AT160 -6 ; máy trung #bien,Bà Bán Cá goc=6
+"Nghỉ một hôm" máy can #bien goc=0 ; Bà Bán Cá:đứng
+"Tôi sang Làng" máy trung Bà Bán Cá goc=10 ; Bà Bán Cá:mặt ngut ; Bà Bán Cá:nhìn Tèo
+"Chiều mai về" Bà Bán Cá:chỉ ; máy toan Bà Bán Cá,Tèo goc=-4
+"Bà đi chơi" Tèo:mặt cuoi ; Tèo:vẫy ; máy can Tèo goc=-8 ; Bà Bán Cá:đi 2.0,-.6~2.4
+"Tèo vẫy tay" Bà Bán Cá:bay .3,-.25,-2.0~.4 ; Tèo:quay 150~.4 ; Tèo:vẫy ; máy rộng .6,2.0,7.8
+"Con đò ra" #do:trôi 5.5,0,-4.5~7 ; Lão Đò:bay 5.5,0,-4.5~7 ; Bà Bán Cá:bay 5.5,0,-4.5~7 ; tiếng AT183 -14
+"Lúc đó trời" máy toan Tèo goc=150
+"Một lúc sau" Tèo:quay 0~.4 ; Tèo:đứng ; Tèo:mặt ngu ; máy trung Tèo goc=10
+"Tèo nhìn quanh" Tèo:nhìn quanh
+"Bến sông im" kho Lá khô lăn @.4,.1,1.4 *1.0 ~4 ; máy rộng .0,2.2,8.6
+"Bình thường giờ" máy đặt -.6,1.5,2.4 -2.0,-.2,-15 f=24
+"Tèo chợt hiểu" Tèo:mặt lo ; Tèo:giật mình~.7 ; máy can Tèo goc=-8
+
+[2]
+vai Chú Hóng .0,1.0 | Cô Hai Rau Răm -2.4,.7 | Bác Gạo 2.2,.8 | Minh chủ 4.6,.3 | Đám dân làng -4.5,-2.9 | +Bà Xôi -3.7,.5
+do -Ống nghe tre | +Bó rau Cô Hai Rau Răm.tayP *.9 #rau | +Bó rau -2.2,1.4 *.9 #rau2 | +Bao gạo 2.9,1.2 *.9 #bao | +Bục phát biểu 1.0,1.6 *.7 #buc
+"^" #rau2:ẩn ; #buc:ẩn ; đám .8 ; máy rộng .0,2.3,8.6 ; Chú Hóng:nhìn quanh ; Chú Hóng:mặt ranh
+"Mà Chú Hóng biết" máy trung Chú Hóng goc=8 ; Chú Hóng:mặt liec
+"Bà con ơi Bà" Chú Hóng:vẫy ; Chú Hóng:mặt het ; máy can Chú Hóng goc=-8
+"Đi hai ngày" Chú Hóng:đếm ; Chú Hóng:mặt lo
+"Cái chợ đang" đám 0 ; máy rộng .0,2.1,7.8 ; tiếng AT445 -8
+"Cô Hai rơi" #rau:ẩn ; #rau2:hiện ; bụi @-2.2,.1,1.4 *.6 ; Cô Hai Rau Răm:mặt het ; máy trung Cô Hai Rau Răm goc=8 ; tiếng AT139 -6
+"Bác Gạo làm" #bao:bay -.5,.0,.3~.5 ; bụi @2.5,.1,1.5 *1.1 ; Bác Gạo:giật mình~.7 ; Bác Gạo:mặt het ; máy trung Bác Gạo goc=-8 ; tiếng AT139 -3 ; rung .04
+"Mấy người nhìn nhau" Cô Hai Rau Răm:nhìn Bác Gạo ; Bác Gạo:nhìn Cô Hai Rau Răm ; máy rộng .0,2.0,7.6
+"rồi cùng nhìn" Cô Hai Rau Răm:nhìn trái ; Bác Gạo:nhìn trái ; Chú Hóng:nhìn trái ; Bà Xôi:nhìn trái ; Bà Xôi:mặt so
+"Nói cho ngay" kho Hồi tưởng màu cũ @.0,1.9,-.8 *1.2 ~5 ; máy toan Cô Hai Rau Răm,Bà Xôi goc=6
+"Bà chỉ ngồi" máy trung Chú Hóng goc=-6 ; Chú Hóng:gật đầu
+"Nhưng mà mười" máy toan Bác Gạo,Chú Hóng goc=-4
+"Và nó hay hết" máy can Bác Gạo goc=-10 ; Bác Gạo:mặt so
+"Bà con bình" #buc:hiện ; Minh chủ:đi 1.0,1.2~.9 ; Minh chủ:chỉ ; Minh chủ:mặt kieu ; máy trung Minh chủ goc=-8
+"Chẳng lẽ thiếu" Minh chủ:khoanh tay ; máy can Minh chủ goc=8
+"Nói xong ông" Minh chủ:chạy 7,.2~1.2 ; Minh chủ:mặt so ; máy lia Minh chủ goc=-4
+"cài then ba" Minh chủ:ẩn ; tiếng AT160 -3 ; rung .03 ; máy rộng .6,2.1,8 ; Bác Gạo:mặt ngu ; Chú Hóng:mặt ngu
+"cài then ba"+.45 tiếng AT160 -2
+"cài then ba"+.9 tiếng AT160 -1
+
+[3]
+vai Minh chủ=Minh chủ đầu trần -.9,.5 | Tèo 2.0,.8 | Cô Bảy 3.1,.5 | Mèo Mướp 1.0,1.6 *.95
+do Nón lá Minh chủ.dau *1.1 #non | Tạp dề Minh chủ.than *1.0 #td | Dao phay Minh chủ.tayP *.9 #dao | Cá to -.2,1.45,.62 *.65 @80 #ca | +Thớt gỗ -.3,1.45,.52 *.9 | +Bàn học tre -.5,1.4 *.95 | +Sạp cá trống -2.6,.1 *1.0
+"^" Mèo Mướp:ngồi ; máy rộng .0,2.1,8 ; Minh chủ:mặt lo
+"Ông bèn có" máy trung Minh chủ goc=8 ; Minh chủ:chỉ ; Minh chủ:mặt kieu
+"Ông đội nón" Minh chủ:xoay 1~1 ; máy toan Minh chủ goc=-6
+"Từ xa nhìn" máy đặt 1.0,2.2,11.5 -.3,.9,0 f=36
+"ai biết là ai" Tèo:mặt liec ; Cô Bảy:mặt liec ; Cô Bảy:nhìn Minh chủ ; Tèo:nhìn Minh chủ ; máy toan Tèo,Cô Bảy goc=-6
+"Cá đây Cá" Minh chủ:vẫy ; Minh chủ:mặt vui ; máy can Minh chủ goc=10
+"kính thưa toàn" Minh chủ:chào ; Minh chủ:mặt ngut ; máy trung Minh chủ goc=-8
+"Ông cầm dao" Minh chủ:gõ ; tiếng AT160 -6 ; máy trung Minh chủ,#ca goc=4
+"Con cá nhìn" #ca:rung ; máy can #ca goc=10 ; Minh chủ:đứng ; Minh chủ:mặt ngo
+"Con cá nhảy vào" #ca:bay -.5,.9,-.3~.5 ; Minh chủ:né ; Minh chủ:mặt het ; máy toan Minh chủ,#ca goc=4
+"nhảy qua đầu" #ca:bay -.9,.9,-.9~.5
+"rồi nhảy về" #ca:bay -.9,-1.9,-3.0~.8 ; máy rộng -.6,2.0,7.8 ; phun @-2.6,-.3,-3 *.8 ~.6
+"không vội vàng" Minh chủ:nhìn trái ; Minh chủ:mặt ngu
+"Mèo Mướp nhìn" máy trung Mèo Mướp goc=-10 ; Mèo Mướp:nhìn Minh chủ
+"Nó chỉ thở" máy can Mèo Mướp goc=6 ; tiếng AT452 -12
+"Tới khi trượt" Minh chủ:ngã ; Minh chủ:mặt het ; rung .08 ; bụi @-.9,.1,.9 *1.1 ; tiếng AT139 -2 ; máy rộng -.2,1.9,7
+"Minh chủ đành" #td:ẩn ; #non:ẩn ; #dao:ẩn ; Minh chủ:đứng ; Minh chủ:ôm ; Minh chủ:mặt lac ; máy trung Minh chủ goc=8
+"Ông ngồi có một" Minh chủ:cúi ; máy can Minh chủ goc=-6
+"Bà ngồi đó" Minh chủ:đứng ; Minh chủ:mặt buon ; Minh chủ:nhìn trái ; máy lui Minh chủ goc=6
+
+[4]
+vai Ông Đô Vật -2.3,.7 | Đệ Tử Cả -.7,.9 | Râu Cong .9,.9 | Minh chủ 4.2,.0 | Đệ tử các phái 4.5,-3.2 | Đám dân làng -4.5,-3.2 | +Tèo 3.0,.9
+do -Cờ các phái | Bảng công lực -.6,-1.5 *1.25 #bang
+"^" máy rộng .0,2.3,8.8 ; đám .5 ; Ông Đô Vật:khoanh tay ; Đệ Tử Cả:khoanh tay
+"Việc đầu tiên là" máy toan Ông Đô Vật,Đệ Tử Cả,Râu Cong goc=4 ; Ông Đô Vật:nhìn Đệ Tử Cả ; Đệ Tử Cả:nhìn Râu Cong
+"vậy hôm nay ai" Ông Đô Vật:mặt ranh ; Đệ Tử Cả:mặt ranh ; Râu Cong:mặt ranh
+"Đương nhiên là" Ông Đô Vật:gồng ; Ông Đô Vật:mặt kieu ; máy trung Ông Đô Vật goc=10 ; rung .03
+"Tính theo bằng" Đệ Tử Cả:chỉ ; Đệ Tử Cả:mặt kieu ; máy trung Đệ Tử Cả goc=-8 ; kho Giấy bay @-.6,1.6,.8 *.7 ~2.4
+"Ta mà ra tay" Râu Cong:phất tay ; Râu Cong:mặt liec ; máy can Râu Cong goc=10
+"thôi ta không" Râu Cong:khoanh tay ; Râu Cong:mặt kieu ; Tèo:mặt ngu
+"Ba người cùng" Ông Đô Vật:quay 170~.5 ; Đệ Tử Cả:quay 180~.5 ; Râu Cong:quay 190~.5 ; máy đặt .0,1.7,4.6 -.5,1.2,-1.4 f=46
+"Hàng trên cùng" máy can #bang goc=0
+"Cả làng không" máy toan Minh chủ,Tèo goc=-8 ; Minh chủ:mặt so ; Minh chủ:lắc đầu
+"Giờ hàng đó" sao @-.6,2.2,-1.3 *1.0 ; máy day #bang goc=0 ; tiếng AT165 -6
+
+[5]
+vai Ông Đô Vật -1.2,.5 | Đệ Tử Cả .2,.6 | Râu Cong -2.5,-.9 | Anh Xe Ôm 6.5,.4 | Ông Quạt 1.9,.5 | Đệ tử các phái 5.2,-2.9 | Đám dân làng -5.4,-2.9 | +Tèo -3.6,.9
+do Trống đình 3.9,-1.0 *.8 | -Bảng điểm
+"^" máy rộng .0,2.5,9.2 ; đám 1 ; Ông Đô Vật:tấn ; Đệ Tử Cả:tấn ; Ông Quạt:tấn ; tiếng AL038 -12
+"Ai cũng muốn" máy toan Ông Đô Vật,Đệ Tử Cả,Ông Quạt goc=-4 ; Ông Đô Vật:mặt gan ; Đệ Tử Cả:mặt gan ; Ông Quạt:mặt gan
+"Ông Đô Vật vật" Ông Đô Vật:đẩy ; Đệ Tử Cả:ngã ; Đệ Tử Cả:mặt het ; rung .1 ; bụi @.4,.1,.9 *1.4 ; tiếng AT139 -1 ; máy trung Ông Đô Vật,Đệ Tử Cả goc=4
+"Đệ Tử Cả bò" Đệ Tử Cả:đứng ; Đệ Tử Cả:chào ; Đệ Tử Cả:mặt lac ; máy can Đệ Tử Cả goc=-8
+"Ông Quạt thổi" Ông Quạt:đẩy chưởng hai tay ; Ông Đô Vật:văng trái ; kho Lốc xoáy @-.9,.1,.3 *1.0 ~1.6 ; gió @.6,1.0,.6 *1.6 ; rung .06 ; máy rộng .0,2.2,8.4
+"Anh Xe Ôm chở" Anh Xe Ôm:chạy 2.7,.6~.8 ; Anh Xe Ôm:mặt vui ; máy toan Ông Quạt goc=-6
+"chở Ông Quạt"+.5 Anh Xe Ôm:bay 4,3.4,-3~1.4 ; Ông Quạt:bay 4.2,3.6,-3~1.4 ; Ông Quạt:mặt het
+"bảo là khách" máy rộng .6,2.3,8.6
+"Râu Cong đứng" máy trung Râu Cong goc=12 ; Râu Cong:khoanh tay ; Râu Cong:mặt kieu ; Râu Cong:hiện
+"Chỉ có Tèo" Tèo:đi -3.3,-.5~1 ; Tèo:nhìn Râu Cong ; máy toan Râu Cong,Tèo goc=8 ; Tèo:mặt ngu
+"đừng gọi tên" Râu Cong:run ; Râu Cong:mặt so ; máy can Râu Cong goc=-6
+
+[5b "Đánh tới xế chiều"]
+bối cảnh Võ đài | chiều
+vai Ông Đô Vật -1.6,.9 | Đệ Tử Cả -.3,1.0 | Râu Cong 1.0,.9 | -Anh Xe Ôm | Ông Quạt 2.3,.7 | Đệ tử các phái .4,-.9 | Đám dân làng -5.4,-2.9 | +Tèo -3.8,1.0
+do Trống đình 3.9,-1.0 *.8 | -Bảng điểm
+"^" Ông Đô Vật:tấn ; Đệ Tử Cả:tấn ; Râu Cong:tấn ; Ông Quạt:tấn ; Ông Đô Vật:mặt lac ; Đệ Tử Cả:mặt lac ; Ông Quạt:mặt lac ; máy rộng .0,2.1,7.6
+"Chỉ có mười bốn" Ông Đô Vật:nằm ; Đệ Tử Cả:nằm ; Râu Cong:nằm ; Ông Quạt:nằm ; Đệ tử các phái:nằm ; Ông Đô Vật:mặt ngu ; Đệ Tử Cả:mặt ngu ; Ông Quạt:mặt ngu ; Râu Cong:mặt ngu ; rung .1 ; bụi @0,.1,1.0 *2.0 ; kho Sao xoay quanh đầu @.3,.8,.7 *1.3 ~3 ; máy rộng .2,2.5,7.8
+"Và đó là lúc" Tèo:mặt lo ; Tèo:nhìn quanh ; máy trung Tèo goc=12
+
+[6]
+vai Cô Bún -2.5,.8 | Bà Xôi -4.2,.2 | Mèo Mướp .9,1.5 *.95 | Bà Ru Cháu 2.1,.7 | Đám dân làng 4.5,-3.0 | +Bác Gạo -1.2,.8 | +Ông Nón 3.3,.9 | +Cu Hỏi -.3,-.2
+do Sạp cá trống .9,.0 *1.1 #sap | Bát bún Cô Bún.tayP *1.0 | -Mâm cơm | +Nón lá Ông Nón.tayP *.9 | +Cân treo to 1.9,-.3 *.7 | +Bát bún Bác Gạo.tayT *.9
+"^" máy rộng .0,2.3,8.6 ; Mèo Mướp:ngồi
+"Cô Bún nấu" máy trung Cô Bún goc=10 ; Cô Bún:mặt lo ; hơi @-2.3,1.0,1.1 *.5 ~3
+"Khách ăn bún" máy toan Bác Gạo,Cô Bún goc=-4 ; Bác Gạo:nhìn Cô Bún ; Bác Gạo:mặt ngu
+"cô bảo cá đi" Cô Bún:lắc đầu ; Cô Bún:mặt ngut ; máy can Cô Bún goc=-8
+"Mèo Mướp ra" máy trung Mèo Mướp,#sap goc=6
+"Nó ngồi rất" máy can Mèo Mướp goc=-6
+"Nó ngồi từ" máy rộng .6,1.5,5.6
+"Lâu lâu nó" tiếng AT028 -6 ; máy can Mèo Mướp goc=10
+"Bà Ru Cháu đi" máy trung Bà Ru Cháu goc=-8 ; Bà Ru Cháu:bế ; Bà Ru Cháu:nhìn quanh ; Bà Ru Cháu:mặt lo
+"Mọi khi bà" máy toan Bà Ru Cháu,#sap goc=-4
+"Ông Nón mang" máy trung Ông Nón goc=-10 ; Ông Nón:mặt buon ; Ông Nón:cầm đồ
+"Người ta đứng" Cu Hỏi:đi .0,.4~1 ; Bác Gạo:đi -.6,.9~1 ; Cô Bún:đi -1.5,.9~1.2 ; Cô Bún:mặt buon ; Bác Gạo:mặt buon ; Bà Xôi:đi -2.5,.6~1.2 ; máy rộng .6,2.2,7.8
+"Ai cũng cầm" máy toan Bác Gạo,Cu Hỏi,Cô Bún goc=8 ; Cu Hỏi:mặt buon
+"Mới biết ngày" máy trung #sap,Mèo Mướp goc=0 ; hào quang @.9,1.0,-.3 màu=#ffe7b0,#fff6da *.9 ~4
+"mà chẳng ai" máy lui #sap goc=0
+
+[7]
+vai Hai Ông Ngõ .0,.5 | -Bà Ru Cháu | -Thầy Lang | +Cu Hỏi 1.5,1.5
+do -Chai mắm | -Hàng rào | +Mâm cơm -1.3,1.5 *.7
+"^" máy rộng .0,2.0,7.4 ; kho Đẩy chưởng hai màu @.0,.3,.9 *.7 ~4 ; Cu Hỏi:ngồi
+"Mọi hôm đánh" máy trung Cu Hỏi goc=-8 ; Cu Hỏi:đếm
+"quát một tiếng" kho Hồi tưởng màu cũ @.0,1.9,-.6 *1.1 ~3 ; Cu Hỏi:mặt vui ; máy toan Cu Hỏi,Hai Ông Ngõ goc=-4
+"Hôm nay không" Cu Hỏi:mặt buon ; Cu Hỏi:nhìn phải ; máy trung Hai Ông Ngõ goc=6
+"Hiệp mười" kho Chưởng một giây @.0,.5,.9 *.7 ~1 ; rung .05 ; tiếng AT139 -5
+"Hiệp hai mươi" rung .05 ; nổ @.0,1.0,.9 *.6 ; máy toan Hai Ông Ngõ goc=-10
+"Hiệp sáu mươi" nổ @.1,.9,.9 *.5 ; rung .03 ; máy trung Hai Ông Ngõ goc=10
+"Hai ông mệt" kho Mồ hôi hột @.0,1.5,.6 *.9 ~3 ; máy can Hai Ông Ngõ goc=-6
+"Ông ơi hay" máy can Hai Ông Ngõ goc=12
+"Tôi quát thì" máy can Hai Ông Ngõ goc=-12
+"Cuối cùng cả" Hai Ông Ngõ:nằm ; rung .06 ; bụi @0,.1,.8 *1.4 ; tiếng AT139 -2 ; máy rộng .0,2.1,6.8 ; Cu Hỏi:đứng ; Cu Hỏi:mặt lo
+"cơm ở nhà" máy trung Cu Hỏi goc=-10 ; kho Hơi lạnh @-1.3,.3,1.4 *.4 ~2
+
+[8]
+vai Bá Hộ -1.7,.8 | Quản Gia -.3,.7 | Tèo 3.0,.9 | +Bà Giặt 5.0,.2 | +Lão Đò -5.2,.4
+do Biển thu mua .5,.4 *1.1 #bien | Thước dây Bá Hộ.tayP *.9 | Sạp cá trống -2.9,.0 *1.0 | Bảng giá 2.0,-.3 *1.1 #gia
+"^" #bien:ẩn ; #gia:ẩn ; máy rộng .0,2.2,8.4 ; Bá Hộ:mặt ranh ; Bá Hộ:cúi~1.4
+"Người đó cầm" máy trung Bá Hộ goc=10 ; Bá Hộ:cười to
+"Từ gốc gạo" Bá Hộ:chỉ ; Bá Hộ:mặt vui ; máy can Bá Hộ goc=-8 ; Quản Gia:nhìn Bá Hộ
+"Quản Gia đóng" #bien:hiện ; #bien:rung ; bụi @.5,.1,.5 *.9 ; tiếng AT160 -2 ; rung .05 ; Quản Gia:gõ ; máy trung Quản Gia,#bien goc=-4
+"Ông ơi chỗ" Tèo:đi 1.5,1.2~1 ; Tèo:mặt lo ; Tèo:vẫy ; máy trung Tèo goc=-10
+"Bà nào Ta" Bá Hộ:mặt liec ; Bá Hộ:nhìn Tèo ; máy can Bá Hộ goc=8
+"Ông nói xong" Bá Hộ:quay 160~.4 ; Bá Hộ:mặt so ; máy toan Bá Hộ goc=-6
+"cho chắc" Bá Hộ:quay 0~.4 ; Bá Hộ:mặt ngut
+"Bến sông thành" #gia:hiện ; bụi @2.0,.1,-.2 *.9 ; máy trung #gia goc=-4
+"Giặt áo một" Bà Giặt:đi 3.6,.9~1.2 ; Bà Giặt:mặt ngo ; tiếng AL038 -10 ; máy toan Bà Giặt,#gia goc=-8
+"Đứng nhìn sông" Tèo:nhìn trái ; Quản Gia:đi .9,1.1~.8 ; Quản Gia:chỉ ; tiếng AL038 -10 ; máy toan Tèo,Quản Gia goc=4 ; Tèo:mặt het
+"Bà Giặt giặt" Bà Giặt:đếm ; Bà Giặt:mặt lac ; máy trung Bà Giặt goc=-10
+"Lão Đò muốn" Lão Đò:đi -3.4,1.2~1.4 ; Lão Đò:mặt ngu ; máy trung Lão Đò goc=12
+"Giấy thì phải" Lão Đò:gãi đầu ; máy can Lão Đò goc=-6
+"mà muốn sang" Lão Đò:mặt lac ; kho Dấu hỏi quanh đầu @Lão Đò *.9 ~2.4 ; máy lui Lão Đò goc=6
+
+[9]
+vai Cướp Râu Xanh .0,.8 | Toán cướp 4.4,-2.4 | +Hắc Y Nhân 2.3,.9 | +Ông Cờ Tướng 9,-9
+do -Đao mẻ | -Kính cận tre | Xe bò -3.6,-1.0 *.8 | +Mâm cơm -.9,1.5 *.9 | +Bát cơm trắng Cướp Râu Xanh.tayT *.8 #bat | +Ghế đẩu .0,.8 *1.0 | +Chum nước -1.7,.3 *1.1 | +Bếp than 1.2,1.6 *.8 | +Đao mẻ Cướp Râu Xanh.tayP *1.0 #dao
+"^" #dao:ẩn ; Ông Cờ Tướng:ẩn ; Cướp Râu Xanh:ngồi ghế ; Cướp Râu Xanh:ăn ; lửa @1.2,.35,1.6 *.5 ; máy rộng .0,2.1,8 ; Hắc Y Nhân:cúi~1
+"Hắn đặt đũa" #bat:ẩn ; Cướp Râu Xanh:mặt ngo ; máy trung Cướp Râu Xanh goc=8
+"Đi thật hả" máy can Cướp Râu Xanh goc=-8 ; Cướp Râu Xanh:nhìn Hắc Y Nhân ; Cướp Râu Xanh:mặt ranh
+"Đàn em thề" máy trung Hắc Y Nhân goc=-10 ; Hắc Y Nhân:chào ; Hắc Y Nhân:gật đầu
+"Hắn vẫn chưa" Cướp Râu Xanh:khoanh tay ; Cướp Râu Xanh:mặt liec ; máy can Cướp Râu Xanh goc=12
+"Hắn cho người" Hắc Y Nhân:đi 6.5,.4~2 ; máy lia Hắc Y Nhân goc=-4
+"Một canh giờ" Hắc Y Nhân:đi 2.2,1.0~1.4 ; máy toan Cướp Râu Xanh,Hắc Y Nhân goc=0
+"Chợ không có" Hắc Y Nhân:lắc đầu ; Cướp Râu Xanh:giật mình~.6 ; Cướp Râu Xanh:mặt ngo
+"Hắn cho thêm" Hắc Y Nhân:chạy 6.5,.4~1.4 ; máy rộng .2,2.1,8
+"Đứa này về" Hắc Y Nhân:đi 2.2,1.0~1.2 ; Hắc Y Nhân:mặt ngu ; máy đặt 1.6,1.3,5.2 1.7,.9,.9 f=40
+"đổ rồi mà" Hắc Y Nhân:gãi đầu ; máy can Hắc Y Nhân goc=8
+"Cướp Râu Xanh đứng" Cướp Râu Xanh:đứng ; Cướp Râu Xanh:mặt ngo ; máy trung Cướp Râu Xanh goc=-6 ; tiếng AT165 -6
+"Tay hắn run" Cướp Râu Xanh:run ; máy can Cướp Râu Xanh goc=10
+"hắn mới được" Cướp Râu Xanh:mặt hoe ; kho Trái tim bay @Cướp Râu Xanh *.6 ~2
+"Hắn đi tắm" Cướp Râu Xanh:đi -1.2,.9~.6 ; phun @-1.2,1.7,.9 *1.2 ~1 ; tiếng AT183 -4 ; máy trung Cướp Râu Xanh goc=8
+"Hắn thay áo" Cướp Râu Xanh:xoay 1~.7 ; sao @Cướp Râu Xanh *.8 ; Cướp Râu Xanh:mặt kieu
+"Hắn chải cả" Cướp Râu Xanh:mặt nham ; máy can Cướp Râu Xanh goc=-8
+"Anh em Đêm" #dao:hiện ; Cướp Râu Xanh:vẫy ; Cướp Râu Xanh:mặt gan ; đám 1 ; máy trung Cướp Râu Xanh goc=6 ; rung .04
+"mình vào làng" Cướp Râu Xanh:cười to ; máy rộng .2,1.9,7.4
+
+[10]
+vai Cướp Râu Xanh .2,-5.5 | Toán cướp 1.4,-7.0 | Lính Đầu Nón 2.6,-.6 | Tèo -2.7,.9 | Cu Hỏi -3.6,1.1 | +Ông Đô Vật 3.0,1.0 | +Bác Gạo 2.1,1.1 | +Đệ Tử Cả 4.2,.7 | +Ông Quạt -1.7,1.3
+do Đao mẻ Cướp Râu Xanh.tayP *1.0 | -Đèn dầu | -Mõ canh | +Cánh cổng trái -.95,-3.1 *1.1 #ct | +Cánh cổng phải .95,-3.1 *1.1 #cp
+"^" Ông Đô Vật:ẩn ; Bác Gạo:ẩn ; Đệ Tử Cả:ẩn ; Ông Quạt:ẩn ; Tèo:ẩn ; Cu Hỏi:ẩn ; Lính Đầu Nón:giậm chân ; Lính Đầu Nón:mặt het ; tiếng AT160 -4 ; máy rộng .0,2.1,8.6
+"Cổng làng đổ" #ct:bay -1.2,.1,1.8~.5 ; #cp:bay 1.2,.1,1.8~.5 ; bụi @0,.3,-2.4 *2.4 ; kho Bụi mù @0,.5,-2.2 *1.2 ~3 ; rung .22 ; tiếng AT139 1 ; Lính Đầu Nón:văng phải ; máy rộng .0,1.9,8
+"Cướp đi vào" #ct:ẩn ; #cp:ẩn ; Cướp Râu Xanh:đi .2,-.6~3 ; Toán cướp:đi 1.2,-3.0~3.4 ; Cướp Râu Xanh:mặt kieu ; máy đặt -.6,1.3,5.0 .2,1.0,-3 f=46
+"có người còn" máy trung Cướp Râu Xanh goc=8
+"Cả làng chạy" Tèo:hiện ; Cu Hỏi:hiện ; Bác Gạo:hiện ; Tèo:mặt lo ; Cu Hỏi:mặt so ; Bác Gạo:mặt lo ; máy toan Tèo,Cu Hỏi goc=12
+"Mười bốn cao" Ông Đô Vật:hiện ; Đệ Tử Cả:hiện ; Ông Quạt:hiện ; Ông Đô Vật:ôm ; Đệ Tử Cả:cúi ; Ông Quạt:xoa bụng ; Ông Đô Vật:mặt lac ; Đệ Tử Cả:mặt lac ; Ông Quạt:mặt lac ; kho Sao xoay quanh đầu @Ông Đô Vật *.7 ~3 ; máy toan Ông Đô Vật,Bác Gạo,Đệ Tử Cả goc=-10
+"Ông Đô Vật được" máy trung Ông Đô Vật goc=-8
+"Ơ chưa đánh" Cướp Râu Xanh:cười to ; Cướp Râu Xanh:mặt ranh ; máy trung Cướp Râu Xanh goc=-8
+"Không ai trả" Ông Đô Vật:nhìn xuống ; Đệ Tử Cả:nhìn xuống ; Ông Quạt:nhìn trái ; máy rộng .4,2.0,8
+"giờ tới lúc" Ông Đô Vật:mặt ngut ; Đệ Tử Cả:mặt ngut ; máy toan Ông Đô Vật,Đệ Tử Cả goc=-6
+
+[11]
+vai Cướp Râu Xanh .3,.1,.0 | Toán cướp 4.3,-2.6 | Minh chủ=Minh chủ đầu trần -1.7,.9 | Bá Hộ 2.4,1.0 | Thầy Đồ -3.1,.6 | Đám dân làng -4.5,-3.0 | +Hắc Y Nhân 3.5,.5 | +Tèo -4.1,.9
+do Ghế minh chủ .3,-.4 *1.05 | -Ấn ngọc | Mũ rèm Cướp Râu Xanh.dau *.9 | +Dây thừng Bá Hộ.than *1.0 #day | +Đao mẻ 1.2,.5 *.9
+"^" #day:ẩn ; Cướp Râu Xanh:ngồi ghế ; Cướp Râu Xanh:mặt kieu ; máy rộng .1,2.2,8.4
+"Hắn đội cái" máy can Cướp Râu Xanh goc=-6 ; Cướp Râu Xanh:lắc đầu~1.2
+"Minh chủ đứng" máy trung Minh chủ goc=12 ; Minh chủ:mặt lac ; Minh chủ:nhìn Cướp Râu Xanh ; Minh chủ:chỉ
+"muốn chỉnh lại" Minh chủ:run ; Minh chủ:mặt so ; máy toan Minh chủ,Cướp Râu Xanh goc=4
+"Từ nay làng" Cướp Râu Xanh:chỉ ; Cướp Râu Xanh:mặt gian ; máy trung Cướp Râu Xanh goc=8 ; rung .04
+"mỗi nhà nấu" Cướp Râu Xanh:cười to ; máy can Cướp Râu Xanh goc=-8
+"Bá Hộ lại gần" Bá Hộ:đi 1.5,1.1~.9 ; Bá Hộ:chào ; Bá Hộ:mặt ranh ; máy trung Bá Hộ goc=-8
+"Hắn nhìn ông" Cướp Râu Xanh:nhìn Bá Hộ ; Cướp Râu Xanh:mặt liec ; máy toan Cướp Râu Xanh,Bá Hộ goc=0
+"rồi sai người" #day:hiện ; Hắc Y Nhân:đi 2.3,.9~.5 ; Bá Hộ:mặt het ; Bá Hộ:run ; bụi @1.5,.8,1.3 *.7 ; rung .04 ; máy trung Bá Hộ goc=-4
+"Đêm đó cả" máy toan Thầy Đồ,Tèo,Minh chủ goc=10 ; Thầy Đồ:ngồi ; Tèo:ngồi ; Minh chủ:ngồi ; Thầy Đồ:mặt buon ; Tèo:mặt buon ; Minh chủ:mặt buon
+"Nghe tiếng bụng" kho Bụng réo @Tèo *.8 ~2 ; Tèo:xoa bụng
+
+[12]
+vai Bác Gạo -2.0,.9 | Bà Xôi -.6,.8 | Bá Hộ 1.1,.9 | Quản Gia 2.2,.7 | Bà Ru Cháu -3.1,.5 | Đám dân làng=Đám trong nhà 3.5,-1.1 | +Tèo 3.3,1.1
+do Gói xôi Bà Xôi.tayP *.8 | Đèn dầu .2,1.7 | -Dây thừng
+"^" Bác Gạo:ngồi ; Bà Xôi:ngồi ; Bá Hộ:ngồi ; Quản Gia:ngồi ; Bà Ru Cháu:ngồi ; Tèo:ngồi ; Bá Hộ:mặt buon ; Bác Gạo:mặt buon ; máy rộng .1,2.0,7
+"Bà bẻ ra" máy trung Bà Xôi goc=8 ; Bà Xôi:cầm đồ ; Bà Xôi:nhìn xuống ; Bà Xôi:mặt ngut
+"Chia tới Bá" máy toan Bà Xôi,Bá Hộ goc=-4 ; Bà Xôi:nhìn Bá Hộ ; Bà Xôi:mặt liec
+"Thôi ta không" máy can Bá Hộ goc=-10 ; Bá Hộ:nhìn xuống ; Bá Hộ:lắc đầu~1.4
+"Bà Xôi chép" Bà Xôi:chỉ ; Bà Xôi:mặt ngut ; máy trung Bà Xôi,Bá Hộ goc=4
+"Ông cầm hai" Bá Hộ:cầm đồ ; Bá Hộ:mặt ngo ; máy can Bá Hộ goc=8
+"Lần đầu tiên ông" Bá Hộ:mặt hoe ; máy day Bá Hộ goc=-4
+"Có ai nhớ" máy trung Bác Gạo goc=10 ; Bác Gạo:mặt buon ; kho Hồi tưởng màu cũ @-1.6,1.8,-.6 *1.1 ~8
+"Sáng ra thấy" máy can Bác Gạo goc=-8 ; Bác Gạo:mặt ngut
+"Hôm cháu tôi" máy trung Bà Ru Cháu goc=12 ; Bà Ru Cháu:mặt ngut
+"Tôi chạy ra" máy can Bà Ru Cháu goc=-6 ; Bà Ru Cháu:mặt hoe
+"Mỗi người nhớ" máy rộng .0,2.1,7.2
+"Kể xong mới" máy toan Bà Xôi,Bác Gạo goc=8 ; Bà Xôi:nhìn Bác Gạo ; Bà Xôi:mặt buon
+"mà chưa ai" máy toan Bá Hộ,Quản Gia,Tèo goc=-8 ; Tèo:mặt buon ; Quản Gia:mặt buon
+
+[13]
+vai Tèo -.4,.9 | Cu Hỏi .8,1.1 | Râu Cong 2.0,.8 | Cô Bảy -3.2,.5 | Ông Đô Vật 3.3,.5 | Minh chủ=Minh chủ đầu trần -1.8,.8 | Đám dân làng=Đám trong nhà 2 -3.5,-1.1
+do Đèn dầu .2,1.8 | -Cờ hội
+"^" máy trung Minh chủ goc=10 ; Minh chủ:mặt lo ; Tèo:ngồi ; Cu Hỏi:ngồi
+"Cả đình im" máy rộng .0,2.0,7.2 ; Ông Đô Vật:nhìn phải ; Cô Bảy:nhìn trái ; Râu Cong:nhìn lên
+"Mà không ai" máy toan Râu Cong,Ông Đô Vật goc=-8 ; Ông Đô Vật:mặt so ; Râu Cong:mặt ngut
+"Mà mời bà" máy can Cu Hỏi goc=-8 ; Cu Hỏi:mặt ngo ; Cu Hỏi:nhìn Minh chủ
+"Mình nói sao" Cu Hỏi:chỉ ; máy trung Cu Hỏi goc=8
+"Đúng Chuyện đó" Minh chủ:gật đầu ; Minh chủ:mặt lo ; máy toan Minh chủ,Cô Bảy goc=8
+"lỡ bà sợ" Cô Bảy:mặt buon ; máy can Cô Bảy goc=12
+"Thì nói là" máy can Râu Cong goc=10 ; Râu Cong:mặt liec ; Râu Cong:phất tay
+"hết cá" Râu Cong:mặt kieu ; Tèo:mặt ngu ; Tèo:nhìn Râu Cong
+"Người ta chọn" Minh chủ:chỉ ; Râu Cong:chỉ ; Tèo:đứng ; Tèo:mặt ngo ; máy rộng .1,2.0,6.8
+"Nếu lỡ bị" Tèo:mặt ngut ; Tèo:gãi đầu ; máy trung Tèo goc=-8
+
+[14]
+vai Tèo -.2,-3.4,-.28 | Lão Đò 1.1,-3.4,-.28 | +Cướp Râu Xanh 9,-19 | +Hắc Y Nhân 2.6,-9.6,-.3
+do Thuyền nan .3,-3.4,-.50 *1.6 #do | Đèn dầu 1.0,-3.0,.05 *.8 | +Nón lá -1.35,-3.4,.95 *.95 #non | +Cọc tre -1.35,-3.46,-.5 *1.0 | +Thuyền nan 2.6,-9.6,-.5 *1.5 #t1 | +Thuyền nan -3.4,-10.6,-.5 *1.5 #t2 | +Thuyền nan 6.2,-10.8,-.5 *1.5 #t3
+"^" Cướp Râu Xanh:ẩn ; Hắc Y Nhân:ẩn ; #t1:ẩn ; #t2:ẩn ; #t3:ẩn ; Tèo:mặt lo ; Lão Đò:mặt lac ; Tèo:ngồi ; máy đặt .8,1.6,2.6 .3,.3,-3.4 f=46
+"Lão Đò chờ" máy trung Lão Đò goc=-8 ; Lão Đò:xoa bụng ; kho Mặt xanh mặt tím @Lão Đò *.01 ~1
+"Bốn mươi năm" máy can Lão Đò goc=8 ; Lão Đò:mặt lac
+"Lên mau đi" Lão Đò:chèo thuyền ; máy toan Lão Đò,Tèo goc=-4
+"Sương dày đặc" kho Sương dày @.4,-.1,-4.6 *.8 ~8 ; máy đặt -1.0,1.5,1.8 .5,.2,-4 f=46
+"Qua khúc quanh" #t1:hiện ; #t2:hiện ; #t3:hiện ; Hắc Y Nhân:hiện ; #t1:trôi -.6,0,2.4~3 ; Hắc Y Nhân:bay -.6,0,2.4~3 ; #t2:trôi 1.0,0,2~3 ; #t3:trôi -1.4,0,2~3 ; máy đặt -.2,1.8,1.0 1.4,.1,-8.5 f=42
+"Trên thuyền có" lửa @2.0,1.3,-7.2 *.8 ; lửa @-2.4,.9,-8.6 *.6 ; lửa @4.8,.9,-8.8 *.6 ; tiếng AT035 -10
+"Tèo nằm rạp" Tèo:cúi ; Tèo:mặt het ; máy trung Tèo goc=-6 ; tiếng AL038 -8
+"Rồi đuốc tắt" máy đặt -.2,1.8,1.0 1.4,.1,-8.5 f=42 ; #t1:trôi 1.0,0,-5~4 ; Hắc Y Nhân:bay 1.0,0,-5~4 ; Hắc Y Nhân:mặt het ; #t2:trôi -1,0,-5~4 ; #t3:trôi 1,0,-5~4
+"Tèo ngẩng lên" Tèo:ngồi ; Tèo:mặt ngu ; Tèo:nhìn quanh ; máy can Tèo goc=8
+"Ở mũi đò" máy trung #non goc=10 ; hào quang @-1.35,.5,-3.5 màu=#ffe7b0,#fff6da *.5 ~5
+"Mới có cái" máy day #non goc=-4
+"Lão Đò vỗ" Lão Đò:mặt ngut ; Lão Đò:chỉ ; máy toan Lão Đò,Tèo goc=-6
+"mà lần nào" Tèo:mặt ngut ; Tèo:nhìn #non ; máy đặt .8,1.6,2.6 .3,.3,-3.4 f=46
+
+[15]
+vai Tèo -3.8,.8 | Bà Bán Cá .5,.7 | Cháu Bà Bán Cá 1.9,.8 | Trưởng Làng Bên 3.3,.3 | Dân làng bên 4.5,-2.6 | +Bé Diều -.5,1.3 | +Thằng Cuội Nhỏ 1.3,1.4
+do Mâm giỗ 2.6,1.5 *.9 | Dao phay Bà Bán Cá.tayP *.9 | Cá to .9,1.35,.50 *.65 @80 | Rổ -.2,1.0 *.9 | +Bàn học tre .7,1.3 *.9 | +Bếp than -1.5,.6 *.9 | +Nồi cơm -1.5,.6,.3 *.9
+"^" máy rộng .0,2.3,8.6 ; đám .8 ; hơi @-1.5,.6,.5 *.9 ~5 ; lửa @-1.5,.3,.7 *.5 ; Bà Bán Cá:gõ ; Tèo:đi -2.0,1.0~2.4
+"Bà Bán Cá đang" máy trung Bà Bán Cá goc=8 ; Bà Bán Cá:mặt ngut
+"Ơ Tèo Sang" Bà Bán Cá:đứng ; Bà Bán Cá:nhìn Tèo ; Bà Bán Cá:mặt vui ; máy can Bà Bán Cá goc=-8
+"Ngồi đó tôi" Bà Bán Cá:chỉ ; máy toan Bà Bán Cá,Tèo goc=4
+"Tèo nhìn bà" máy trung Tèo goc=10 ; Tèo:mặt ngo ; Tèo:nhìn Bà Bán Cá
+"Nhìn mấy đứa" Bé Diều:nhảy ; Thằng Cuội Nhỏ:nhảy ; Bé Diều:mặt vui ; Thằng Cuội Nhỏ:mặt vui ; Bé Diều:nhìn Bà Bán Cá ; máy toan Bà Bán Cá,Bé Diều,Thằng Cuội Nhỏ goc=-4
+"Bà cười cái" Bà Bán Cá:cười ; Bà Bán Cá:mặt cuoi ; máy can Bà Bán Cá goc=10
+"Câu nói đã" máy can Tèo goc=-8 ; Tèo:mặt buon ; Tèo:nhìn xuống
+"Dạ cháu sang" Tèo:gãi đầu ; Tèo:mặt ngut ; máy trung Tèo goc=8
+"xem bà có" Tèo:chào ; máy lui Tèo goc=-4
+
+[16]
+vai Tèo -.8,.7 | Cháu Bà Bán Cá 4.2,.4 | Bà Bán Cá 5.5,.9
+do Mâm giỗ 2.9,.3 *.9 | -Dao phay | +Chõng tre -.1,.5 *1.1 | +Tạp dề 9,-9 *1.0 | +Tạp dề Tèo.tayP *.7 #td
+"^" #td:ẩn ; Bà Bán Cá:ẩn ; Tèo:ngồi ghế ; Tèo:ôm ; Tèo:mặt buon ; Tèo:lên .05~.1 ; máy toan Tèo goc=8
+"Một người ngồi" Cháu Bà Bán Cá:đi .7,.8~1.4 ; máy rộng .0,2.0,7.4
+"Là Cháu Bà" Cháu Bà Bán Cá:ngồi ghế ; máy trung Cháu Bà Bán Cá goc=-10 ; Cháu Bà Bán Cá:mặt ngut
+"Làng anh có" Cháu Bà Bán Cá:nhìn Tèo ; máy can Cháu Bà Bán Cá goc=8
+"Tèo kể hết" Tèo:nói ; Tèo:nhìn Cháu Bà Bán Cá ; máy trung Tèo,Cháu Bà Bán Cá goc=0
+"mà sao lần" Cháu Bà Bán Cá:gật đầu ; Cháu Bà Bán Cá:mặt ngo
+"Tại bà mạnh" máy can Tèo goc=10 ; Tèo:mặt buon
+"Hồi bé tôi" máy can Cháu Bà Bán Cá goc=-8 ; Cháu Bà Bán Cá:mặt ngut ; kho Hồi tưởng màu cũ @.6,1.9,-.5 *1.1 ~6
+"Có lần dì" máy trung Cháu Bà Bán Cá goc=6
+"Hôm đó tôi" Cháu Bà Bán Cá:nhìn xuống ; Cháu Bà Bán Cá:cầm đồ ; máy can Cháu Bà Bán Cá goc=10
+"Tèo nhìn xuống" Tèo:cầm đồ ; Tèo:nhìn xuống ; Tèo:mặt ngo ; máy trung Tèo goc=-8
+"Xưa nay nó" máy can Tèo goc=8 ; Tèo:mặt lo
+"Tèo đứng dậy" Tèo:đứng ; Tèo:mặt gan ; máy trung Tèo goc=-6 ; tiếng AT165 -8
+"Tèo vào bếp" Bà Bán Cá:hiện ; Bà Bán Cá:đi 2.6,1.0~1 ; Tèo:đi 1.5,1.2~1 ; Cháu Bà Bán Cá:nhìn Tèo ; máy toan Tèo,Bà Bán Cá goc=-4
+"Bà ơi cho" Tèo:chào ; Tèo:mặt gan ; Tèo:nhìn Bà Bán Cá ; máy can Tèo goc=10 ; Bà Bán Cá:mặt ngo
+"mượn cái tạp" #td:hiện ; sao @Tèo *.7 ; máy trung Tèo,Bà Bán Cá goc=-4 ; Bà Bán Cá:mặt vui
+
+[17]
+vai Tèo -5.5,1.0 | Cu Hỏi .9,1.1 | Bác Gạo 1.9,.7 | Cô Hai Rau Răm 2.6,.9 | Bà Xôi -1.9,.5 | Râu Cong -.1,.3 | Ông Đô Vật -3.0,.3 | Minh chủ=Minh chủ đầu trần -.9,.6 | Bá Hộ 3.4,.6 | Đám dân làng=Đám trong nhà 3.5,-1.2 | +Đệ Tử Cả -4.0,.6
+do Tạp dề Tèo.tayP *.9 #td | -Nón lá | -Bản đồ làng | +Bản đồ sàn .1,1.7,.03 *.62 #bd | +Khăn phủ -.2,1.6 *.01 | +Tạp dề trải -.2,1.5,.03 *1.25 #td2
+"^" #bd:ẩn ; #td2:ẩn ; Tèo:đi -1.6,1.3~1.8 ; máy rộng .0,2.2,7.4 ; Bác Gạo:ngồi ; Cô Hai Rau Răm:ngồi ; Ông Đô Vật:ngồi
+"Cả làng bật" Bác Gạo:đứng ; Cô Hai Rau Răm:đứng ; Ông Đô Vật:đứng ; Bác Gạo:mặt vui ; Cô Hai Rau Răm:mặt vui ; Bà Xôi:mặt vui ; Minh chủ:mặt vui ; đám 1
+"Không có ai" Bác Gạo:mặt buon ; Cô Hai Rau Răm:mặt buon ; Bà Xôi:mặt buon ; Minh chủ:mặt buon ; đám 0 ; máy toan Bác Gạo,Cô Hai Rau Răm,Cu Hỏi goc=-6
+"Bà đâu" máy can Minh chủ goc=8 ; Minh chủ:mặt lo ; Minh chủ:nhìn Tèo
+"Bà đang ăn" máy trung Tèo goc=10 ; Tèo:mặt ngut
+"Cháu không mời" máy can Tèo goc=-8 ; Tèo:mặt gan
+"Cả đình ồ" đám 1 ; Minh chủ:mặt het ; máy rộng .0,2.0,7
+"Tèo trải cái" #td:ẩn ; #td2:hiện ; Tèo:đi -.6,1.2~.7 ; Tèo:cúi~1.2 ; máy đặt -.3,2.5,4.2 -.2,.1,1.3 f=42
+"Hồi trưa hôm" máy trung Tèo goc=8 ; Tèo:mặt gan ; Tèo:nhìn Ông Đô Vật
+"Tối qua ba" máy can Tèo goc=-8
+"Hôm nay không" Tèo:vẫy ; máy toan Tèo,Minh chủ,Cu Hỏi goc=0
+"Mỗi người làm" Tèo:chỉ ; máy trung Tèo goc=-4
+"Được không" Tèo:mặt ngut
+"Ông Đô Vật nhìn" Ông Đô Vật:nhìn Đệ Tử Cả ; Đệ Tử Cả:nhìn Ông Đô Vật ; Ông Đô Vật:mặt ngut ; Đệ Tử Cả:mặt ngut ; máy toan Ông Đô Vật,Đệ Tử Cả goc=10
+"Họ chìa tay" Ông Đô Vật:đẩy ; Đệ Tử Cả:kéo ; Ông Đô Vật:mặt vui ; Đệ Tử Cả:mặt vui ; máy trung Ông Đô Vật,Đệ Tử Cả goc=4
+"Râu Cong vẽ" #td2:ẩn ; #bd:hiện ; Râu Cong:cúi ; máy đặt .4,2.6,4.2 .3,.1,1.4 f=42
+"Cu Hỏi hỏi" Râu Cong:đứng ; Cu Hỏi:nói ; Cu Hỏi:nhìn Bác Gạo ; máy trung Cu Hỏi goc=-8
+"Người đổ gạo" Bác Gạo:gật đầu ; Bác Gạo:mặt vui ; máy can Bác Gạo goc=-10
+"Người trói rau" Cô Hai Rau Răm:gật đầu ; Cô Hai Rau Răm:mặt vui ; máy can Cô Hai Rau Răm goc=-8
+"Ông Bá Hộ ngày" Cu Hỏi:nhìn Bá Hộ ; Cu Hỏi:mặt ngo ; máy toan Cu Hỏi,Bá Hộ goc=-6
+"Ta ta đếm" máy can Bá Hộ goc=18 ; Bá Hộ:mặt lo ; Bá Hộ:đếm
+"ta dây dưa" Bá Hộ:mặt ngut ; Bá Hộ:gãi đầu
+"Cả đình nhìn nhau" Minh chủ:nhìn Râu Cong ; Râu Cong:nhìn Minh chủ ; Minh chủ:mặt ranh ; Râu Cong:mặt ranh ; máy toan Minh chủ,Râu Cong goc=4
+"Ông được cử" máy rộng .3,2.1,7.2 ; Bá Hộ:ôm ; Bá Hộ:mặt so
+"và mặc cả tới" Bá Hộ:mặt ranh ; máy trung Bá Hộ goc=16
+
+[18]
+vai Cướp Râu Xanh .3,.1,.0 | Toán cướp 4.2,-2.3 | Bà Xôi -1.6,1.0 | Đầu Bếp Ớt -2.8,.7 | Cô Bún 2.2,1.0 | +Hắc Y Nhân 3.3,.8 | +Hai Trộm -4.2,-.8
+do Mâm cỗ .2,1.6 *.9 | Nồi canh -2.3,1.5 *.9 | Bát bún Cô Bún.tayP *1.0 | +Ghế minh chủ .3,-.4 *1.05 | +Gói xôi Bà Xôi.tayP *.9 | +Mũ rèm Cướp Râu Xanh.dau *.9 | +Bát cơm trắng Cướp Râu Xanh.tayT *.8
+"^" Cướp Râu Xanh:ngồi ghế ; Cướp Râu Xanh:mặt kieu ; máy rộng .0,2.3,8.2
+"Thì cả làng" máy toan Bà Xôi,Đầu Bếp Ớt goc=8 ; Bà Xôi:mặt ranh ; Đầu Bếp Ớt:mặt ranh
+"Bà Xôi nấu" máy trung Bà Xôi goc=-6 ; Bà Xôi:chào ; Bà Xôi:mặt cuoi
+"dẻo tới mức" Bà Xôi:kéo ; máy can Bà Xôi goc=10
+"Đầu Bếp Ớt nấu" máy trung Đầu Bếp Ớt goc=12 ; Đầu Bếp Ớt:cười to ; Đầu Bếp Ớt:mặt ranh ; kho Mặt đỏ bốc khói @-2.3,1.0,1.4 *.01 ~1 ; hơi @-2.3,.6,1.5 *.8 ~3
+"Cô Bún bưng" máy trung Cô Bún goc=-10 ; Cô Bún:mặt cuoi ; Cô Bún:chào
+"Biết điều đó" máy can Cướp Râu Xanh goc=8 ; Cướp Râu Xanh:mặt vui
+"Anh em ăn" Cướp Râu Xanh:ăn ; Hắc Y Nhân:ăn ; đám 1 ; máy trung Cướp Râu Xanh goc=-6
+"Một trăm tên" Hắc Y Nhân:ăn ; máy toan Hắc Y Nhân goc=-8 ; kho Ăn siêu tốc @Hắc Y Nhân *.5 ~1.6
+"Mặt chúng đỏ" kho Mặt đỏ bốc khói @Cướp Râu Xanh *1.0 ~4 ; Cướp Râu Xanh:mặt ngo ; Cướp Râu Xanh:gồng ; máy day Cướp Râu Xanh goc=0 ; tiếng AT315 -10
+"Chúng muốn hét" kho Mặt đỏ bốc khói @Hắc Y Nhân *.9 ~3 ; Hắc Y Nhân:giậm chân ; Hắc Y Nhân:mặt lac ; rung .05 ; máy trung Hắc Y Nhân goc=-6
+"Mà răng dính" Cướp Râu Xanh:ôm ; Cướp Râu Xanh:mặt lac ; Cướp Râu Xanh:run ; máy rộng .1,2.0,7.4 ; Bà Xôi:cười ; Bà Xôi:mặt nham
+
+[19]
+vai Ông Quạt -2.6,.9 | Bác Gạo -1.2,.9 | Cô Hai Rau Răm 2.9,1.0 | Trâu Đồng 4.5,.4 | Anh Xe Ôm 5.6,1.2 | Ông Đô Vật 1.7,.9 | Toán cướp 1.2,-1.6 | Đám dân làng -4.5,-3.0 | +Bá Hộ -4.8,1.2 | +Hắc Y Nhân .4,.4 | +Hai Trộm .9,-.3 | +Ông Mõ -3.8,.6
+do Quạt nan Ông Quạt.tayP *1.4 | Bao gạo -.9,1.4 *.9 #bao | -Bó rau | +Dây thừng Cô Hai Rau Răm.tayP *.9 | Mõ canh Ông Mõ.tayT *.9 | +Dây thừng Hắc Y Nhân.than *1.0 #tr
+"^" #tr:ẩn ; máy trung Ông Mõ goc=12 ; Ông Mõ:gõ ; Ông Mõ:mặt gan ; tiếng AT160 -2
+"Đó là hiệu" máy rộng .0,2.3,8.6 ; đám .6
+"Ngoài kia Bá" máy trung Bá Hộ goc=10 ; Bá Hộ:đếm ; Bá Hộ:mặt ranh
+"Ông đòi bớt" Bá Hộ:lắc đầu ; máy can Bá Hộ goc=-6
+"Tên cướp đứng" Hắc Y Nhân:mặt ngu ; kho Chữ Z ngủ @Hắc Y Nhân *.8 ~2 ; máy trung Hắc Y Nhân goc=6
+"Bác Gạo đổ" #bao:bay .6,.1,-.3~.6 ; Bác Gạo:đẩy ; bụi @.0,.1,1.0 *1.6 ; tiếng AT139 -4 ; máy toan Bác Gạo,Hắc Y Nhân goc=4
+"Cướp chạy tìm" Hắc Y Nhân:mặt het ; Hắc Y Nhân:ngã ; Toán cướp:nằm ; rung .12 ; kho Trượt dài @.4,.0,.9 *.8 ~1.6 ; tiếng AT139 -1 ; máy rộng .2,2.1,7.4
+"Ông Quạt quạt" Hắc Y Nhân:đứng ; Ông Quạt:đẩy chưởng hai tay ; gió @-1.0,1.0,.6 *2.0 ; kho Lốc xoáy @.8,.1,-.6 *1.0 ~2.4 ; máy trung Ông Quạt goc=10
+"chỉ quạt dồn" Hắc Y Nhân:lùi ; Hắc Y Nhân:bay .9,0,-.6~1 ; máy rộng .4,2.2,7.8
+"Trâu Đồng nằm" Trâu Đồng:ngồi ; Trâu Đồng:mặt ngut ; máy trung Trâu Đồng goc=-10
+"Ông Đô Vật giữ" Ông Đô Vật:ôm ; Ông Đô Vật:mặt gan ; Ông Đô Vật:đi 1.0,.5~.5 ; máy trung Ông Đô Vật goc=-4
+"Cô Hai trói" #tr:hiện ; Cô Hai Rau Răm:đi 2.0,.8~.5 ; Cô Hai Rau Răm:kéo ; Hắc Y Nhân:mặt lac ; bụi @1.3,.7,.3 *.7 ; máy trung Cô Hai Rau Răm,Hắc Y Nhân goc=-6
+"Anh Xe Ôm chở" Anh Xe Ôm:chạy 2.6,1.4~.7 ; Anh Xe Ôm:mặt vui ; máy toan Anh Xe Ôm goc=-8
+"mỗi chuyến đều" Hắc Y Nhân:bay 2,3,-2~1 ; Anh Xe Ôm:bay 2,3,-3~1 ; máy rộng .6,2.2,8
+"Không ai mạnh" đám 1 ; Bác Gạo:mặt vui ; Ông Quạt:mặt vui ; Ông Đô Vật:mặt vui ; Cô Hai Rau Răm:mặt vui ; máy toan Bác Gạo,Ông Quạt goc=8
+"Mà không hiểu" Bác Gạo:vỗ tay ; Cô Hai Rau Răm:vỗ tay ; máy rộng .2,2.4,8.8
+
+[20]
+vai Cướp Râu Xanh 1.6,.0,.0 | Tèo -4.9,.2 | Đám dân làng 4.5,-3.0
+do Đao mẻ Cướp Râu Xanh.tayP *1.1 | Ghế minh chủ 1.6,-.6 *1.05 | Tạp dề Tèo.than *1.0 #td | Nón lá Tèo.dau *1.25 #non | +Nón lá -1.1,.9 *1.2 #non2
+"^" #non2:ẩn ; Tèo:ẩn ; Cướp Râu Xanh:ngồi ghế ; Cướp Râu Xanh:mặt gian ; máy trung Cướp Râu Xanh goc=-6
+"Hắn nhổ được" Cướp Râu Xanh:đứng ; Cướp Râu Xanh:đi 1.5,.5~.5 ; Cướp Râu Xanh:gồng ; máy toan Cướp Râu Xanh goc=8
+"Đừng tưởng ta" Cướp Râu Xanh:vẫy ; Cướp Râu Xanh:mặt gian ; máy can Cướp Râu Xanh goc=-8 ; rung .04
+"Người duy nhất" Cướp Râu Xanh:chỉ ; máy trung Cướp Râu Xanh goc=6
+"Hắn vừa nói" Tèo:hiện ; Tèo:nhìn xuống ; Tèo:đi -3.2,.5~1.6 ; kho Bụi mù @-3.6,.3,-.2 *.6 ~4 ; máy rộng -.6,1.6,8 ; tiếng AL038 -6
+"Nón lá" máy đặt -3.2,.6,4.0 -3.2,1.15,.4 f=34
+"Đứng yên" gió @-3.2,1.0,.6 *1.0 ; tiếng AT445 -6
+"Hắn nheo mắt" Cướp Râu Xanh:mặt ngo ; Cướp Râu Xanh:nhìn Tèo ; máy can Cướp Râu Xanh goc=-10
+"Hắn chỉ thấy" máy quavai Cướp Râu Xanh,Tèo
+"Chân hắn tự" Cướp Râu Xanh:lùi ; Cướp Râu Xanh:mặt so ; máy trung Cướp Râu Xanh goc=8
+"Cái bóng bước" Tèo:đi -2.4,.6~.5 ; máy toan Tèo goc=10
+"Hắn lùi ba" Cướp Râu Xanh:đi 2.8,.2~.8 ; Cướp Râu Xanh:run ; Cướp Râu Xanh:mặt het
+"Cái bóng vấp" Tèo:đi -1.5,.8~.4 ; Tèo:cúi~.6 ; #non:ẩn ; #non2:hiện ; #non2:rung ; Tèo:mặt ngo ; bụi @-1.3,.1,1.0 *.7 ; tiếng AT139 -5 ; máy trung Tèo goc=-4
+"Là Tèo" Tèo:đứng ; Tèo:mặt so ; Tèo:nhìn máy ; máy can Tèo goc=6
+"Lại là mày" Cướp Râu Xanh:mặt gian ; Cướp Râu Xanh:giậm chân ; máy can Cướp Râu Xanh goc=-8 ; rung .05
+"Hắn lao tới" Cướp Râu Xanh:chạy -.5,.7~.6 ; Tèo:mặt het ; máy rộng -.4,1.9,7
+"Mười hai năm" Cướp Râu Xanh:đẩy ; Cướp Râu Xanh:nhìn Tèo ; Tèo:mặt ngut ; máy trung Cướp Râu Xanh,Tèo goc=0
+"!BÙM" Tèo:đẩy chưởng hai tay ; nổ @-.9,1.1,.9 *1.6 màu=#ff8a2a,#ffd23e,#fff ; Cướp Râu Xanh:văng lên ; rung .24 ; kho Ngói rơi @.4,1.4,-.4 *1.2 ~2.4 ; máy rộng -.2,1.8,7.6
+
+[21]
+vai Bà Bán Cá 1.9,-3.4,-.25 | Lão Đò 3.0,-3.4,-.25 | Tèo -.6,.9 | Mèo Mướp 2.9,1.5 *.95 | Đám dân làng -4.6,-1.8 | +Ông Đô Vật -2.9,.5 | +Minh chủ -1.8,.7 | +Bác Gạo -3.9,.9 | +Cu Hỏi .4,1.2
+do Tay nải Bà Bán Cá.tayP *.9 | Nón lá Bà Bán Cá.dau *1.1 | Sạp cá trống 3.5,.1 *1.0 @-20 #sap | -Khăn lau | +Thuyền nan 2.5,-3.4,-.5 *1.6 #do | +Khăn đắp trán Ông Đô Vật.dau *1.0
+"^" #do:trôi 0,0,.9~2 ; Bà Bán Cá:bay 0,0,.9~2 ; Lão Đò:bay 0,0,.9~2 ; Ông Đô Vật:mặt ngut ; Minh chủ:mặt ngut ; Bác Gạo:mặt ngut ; Tèo:mặt ngut ; máy rộng .0,2.2,8.6
+"Bà Bán Cá bước" Bà Bán Cá:bay -.1,.25,2.6~.9 ; máy trung Bà Bán Cá goc=-6 ; Bà Bán Cá:mặt ngut
+"Cả làng đứng" máy toan Ông Đô Vật,Minh chủ,Bác Gạo,Tèo goc=10 ; Minh chủ:vẫy ; Bác Gạo:vẫy
+"Gì mà đứng" máy can Bà Bán Cá goc=8 ; Bà Bán Cá:mặt ngo
+"Có ai chết" Bà Bán Cá:nhìn quanh
+"Mọi người lắc" Minh chủ:lắc đầu ; Bác Gạo:lắc đầu ; Ông Đô Vật:lắc đầu ; Tèo:lắc đầu ; Cu Hỏi:lắc đầu ; máy rộng -.4,2.0,7.6
+"Mười bốn cao" máy trung Ông Đô Vật goc=10 ; Ông Đô Vật:mặt cuoi ; Ông Đô Vật:vẫy
+"Mái đình thủng" máy toan Minh chủ,Tèo goc=-4 ; Minh chủ:mặt ranh ; Minh chủ:nhìn lên
+"Bà nhìn một" Bà Bán Cá:nhìn quanh~1.4 ; máy trung Bà Bán Cá goc=-10 ; Bà Bán Cá:mặt liec
+"Cái sạp được" máy trung #sap goc=-6 ; kho Sạch lấp lánh @3.3,.5,.6 *.4 ~3
+"Ở nhà có" Bà Bán Cá:nhìn Tèo ; máy can Bà Bán Cá goc=8 ; Bà Bán Cá:mặt ngo
+"Dạ không" máy can Tèo goc=-8 ; Tèo:mặt ngut
+"Có mèo nhớ" Tèo:chỉ ; Tèo:nhìn Mèo Mướp
+"Mèo Mướp đi" Mèo Mướp:đi 2.0,1.1~1.6 ; Bà Bán Cá:nhìn Mèo Mướp ; Bà Bán Cá:mặt ngut ; máy toan Mèo Mướp,Bà Bán Cá goc=-4
+"giả vờ như" Mèo Mướp:đi 1.0,1.4~1.6 ; máy can Mèo Mướp goc=6
+
+[22]
+vai Bà Bán Cá -1.4,.8 | Bá Hộ 5.6,.6,.0 | Quản Gia 6.8,.5 | Tèo .5,.9 | +Mèo Mướp -.3,1.6 *.95
+do Biển thu mua -2.9,.4 *1.1 #bien | Sạp cá -.8,-.2 *.9 | Dao phay Bà Bán Cá.tayP *.9 | +Ghế đẩu 5.6,.6 *1.0 | +Bàn học tre 5.3,1.3 *.7 | +Ấm trà 5.3,1.3,.4 *.9 | +Biển thu mua 4.5,1.2 *1.0 #bien2 | +Hàng rào 4.2,-.6 *1.0
+"^" #bien2:ẩn ; Mèo Mướp:ngồi ; Bá Hộ:ngồi ghế ; Bá Hộ:ăn ; máy rộng -.8,2.1,7.6 ; Bà Bán Cá:cúi~1.4
+"Bà thấy cái" Bà Bán Cá:nhìn trái ; Bà Bán Cá:mặt liec ; máy toan Bà Bán Cá,#bien goc=6
+"Ai cắm cái" Bà Bán Cá:chỉ ; Bà Bán Cá:mặt ngo ; Tèo:mặt so ; máy can Bà Bán Cá goc=10
+"Bà rút nó" Bà Bán Cá:đi -2.3,.8~.5 ; Bà Bán Cá:kéo ; #bien:trôi .1,.5,.2~.3 ; máy trung Bà Bán Cá,#bien goc=6
+"vứt ra sau" #bien:bay 2,7,-9~1.1 ; Bà Bán Cá:phất tay~.8 ; Tèo:nhìn lên ; Tèo:mặt ngo ; tiếng AL012 -2 ; máy rộng -.8,1.8,8
+"cắm phập giữa" #bien:ẩn ; #bien2:rơi 5 ; #bien2:rung ; Bá Hộ:giật mình~.5 ; Bá Hộ:mặt het ; rung .1 ; máy trung Bá Hộ,#bien2 goc=0
+"Ông đang ngồi" Bá Hộ:ngồi ghế ; Bá Hộ:mặt ngo ; máy can Bá Hộ goc=-8
+"Ông từ tốn" Bá Hộ:đứng ; Bá Hộ:mặt ngut ; Bá Hộ:rón 8.5,.2~2.6 ; máy lia Bá Hộ goc=-4
+"cài then" tiếng AT160 -2
+
+[23]
+vai Bà Bán Cá -.7,.8 | Tèo .6,.9 | -Cháu Bà Bán Cá | +Mèo Mướp 1.6,1.5 *.95 | +Minh chủ -3.9,-1.3 | +Bác Gạo -3.1,-1.5 | +Ông Đô Vật -4.8,-1.4 | +Cu Hỏi -2.5,-1.2
+do Gói xôi Bà Bán Cá.tayT *.9 | -Cá to | Tạp dề Tèo.tayP *.8 #td | +Chõng tre .0,.55 *1.15 | +Bụi cây -3.9,-.7 *1.3 #b1 | +Bụi cây -2.6,-.7 *1.2 #b2 | +Dao phay Bà Bán Cá.tayP *1.0 #dao
+"^" #dao:ẩn ; Minh chủ:ẩn ; Bác Gạo:ẩn ; Ông Đô Vật:ẩn ; Cu Hỏi:ẩn ; Mèo Mướp:ngủ ; Bà Bán Cá:ngồi ghế ; Tèo:ngồi ghế ; Tèo:chào ; Tèo:mặt ngut ; máy rộng .0,1.9,7.6
+"Hai bà cháu" #td:ẩn ; Bà Bán Cá:ăn ; Tèo:ăn ; máy trung Bà Bán Cá,Tèo goc=4
+"Tôi mới đi" máy can Bà Bán Cá goc=10 ; Bà Bán Cá:mặt ngo
+"Ai cũng đứng" Bà Bán Cá:mặt ngut ; Bà Bán Cá:nhìn Tèo ; máy trung Bà Bán Cá goc=-6
+"Dạ chắc tại" máy can Tèo goc=-8 ; Tèo:mặt ngut ; Tèo:gãi đầu
+"Có người đứng" máy đặt .4,1.5,5.6 .0,.9,.3 f=40 ; gió @0,1.0,.4 *1.0
+"Người ta đi" máy lui Bà Bán Cá,Tèo goc=-4
+"Bà gật gù" #dao:hiện ; Bà Bán Cá:đứng ; Bà Bán Cá:gật đầu ; máy trung Bà Bán Cá goc=8
+"Vậy thì tốt" máy can Bà Bán Cá goc=-8 ; Bà Bán Cá:mặt ngut
+"Tôi định đi" Bà Bán Cá:mặt vui ; Tèo:mặt ngo ; Tèo:nhìn Bà Bán Cá
+"một tuần" Tèo:mặt het ; máy toan Bà Bán Cá,Tèo goc=0 ; tiếng AT165 -6
+"Sau bụi chuối" Minh chủ:hiện ; Bác Gạo:hiện ; Ông Đô Vật:hiện ; Cu Hỏi:hiện ; Minh chủ:nằm~.6 ; Bác Gạo:nằm~.6 ; Ông Đô Vật:nằm~.6 ; Cu Hỏi:nằm~.6 ; Minh chủ:mặt het ; Bác Gạo:mặt het ; Ông Đô Vật:mặt het ; Cu Hỏi:mặt het ; #b1:rung ; #b2:rung ; bụi @-3.6,.1,-1.0 *2.0 ; rung .16 ; tiếng AT139 0 ; máy rộng -1.6,2.2,7.2
+"Bà con đăng ký" Tèo:đứng ; Tèo:vẫy ; Tèo:nhìn máy ; Tèo:mặt ngut ; máy rộng -.2,2.0,7.0
+"tôi phải về" Tèo:chạy -7,1.4~2 ; Bà Bán Cá:mặt ngu ; Bà Bán Cá:nhìn Tèo
+
+[bìa]
+cảnh Bến sông | sáng
+vai Minh chủ đầu trần .0,1.3,.1 *1.35
+do Nón lá Minh chủ đầu trần.dau *1.2 | Tạp dề Minh chủ đầu trần.than *1.0 | Cá to .95,1.5,1.55 *.9 @60 | Biển "Nghỉ một hôm" -1.35,1.3,.35 *1.25
+"^" Minh chủ đầu trần:run ; Minh chủ đầu trần:mặt het ; máy đặt .05,1.5,4.6 .0,1.15,1.0 f=46
+giây 1.2
+đặt dưới
+chữ BÀ ĐI VẮNG!
+
+[seo]
+tiêu đề: Một ngày làng không có Bà Bán Cá, cướp kéo vào tận cổng | Phim hoạt hình hài Làng Chưởng
+từ khóa chính: phim hoạt hình hài
+mô tả: Bà Bán Cá treo biển nghỉ một hôm để sang Làng Bên ăn giỗ. Cả Làng Chưởng nhìn nhau: vậy hôm nay ai là người mạnh nhất? Mười bốn cao thủ đánh nhau giành hạng nhất tới khi không còn ai đứng nổi. Đúng lúc đó Cướp Râu Xanh nghe tin bà đi vắng.
+mô tả: Cổng đổ, ghế mất, cả làng ngồi trong đình đói meo. Tèo được cử sang sông mời bà về. Nhưng nhìn bà cười giữa đám cháu, câu đã học thuộc lại kẹt trong cổ. Tèo chỉ xin bà mượn đúng một món.
+từ khóa: phim hoạt hình hài, hoạt hình hài việt nam, bà bán cá, cướp râu xanh, ai mạnh nhất, làng chưởng, võ lâm luận kiếm, kiếm hiệp hài, chuyện làng quê, phim hoạt hình 3d, truyện cười dài, hoạt hình gia đình

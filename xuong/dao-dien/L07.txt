@@ -16,7 +16,7 @@ do Lịch xé -2.9,.2,1.1 *1.2 #lich | Ghế minh chủ .8,-.4 *1.0 | -Ấn ng�
 vai Minh chủ -2.4,.9 | Bá Hộ 2.7,.7 | Bà Xôi 1.4,.9 | Ông Một Mình 3.9,.4 | Đệ tử các phái 4.3,-3.2 | Đám dân làng -4.2,-3.2 | +Ông Thủ Từ .1,-.2 | +Mèo Mướp -5.0,1.9 *.9
 do Cờ các phái 2.5,-1.8 *1.1 | Bàn đăng ký .1,.8 *1.0 #ban | -Hòm phiếu
 "^" máy rộng .3,2.7,9.5 ; đám 1
-"hàng người dài" kho Hàng người dài @3.6,.1,-.8 *1.5 ~3 ; máy đặt 1.4,3.0,9.6 2.6,1.0,-2 f=46
+"hàng người dài" kho Hàng người dài @3.6,.1,-.8 *1.5 ~3 ; máy toan Bà Xôi,Bá Hộ,Ông Một Mình goc=-16
 "Phái Nồi Đồng" máy trung Bà Xôi goc=-8 ; Bà Xôi:chào ; Bà Xôi:mặt kieu
 "Phái Kim Tiền" máy trung Bá Hộ goc=-10 ; Bá Hộ:cười to ; Bá Hộ:mặt kieu ; kho Tiền bay @2.7,1.5,.9 *.6 ~1.6
 "Ông Một Mình đại" máy trung Ông Một Mình goc=-12 ; Ông Một Mình:chỉ
@@ -24,10 +24,10 @@ do Cờ các phái 2.5,-1.8 *1.1 | Bàn đăng ký .1,.8 *1.0 #ban | -Hòm phi�
 "Minh chủ cũng ghi" máy trung Minh chủ,#ban goc=8 ; Minh chủ:đi -.9,1.0~1 ; Minh chủ:viết
 "Ông bảo ông không" Minh chủ:phất tay~1.4 ; Minh chủ:mặt ngut ; máy can Minh chủ goc=12
 "đau lưng" Minh chủ:cúi~1
-"Con mèo mướp đi" Mèo Mướp:đi -.5,1.9~3 ; máy lia Mèo Mướp goc=4 ; Minh chủ:đi -2.2,.9~1
-"Nó thấy hộp" Mèo Mướp:bay .6,.75,-.95~.6 ; máy toan Mèo Mướp,#ban goc=-4
+"Con mèo mướp đi" Mèo Mướp:đi -.5,1.9~3 ; máy lia Mèo Mướp goc=18 xa=1.7 ; Minh chủ:đi -2.2,.9~1
+"Nó thấy hộp" Mèo Mướp:bay .6,.75,-.95~.6 ; máy rộng .3,1.9,5.8
 "rồi giẫm lên" kho Dấu chân sáng @.2,.85,.9 *.45 ~3 ; Mèo Mướp:bay .25,0,0~1
-"ở dòng thứ" máy can Mèo Mướp goc=-6
+"ở dòng thứ" máy đặt .5,1.9,4.6 .3,1.0,.9 f=40
 "Không ai để ý" Mèo Mướp:bay .6,-.75,.6~.5 ; máy rộng .2,2.3,8 ; Bà Xôi:nhìn quanh
 
 [3]
@@ -64,18 +64,18 @@ do Tờ rơi tranh cử Quản Gia.tayP *.8 | Bục phát biểu -2.0,.9 *.72 #b
 
 [5]
 vai Minh chủ -2.6,.8 | Ông Một Mình -.7,.9 | Ông Vé Số 1.1,.8 | Bà Thầy Bói 2.5,.5 | Đám dân làng 4.4,-2.8 | +Cụ Đếm -4.0,-.2 | +Mèo Mướp 3.4,1.6 *.9
-do -Tờ rơi tranh cử | Bục phát biểu -2.6,1.5 *.7 | Loa kéo 1.8,1.5 *.7
-"^" máy rộng .2,2.6,9 ; kho Bong bóng nổ @0,2.0,.3 *1.2 ~3 ; đám .8
-"người kia phải" kho Phình to @1.2,1.8,-.4 *.7 ~2 ; máy toan Minh chủ,Ông Một Mình goc=4
+do -Tờ rơi tranh cử | Bục phát biểu -2.6,1.5 *.7 | Loa kéo 1.8,1.5 *.7 | +Chùm bóng bay -1.6,.2,.9 *1.2 #bb | +Chùm bóng bay 1.9,.0,1.0 *1.2 #bb2
+"^" máy rộng .2,2.6,9 ; #bb:trôi .6,3.6,-1~5 ; #bb2:trôi -.5,3.2,-1~5 ; đám .8
+"người kia phải" máy toan Minh chủ,Ông Một Mình goc=4
 "Minh chủ hứa làm" máy trung Minh chủ goc=12 ; Minh chủ:chỉ ; Minh chủ:mặt kieu ; kho Nắng gắt @-3.4,1.6,-1.0 *.9 ~2
 "Ông Một Mình hứa" máy trung Ông Một Mình goc=8 ; Ông Một Mình:cười to ; Ông Một Mình:mặt vui
 "Ông thứ hai trong" Ông Một Mình:lắc đầu~1.4 ; Ông Một Mình:mặt liec ; máy can Ông Một Mình goc=-10
 "Ông thứ ba đòi" Ông Một Mình:giậm chân ; Ông Một Mình:mặt gian ; máy can Ông Một Mình goc=12
 "Ông Vé Số hứa" máy trung Ông Vé Số goc=-6 ; Ông Vé Số:vẫy ; Ông Vé Số:mặt vui
 "Bà Thầy Bói hứa" máy trung Bà Thầy Bói goc=-10 ; Bà Thầy Bói:đếm ; Bà Thầy Bói:mặt liec
-"Bầu cho tôi ngày" máy can Ông Vé Số goc=-8 ; Ông Vé Số:nhảy ; Ông Vé Số:mặt cuoi ; kho Giấy bay @1.1,1.7,1.0 *.8 ~2
+"Bầu cho tôi ngày" máy trung Ông Vé Số goc=-8 ; Ông Vé Số:vẫy ; Ông Vé Số:mặt cuoi ; kho Giấy bay @1.1,1.7,1.0 *.8 ~2
 "Tới chiều cộng" máy rộng .2,2.6,9 ; kho Số đếm bay @.0,1.9,.4 *1.2 ~4
-"Mà tối đó nhà" máy trung Cụ Đếm goc=12 ; Cụ Đếm:cúi ; Cụ Đếm:mặt buon
+"Mà tối đó nhà" máy can Cụ Đếm goc=34 ; Cụ Đếm:xoa bụng ; Cụ Đếm:mặt buon
 "hỏi chín ứng" Minh chủ:phất tay ; Ông Một Mình:phất tay ; Ông Vé Số:phất tay ; Cụ Đếm:nhìn Minh chủ ; máy toan Cụ Đếm,Minh chủ goc=8
 "không ai rảnh" máy can Mèo Mướp goc=-10 ; Mèo Mướp:nhìn trái
 
@@ -83,7 +83,7 @@ do -Tờ rơi tranh cử | Bục phát biểu -2.6,1.5 *.7 | Loa kéo 1.8,1.5 *.
 vai Tèo -1.2,.6 | Cu Hỏi .6,.8 | Mèo Mướp 4.6,-.6 *.9
 do -Mâm cơm | Tờ rơi tranh cử Cu Hỏi.tayP *.9 | Nến -1.9,1.3 | +Bát cơm trắng 2.2,1.4 *.7 #bat | +Đống lá 1.9,.3 *.9 #dong | +Bếp than -.3,1.5 *.8 #bep
 "^" máy rộng .2,2.1,7.2 ; Tèo:ngồi ; Cu Hỏi:ngồi ; lửa @-.3,.3,1.5 *.5 ; Mèo Mướp:ẩn
-"Cu Hỏi ngồi đọc" máy trung Cu Hỏi goc=-8 ; Cu Hỏi:cầm đồ ; Cu Hỏi:nhìn xuống
+"Cu Hỏi ngồi đọc" máy trung Cu Hỏi goc=-8 ; Cu Hỏi:cầm đồ
 "Anh Tèo ơi Vì" máy can Cu Hỏi goc=10 ; Cu Hỏi:mặt ngo ; Cu Hỏi:nhìn Tèo
 "mà không ai tới" máy trung Tèo,Cu Hỏi goc=0 ; Tèo:nhìn Cu Hỏi ; Tèo:mặt ngu
 "Tèo gãi đầu" Tèo:gãi đầu ; Tèo:mặt ngut ; máy can Tèo goc=12
@@ -114,7 +114,7 @@ do Bảng tin làng -1.2,-.5 *1.0 #bang | -Tờ rơi tranh cử | -Hồ dán | +
 vai Bà Xôi -1.8,.9 | Bá Hộ 1.6,.9 | Ông Một Mình .0,.3 | Đệ tử các phái 4.4,-2.6 | Đám dân làng -4.3,-2.8
 do -Gói xôi | Cờ các phái 3.2,-1.2
 "^" máy rộng .0,2.5,8.6 ; Ông Một Mình:ẩn ; Bà Xôi:khoanh tay ; Bá Hộ:khoanh tay ; Bà Xôi:mặt gian ; Bá Hộ:mặt gian
-"mà gặp thì vẫn" Bà Xôi:chào~1.4 ; Bá Hộ:chào~1.4 ; máy toan Bà Xôi,Bá Hộ goc=0 ; kho Hồi tưởng màu cũ @0,1.7,-.6 *1.2 ~3
+"mà gặp thì vẫn" Bà Xôi:chào~1.4 ; Bá Hộ:chào~1.4 ; máy toan Bà Xôi,Bá Hộ goc=0 ; kho Trái tim bay @0,1.5,.2 *.01 ~1
 "Giờ gặp nhau" Bà Xôi:phất tay ; Bá Hộ:phất tay ; Bà Xôi:đi -3.4,.1~1.4 ; Bá Hộ:đi 3.2,.1~1.4 ; máy rộng .0,2.3,8 ; kho Khói tai @Bà Xôi *.8 ~2
 "Ông Một Mình thì" Ông Một Mình:hiện ; bụi @0,.2,.5 *1.0 ; Ông Một Mình:chỉ ; máy trung Ông Một Mình goc=8 ; kho Phân thân @0,.1,-.3 *.9 ~6
 "Ông thứ nhất bảo" Ông Một Mình:mặt gian ; máy can Ông Một Mình goc=12
@@ -196,11 +196,11 @@ do Xâu tiền -1.4,1.2 *.8 | Bàn tính Quản Gia.tayP *.8 | -Sổ nợ | +Đ�
 
 [14]
 bối cảnh Làng đêm | khuya
-vai Chú Hóng -2.6,.6 | Ông Trưởng Ca .6,.0 | Mèo Mướp 4.4,1.6 *.9 | Đệ tử các phái -4.4,-2.0 | +Thợ Hàn Nồi 2.6,.3
-do Tờ rơi tranh cử Chú Hóng.tayP *.8 | -Hồ dán | -Đèn lồng | +Biển chữ .6,.35,.0 *1.15 #to "BẦU TÔI/dán đè lên đây" | +Biển chữ -1.2,-.2 *.9 #t1 "BẦU TÔI" | +Biển chữ 1.9,-.3 *.9 #t2 "BẦU TÔI NỮA"
-"^" #to:ẩn ; #t1:ẩn ; #t2:ẩn ; Ông Trưởng Ca:ẩn ; máy rộng .0,2.5,8.6 ; Chú Hóng:rón -1.4,.7~2.4 ; Thợ Hàn Nồi:rón 1.6,.5~2.4
+vai Chú Hóng -2.6,.6 | Ông Trưởng Ca .6,.0 | Mèo Mướp 4.4,1.6 *.9 | Đệ tử các phái -4.4,-2.0 | +Thợ Hàn Nồi 3.4,.1
+do Tờ rơi tranh cử Chú Hóng.tayP *.8 | -Hồ dán | -Đèn lồng | +Biển chữ .6,.35,.0 *1.15 #to "BẦU TÔI/dán đè lên đây" | +Biển chữ -1.2,-.2 *.9 #t1 "BẦU TÔI" | +Biển chữ 2.6,-.7 *.9 #t2 "BẦU TÔI NỮA"
+"^" #to:ẩn ; #t1:ẩn ; #t2:ẩn ; Ông Trưởng Ca:ẩn ; máy rộng .0,2.5,8.6 ; Chú Hóng:rón -1.4,.7~2.4 ; Thợ Hàn Nồi:rón 2.5,.0~2.4
 "Nhóm này dán" #t1:hiện ; bụi @-1.2,.5,.0 *.8 ; Chú Hóng:gõ ; máy trung Chú Hóng,#t1 goc=6 ; tiếng AT160 -6
-"thì nhóm kia" #t2:hiện ; bụi @1.9,.5,.0 *.8 ; Thợ Hàn Nồi:gõ ; máy trung Thợ Hàn Nồi,#t2 goc=-6
+"thì nhóm kia" #t2:hiện ; bụi @2.6,.5,-.3 *.8 ; Thợ Hàn Nồi:gõ ; máy trung Thợ Hàn Nồi,#t2 goc=-6
 "tờ rơi trên tường" kho Giấy bay @.2,1.5,.3 *1.6 ~3 ; máy rộng .0,2.3,8
 "Có anh dán hăng" Ông Trưởng Ca:hiện ; #to:hiện ; Thợ Hàn Nồi:vỗ tay ; rung .06 ; bụi @.6,.6,.5 *1.3 ; máy trung Ông Trưởng Ca,#to goc=0 ; Ông Trưởng Ca:mặt ngo
 "Ông đứng đó chỉ" máy can Ông Trưởng Ca goc=-4 ; Ông Trưởng Ca:mặt so
@@ -227,28 +227,28 @@ do -Cờ các phái | Hòm phiếu -.1,1.2 *.9 #hom | -Kiếm cũ | +Nắp nồi
 "không ai dám" Bá Hộ:lùi ; Bá Hộ:mặt ngo ; Minh chủ:mặt ngo
 
 [16]
-vai Đệ tử các phái=Đám trong nhà -3.4,-1.2 | Minh chủ -1.9,.8 | Bà Xôi -.7,1.1 | Bá Hộ .9,1.1 | Ông Đô Vật 2.2,.7 | Ông Thủ Từ 3.3,-.2 | +Ông Một Mình -2.9,.4
+vai Đệ tử các phái=Đám trong nhà -3.4,-1.2 | Minh chủ -1.9,.8 | Bà Xôi -.7,1.1 | Bá Hộ .9,1.1 | Ông Đô Vật 2.2,.7 | Ông Thủ Từ 3.0,.7 | +Ông Một Mình -2.9,.4
 do Cột quán .1,-1.2 *1.0 #cot | Ngói rơi vỡ .4,.4 *1.1 #ngoi | Hòm phiếu .1,1.7 *.8 #hom | +Ngói rơi vỡ -1.6,-.4 *1.0 #ngoi2 | +Ngói rơi vỡ 1.9,-.5 *1.0 #ngoi3
 "^" #ngoi:ẩn ; #ngoi2:ẩn ; #ngoi3:ẩn ; máy rộng .0,2.3,7.8 ; Ông Đô Vật:đá ; Bà Xôi:ném ; Bá Hộ:đẩy chưởng hai tay ; Minh chủ:đẩy chưởng hai tay ; nổ @.3,1.3,.6 *1.0 màu=#ffd23e,#ff7a2a,#fff
 "Ai cũng muốn" Bà Xôi:ôm ; Bá Hộ:kéo ; Ông Đô Vật:kéo ; máy toan Bà Xôi,#hom,Bá Hộ goc=0
 "Mười bốn luồng" Minh chủ:tấn ; Bà Xôi:tấn ; Bá Hộ:tấn ; Ông Đô Vật:tấn ; hào quang @0,1.0,.5 màu=#ff7a2a,#3fb8ff,#ffd23e *1.8 ~2 ; kho Chưởng cam lệch @0,1.9,-.4 *1.2 ~2 ; rung .05 ; máy rộng .0,2.0,7
-"Đừng Cái cột" máy can Ông Thủ Từ goc=-12 ; Ông Thủ Từ:vẫy ; Ông Thủ Từ:mặt het
+"Đừng Cái cột" máy can Ông Thủ Từ goc=14 ; Ông Thủ Từ:vẫy ; Ông Thủ Từ:mặt het
 "Cái cột đó đỡ" Ông Thủ Từ:chỉ ; máy toan #cot,Ông Thủ Từ goc=-4
 "!RẦMMM" #cot:ẩn ; #ngoi:hiện ; #ngoi2:hiện ; #ngoi3:hiện ; kho Ngói rơi @0,1.6,-.2 *1.8 ~2.6 ; nổ @0,.8,-.4 *2.2 màu=#e8c48a,#b8452c,#fff6e2 ; bụi @-1.4,.2,.6 *2.0 ; bụi @1.5,.2,.6 *2.0 ; rung .3 ; Minh chủ:ngã ; Bà Xôi:ngã ; Bá Hộ:ngã ; Ông Đô Vật:ngã ; Ông Một Mình:ngã ; máy rộng .0,2.2,7.6
 "Nửa mái đình" kho Bụi mù @0,.6,.2 *1.3 ~3 ; máy rộng .0,2.3,8
-"Nơi cả làng cưới" máy can Ông Thủ Từ goc=-8 ; Ông Thủ Từ:đứng ; Ông Thủ Từ:mặt hoe
+"Nơi cả làng cưới" máy can Ông Thủ Từ goc=16 ; Ông Thủ Từ:đứng ; Ông Thủ Từ:mặt hoe
 "Bụi lắng dần" Minh chủ:đứng ; Bà Xôi:đứng ; Bá Hộ:đứng ; Ông Đô Vật:đứng ; Ông Một Mình:đứng ; Minh chủ:mặt so ; Bà Xôi:mặt so ; Bá Hộ:mặt so ; Ông Đô Vật:mặt so ; máy toan Minh chủ,Bà Xôi,#ngoi goc=4
 "Không ai dám nhìn" Minh chủ:nhìn trái ; Bà Xôi:nhìn xuống ; Bá Hộ:nhìn phải ; Ông Đô Vật:nhìn xuống ; máy toan Bà Xôi,Bá Hộ,Ông Đô Vật goc=-6
 
 [17]
 vai Ông Thủ Từ -.7,1.0 | Tèo 1.6,.7 | Cu Hỏi 2.5,1.1 | Mèo Mướp 3.3,.3 *.9 | Mười bốn chưởng môn=Đám trong nhà 2 -3.4,-1.0 | Đám dân làng=Đám trong nhà 3.4,-1.4 | +Bà Xôi -2.5,.5
-do Ngói rơi vỡ .4,.2 *1.1 | Bài vị tổ sư .2,-1.2 *1.0 #bv | Chổi tre -1.9,1.5 *.8 | +Ngói rơi vỡ -1.4,-.5 *1.0 | +Chồng ngói .2,1.6 *.5
-"^" Ông Thủ Từ:ngồi ; Ông Thủ Từ:mặt buon ; máy toan Ông Thủ Từ goc=6
+do Ngói rơi vỡ .4,.2 *1.1 | Bài vị tổ sư .2,-1.2 *1.0 #bv | Chổi tre -1.9,1.5 *.8 | +Ngói rơi vỡ -1.4,-.5 *1.0 | +Chồng ngói -.3,1.7 *.5 | +Vũng mực xanh .6,1.7,.01 *.7 #v1 | +Vũng mực đỏ 1.3,1.4,.012 *.7 #v2 | +Tờ rơi tranh cử .9,1.9 *.8
+"^" #v1:ẩn ; #v2:ẩn ; Ông Thủ Từ:ngồi ; Ông Thủ Từ:mặt buon ; máy toan Ông Thủ Từ goc=6
 "Ông không mắng" máy can Ông Thủ Từ goc=-8 ; Ông Thủ Từ:nhìn xuống
 "Rồi trời mưa" mưa @.1,0,-.6 ~24 ; máy rộng .0,2.2,7.6 ; Tèo:nhìn lên ; Cu Hỏi:nhìn lên
 "Nước mưa rơi" máy toan #bv goc=-4 ; rung .02
 "Người ta cuống" Tèo:chạy .9,-.5~.6 ; Bà Xôi:chạy -.7,-.6~.8 ; Tèo:cầm đồ ; Bà Xôi:cầm đồ ; Tèo:mặt lo ; Bà Xôi:mặt lo ; máy toan Bà Xôi,Tèo goc=0
-"Tờ rơi tranh cử thấm" kho Giấy bay @.2,1.0,.3 *1.1 ~2 ; hào quang @-.6,.03,1.0 màu=#4aa0e0,#9cd4ff *.8 ~5 ; hào quang @.8,.03,1.1 màu=#e04a4a,#ff9c9c *.8 ~5 ; máy đặt .2,2.6,4.4 .1,.1,.6 f=42
+"Tờ rơi tranh cử thấm" kho Giấy bay @.2,1.0,.3 *1.1 ~2 ; #v1:hiện ; #v2:hiện ; #v1:to 1.5~2.5 ; #v2:to 1.5~2.5 ; máy đặt .5,1.9,4.0 .5,.1,1.3 f=42
 "Anh Tèo ơi Giờ" máy can Cu Hỏi goc=-12 ; Cu Hỏi:mặt buon ; Cu Hỏi:nhìn Tèo ; Tèo:đi 1.5,.8~.8
 "cũng dột giống" máy toan Tèo,Cu Hỏi goc=-4 ; Tèo:nhìn lên ; Tèo:mặt buon
 
@@ -259,7 +259,7 @@ do Hòm phiếu -.5,1.2 *.9 #hom | Bàn đăng ký .4,.6 *1.0 #ban | -Ghế đ�
 "Không ai reo" máy toan Bác Gạo,Bà Hàng Xén goc=-8 ; Bác Gạo:mặt buon ; Bà Hàng Xén:mặt buon
 "Người ta nhìn cái" Bác Gạo:nhìn trái ; Bà Hàng Xén:nhìn xuống
 "Ông Thủ Từ phải" máy trung Ông Thủ Từ goc=12 ; Ông Thủ Từ:nhìn quanh ; Ông Thủ Từ:mặt lo
-"Cuối cùng người ta" Gà:hiện ; Gà:vào phải~1 ; Gà:khoanh tay ; Gà:mặt kieu ; máy trung Gà goc=-8
+"Cuối cùng người ta" Gà:hiện ; bụi @1.7,.1,1.1 *1.1 ; Gà:khoanh tay ; Gà:mặt kieu ; máy trung Gà goc=-8
 "Nó không biết chữ" máy can Ông Thủ Từ goc=10 ; Ông Thủ Từ:mặt vui ; Ông Thủ Từ:nhìn Gà
 "Con Gà ưỡn" Gà:bay -1.0,.75,-.3~.6 ; Gà:cười to ; máy cau Gà
 "Cứ mỗi lá" Gà:cúi ; tiếng AL023 -8 ; máy trung Gà,#ban goc=-4 ; kho Giấy bay @.7,1.5,.9 *.7 ~3
@@ -344,7 +344,7 @@ do -Ghế minh chủ | Ngói rơi vỡ -.3,-.4 *1.1 | -Mũ rèm
 bối cảnh Sân đình | sáng
 vai Mười bốn chưởng môn 4.3,-2.8 | Ông Đô Vật -.9,.9 | Anh Thợ Ngói -2.6,.3 | Bà Xôi 2.3,.9 | Bá Hộ .6,.9 | Đệ tử các phái -4.4,-3.2
 do Chồng ngói -1.9,1.3 *.9 | Thang tre -3.1,-.9 *1.1 | -Gói xôi | Xâu tiền Bá Hộ.tayP *.8 | +Nồi cơm 2.5,1.6 *.9
-"^" kho Tua nhanh ngày đêm @1.4,2.2,-3.0 *1.6 ~3.5 ; máy rộng .0,2.7,9.4 ; đám 1 ; Ông Đô Vật:kéo ; Anh Thợ Ngói:trèo
+"^" bụi @-.6,.1,1.0 *1.4 ; máy rộng .0,2.5,9 ; đám 1 ; Ông Đô Vật:kéo ; Anh Thợ Ngói:trèo
 "Người khiêng gỗ" máy toan Anh Thợ Ngói,Ông Đô Vật goc=8 ; Ông Đô Vật:mặt gan ; Anh Thợ Ngói:ném
 "Bà Xôi nấu nồi" máy trung Bà Xôi goc=-8 ; kho Hơi nước @2.5,.7,1.5 *.8 ~3 ; Bà Xôi:cúi~1.4 ; Bà Xôi:mặt vui
 "Bá Hộ bỏ tiền" máy trung Bá Hộ goc=-6 ; Bá Hộ:đếm
@@ -357,10 +357,10 @@ do Chồng ngói -1.9,1.3 *.9 | Thang tre -3.1,-.9 *1.1 | -Gói xôi | Xâu ti�
 "Chỉ có ông" Bá Hộ:mặt hoe ; Bá Hộ:chào ; máy day Bá Hộ goc=-4
 
 [25]
-vai Tèo -1.9,.8 | Mèo đội mũ minh chủ .4,1.3 *1.0 | Minh chủ=Minh chủ đầu trần 2.5,.4 | Anh Thợ Ngói 1.5,-.2 | +Bà Xôi 3.2,.9 | +Bá Hộ -3.0,-.2 | +Ông Đô Vật -.5,-.6
+vai Tèo -1.9,.8 | Mèo đội mũ minh chủ .4,1.3 *1.0 | Minh chủ=Minh chủ đầu trần 2.5,.4 | Anh Thợ Ngói 1.5,-.2 | +Bà Xôi 2.9,1.2 | +Bá Hộ -3.0,-.2 | +Ông Đô Vật -.5,-.6
 do Chồng ngói 2.0,1.4 *.8 | Thang tre .9,-1.4 *1.2 | -Mâm cơm | +Bát cơm trắng -.6,1.6 *.7 #bat
 "^" Mèo đội mũ minh chủ:vào phải~2.4 ; Bà Xôi:vào phải~2.6 ; Minh chủ:vào phải~2.8 ; máy rộng .1,2.1,7.4
-"vì chưa ai dặn" Bà Xôi:gãi đầu ; Bà Xôi:mặt ngu ; máy toan Minh chủ,Bà Xôi goc=-8
+"vì chưa ai dặn" Bà Xôi:gãi đầu ; Bà Xôi:mặt ngu ; máy đặt .6,1.7,5.0 2.3,.9,.6 f=42
 "nhảy qua hàng rào" máy trung Mèo đội mũ minh chủ goc=-6 ; Mèo đội mũ minh chủ:bay -.3,.3,.1~.3
 "Trời bắt đầu mưa" tiếng AT014 -14 ; Mèo đội mũ minh chủ:bay 0,-.3,0~.2 ; Tèo:nhìn lên
 "Một giọt nước" phun @-.6,.35,1.6 *.25 ~.5 ; tiếng AT464 -3 ; máy trung #bat,Mèo đội mũ minh chủ goc=-4
@@ -374,7 +374,7 @@ do Chồng ngói 2.0,1.4 *.8 | Thang tre .9,-1.4 *1.2 | -Mâm cơm | +Bát cơm 
 [26]
 vai Bà Xôi -.7,.8 | Bá Hộ .9,.9 | Chú Hóng 3.1,.8 | Bà Hàng Xén -2.7,.5 | Mèo đội mũ minh chủ -4.6,1.9 *1.0 | +Đám dân làng 4.4,-3.0 | +Gà 4.3,1.3 *.9
 do -Sạp hàng | Gói xôi Bà Xôi.tayP *.8 | -Cờ các phái | -Đĩa cá | +Nồi cơm -1.4,1.5 *.9 | +Con gián to 2.3,1.5 *1.2 @40 #gian
-"^" #gian:ẩn ; Mèo đội mũ minh chủ:đi 1.6,2.0~5 ; máy lia Mèo đội mũ minh chủ goc=6 ; đám .8
+"^" #gian:ẩn ; Mèo đội mũ minh chủ:đi 1.6,2.0~5 ; máy rộng -.4,1.7,7.2 ; đám .8
 "nên mấy cái ranh" Bà Hàng Xén:vẫy ; Bà Hàng Xén:mặt vui ; máy toan Bà Hàng Xén,Bà Xôi goc=6
 "Chú Hóng đi từng" #gian:hiện ; Mèo đội mũ minh chủ:ẩn ; Chú Hóng:cúi ; Chú Hóng:mặt ngut ; máy toan #gian,Chú Hóng goc=-6
 "Con gián to bằng" #gian:to .18~1 ; tiếng AT267 -4 ; Chú Hóng:mặt ngo
@@ -389,7 +389,7 @@ do -Sạp hàng | Gói xôi Bà Xôi.tayP *.8 | -Cờ các phái | -Đĩa cá | 
 [27]
 vai Mèo đội mũ minh chủ .3,.4,.62 *1.0 | Đám dân làng 4.4,-3.0 | Ông Thủ Từ -2.3,.7 | Cô Bảy 2.9,.8 | +Bà Hàng Xén -.9,1.3 | +Minh chủ đầu trần 5.0,.9
 do Ghế minh chủ .3,-.1 *1.05 | -Bát cơm trắng | Chiếu -.9,1.2 *.9 | +Nón lá Minh chủ đầu trần.dau *1.1 | +Đèn lồng Minh chủ đầu trần.tayP *.7
-"^" Minh chủ đầu trần:ẩn ; kho Tuyết lất phất @0,1.3,.4 *2.4 ~8 ; máy rộng .2,2.5,8.8 ; Bà Hàng Xén:ngồi
+"^" Minh chủ đầu trần:ẩn ; tuyết ~34 ; máy rộng .2,2.5,8.8 ; Bà Hàng Xén:ngồi
 "Ai có chuyện" máy trung Bà Hàng Xén,Mèo đội mũ minh chủ goc=4 ; Bà Hàng Xén:nói ; Bà Hàng Xén:nhìn Mèo đội mũ minh chủ
 "Minh chủ nghe rất" máy can Mèo đội mũ minh chủ goc=-6 ; Mèo đội mũ minh chủ:ngủ ; kho Chữ Z ngủ @Mèo đội mũ minh chủ *.7 ~3
 "Kể xong người ta" Bà Hàng Xén:mặt ngo ; máy can Bà Hàng Xén goc=10 ; tiếng AT165 -8
@@ -397,7 +397,7 @@ do Ghế minh chủ .3,-.1 *1.05 | -Bát cơm trắng | Chiếu -.9,1.2 *.9 | +N
 "Loa làng thông báo" máy trung Cô Bảy goc=-10 ; Cô Bảy:nói ; Cô Bảy:mặt vui
 "không có chỉ thị" máy can Cô Bảy goc=-6 ; Cô Bảy:mặt nham
 "Lạ một chỗ" Ông Thủ Từ:mặt ngu ; máy trung Ông Thủ Từ goc=12
-"Cầu ván được" máy rộng .0,2.6,9 ; kho Tuyết lất phất @0,1.3,.4 *2.4 ~8
+"Cầu ván được" máy rộng .0,2.6,9
 "Ngoài ngõ có" hào quang @-4.0,1.0,-1.6 màu=#ffd27a,#fff0c0 *.8 ~5
 "Tối tối có một" Minh chủ đầu trần:hiện ; Minh chủ đầu trần:đi 1.4,1.7~5 ; máy lia Minh chủ đầu trần goc=-6 ; Minh chủ đầu trần:nhìn quanh
 
@@ -427,7 +427,7 @@ do Mũ rèm .5,1.1 *.9 #mu | Ghế minh chủ .9,-.3 *1.0 | -Ấn ngọc | +Mũ 
 "Nó lấy mõm" Mèo:đi .8,1.1~.3 ; máy toan Mèo,#mu goc=4
 "Đẩy từng chút" Mèo:đi -1.0,1.5~3.4 ; #mu:trôi -1.9,0,.4~3.4 ; máy lia Mèo goc=0 ; tiếng AT160 -12
 "Nó đẩy tới trước" Minh chủ:mặt ngo ; Minh chủ:nhìn #mu ; máy trung #mu,Minh chủ goc=6
-"Minh chủ cúi" Minh chủ:cúi ; máy toan Minh chủ,Mèo goc=4
+"Minh chủ cúi" Minh chủ:cúi~.9 ; máy toan Minh chủ,Mèo goc=4
 "Đôi dép đó" Minh chủ:đứng ; Minh chủ:mặt hoe ; máy can Minh chủ goc=10
 "Lần này là có" máy can Ông Thủ Từ goc=-12 ; Ông Thủ Từ:mặt vui ; Ông Thủ Từ:nhìn Minh chủ
 "Ông cầm cái mũ" #mu:ẩn ; #mu2:hiện ; Minh chủ:cầm đồ ; Minh chủ:nhìn xuống ; máy trung Minh chủ goc=8 ; bụi @-1.6,1.0,1.1 *.4

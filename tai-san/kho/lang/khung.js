@@ -24,7 +24,7 @@ export const MATLC=(o={})=>{const e={mat:1,nhin:[0,0],to:1,may:0,ng:0,day:26,mau
    const top=cy-ry+(1-mo)*2*ry;if(mo<1){x.fillStyle=e.mi||'#d99a6c';x.fillRect(X-rx,cy-ry-4,rx*2,(1-mo)*2*ry+4);}x.fillStyle='rgba(50,20,16,.18)';x.fillRect(X-rx,top,rx*2,24);x.restore();
    x.strokeStyle=N1;x.lineCap='round';x.lineWidth=26;x.beginPath();if(mo<1){x.moveTo(X-rx*.98,top+4);x.lineTo(X+rx*.98,top+4);}else{x.moveTo(X-s*rx*.86,cy-ry*.55);x.quadraticCurveTo(X-s*rx*.4,cy-ry*1.08,X+s*rx*.3,cy-ry*.98);x.quadraticCurveTo(X+s*rx*.86,cy-ry*.84,X+s*rx*1.16,cy-ry*.40);}x.stroke();
    x.lineWidth=9;x.strokeStyle='rgba(60,28,20,.45)';x.beginPath();x.ellipse(X,cy,rx,ry,0,.35,2.8);x.stroke();}
-  if(e.quang){x.strokeStyle='rgba(120,70,90,.42)';x.lineWidth=15;x.beginPath();x.ellipse(X,cy+34,106,122,0,.5,2.64);x.stroke();}
+  if(e.quang){x.strokeStyle=e.quang>1?'rgba(88,44,78,.66)':'rgba(120,70,90,.42)';x.lineWidth=e.quang>1?26:15;x.beginPath();x.ellipse(X,cy+34,106,122,0,.5,2.64);x.stroke();}
   if(e.day>0){const mk=Array.isArray(e.may)?e.may[i]:e.may,ng=Array.isArray(e.ng)?e.ng[i]:e.ng;const y0=cy-176-mk*46;but(x,[X-s*96,y0+ng*62],[X+s*6,y0-46-ng*10],[X+s*132,y0+18-ng*56],e.day,e.mauMay);}}
  if(e.nep){x.strokeStyle='rgba(120,60,36,.42)';x.lineWidth=11;x.lineCap='round';for(let k=0;k<e.nep;k++){x.beginPath();x.moveTo(W/2-120+k*18,236-k*44);x.quadraticCurveTo(W/2,214-k*44,W/2+120-k*18,236-k*44);x.stroke();}for(const s of[-1,1]){x.beginPath();x.moveTo(W/2+s*330,470);x.lineTo(W/2+s*386,440);x.moveTo(W/2+s*334,512);x.lineTo(W/2+s*392,512);x.stroke();}}
  const my=822,c=W/2;x.lineCap='round';x.lineJoin='round';const ST=(w=22)=>{x.strokeStyle=e.son||'#4a1a14';x.lineWidth=w;};

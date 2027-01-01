@@ -198,8 +198,8 @@ do -Quạt nan
 "không hiểu sao" Ông Đô Vật:giật mình~1.5 ; Ông Đô Vật:mặt lac ; Ông Đô Vật:gãi đầu
 "Ông Đô Vật trở mình" máy toan Ông Đô Vật goc=10 xa=1.1 ; Ông Đô Vật:ngất ; Ông Đô Vật:mặt ngu
 "sập cái giường" kho Đồ gỗ vỡ @.1,.3,1.3 *1.0 ~1.3 ; rung .09 ; tiếng AL045 -5
-"sập luôn cái nền" kho Nứt đất @.1,0,1.2 *1.2 ~2 ; rung .1 ; Ông Đô Vật:lên -1.5~.5 ; bụi @.1,0,1.0 *1.6
-"Ông ngủ tiếp" kho Chữ Z ngủ @.1,.4,1.1 *1.2 ~3 ; máy đặt 1.1,2.4,4.6 .1,.2,.9 .8,2.0,4.1 .1,.1,.9 f=42
+"sập luôn cái nền" kho Nứt đất @.1,0,1.2 *1.2 ~3.6 ; rung .1 ; Ông Đô Vật:lên -1.5~.5 ; bụi @.1,0,1.0 *1.6
+"Ông ngủ tiếp" kho Chữ Z ngủ @.1,.4,1.1 *1.2 ~3 ; máy đặt 1.1,2.5,5.4 .1,.55,.6 .8,2.2,4.9 .1,.5,.6 f=42
 "Còn con gà" máy can Gà goc=-16 xa=1.3 ; Gà:mặt gan
 "Hai lần" máy day Gà goc=-6 ngua=-6 ; hào quang @Gà ~1.6
 "!Ò Ó O!" chữ dưới ; Gà:cười to ; kho Sóng âm gáy @.3,1.1,-.6 *1.7 ~1.4 ; tiếng AL027 -2 ; rung .12 ; kho Ngói rơi @3.1,1.8,-1.8 *1.5 ~2.4 ; máy toan Gà,Bà Ru Cháu goc=-10 xa=1.25 ; Bà Ru Cháu:giật mình

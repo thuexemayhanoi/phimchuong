@@ -170,7 +170,7 @@ do -Sổ phạt | Còi 9,-9 | -Tờ luật
 "Theo điều chín" Tèo:mặt so ; Tèo:ôm ; máy trung Tèo,Bác Gạo goc=-4
 "Tèo hết phần" Tèo:gồng ; Tèo:phình 1.12,1.0~.6 ; kho Mặt xanh mặt tím @Tèo *1.0 ~3 ; máy can Tèo goc=-8
 "Hít của bác" Bác Gạo:chào ; Bác Gạo:mặt ngut ; máy trung Bác Gạo goc=-10
-"Bộ Đầu Chậm thổi" Bộ Đầu Chậm:chạy 2.4,.8~.5 ; Bộ Đầu Chậm:chỉ ; Bộ Đầu Chậm:mặt het ; máy trung Bộ Đầu Chậm,Bác Gạo goc=-8 ; tiếng AT337 -4 ; Tèo:phình 1,1
+"Bộ Đầu Chậm thổi" Bộ Đầu Chậm:chạy 2.4,.8~.5 ; Bộ Đầu Chậm:chỉ ; Bộ Đầu Chậm:mặt het ; máy trung Bộ Đầu Chậm,Bác Gạo goc=-8 ; tiếng AT288 -4 ; Tèo:phình 1,1
 "Cho nhau hơi" Bác Gạo:mặt ngo ; Bác Gạo:giật mình
 
 [13]
@@ -179,7 +179,7 @@ do -Sạp hàng | Biển "Nghỉ một hôm" .0,-.2 *1.1 | +Rổ 3.2,1.2 *1.0
 "^" máy rộng .8,3.0,10.5 ; Bà Hàng Xén:ngồi ; Bà Xôi:ngồi ; Cô Hai Rau Răm:ngồi ; Bà Hàng Xén:mặt buon ; Bà Xôi:mặt buon ; Cô Hai Rau Răm:mặt buon
 "Không ai cấm" kho Lá khô lăn @-.2,.1,1.3 *1.0 ~4 ; máy toan Bà Hàng Xén,Bà Xôi goc=4
 "Mở sạp thì" máy trung Cô Hai Rau Răm goc=-12 ; Cô Hai Rau Răm:đếm
-"Bà Xôi không nhóm" máy trung Bà Xôi goc=-10 ; Bà Xôi:cúi ; Bà Xôi:mặt buon
+"Bà Xôi không nhóm" máy trung Bà Xôi goc=-10 ; Bà Xôi:cúi~1.2 ; Bà Xôi:mặt buon
 "Bà Hàng Xén ngồi" máy trung Bà Hàng Xén goc=12 ; Bà Hàng Xén:nhìn Bà Xôi
 "Lạ thật Hồi trước" Bà Hàng Xén:ngồi ; máy can Bà Hàng Xén goc=8
 "Giờ không có mùi" Bà Hàng Xén:xoa bụng ; kho Bụng réo @Bà Hàng Xén *.9 ~2
@@ -251,8 +251,8 @@ do Bát cháo .2,1.5 *1.0 #chao | Chăn bông -1.4,1.2 *.7 | Đèn dầu 1.5,1.5
 vai Minh chủ -.3,-.4 | Bà Bán Cá 1.7,1.2 | -Đám dân làng | Bộ Đầu Chậm -2.1,.5 | Thầy Đồ 2.9,.2 | +Đám luật sư -3.3,-.8 | +Đám luật sư 2 3.3,-.6
 do Bàn xử án -.3,.15 *.85 | Núi giấy luật 0,-1.6 *1.7 #nui | -Áo luật sư
 "^" máy rộng .9,2.4,8.4 ; đám .8
-"Có người đã thấy" máy lia Bộ Đầu Chậm,Minh chủ,Thầy Đồ goc=4
-"Ba trăm luật sư" máy toan Minh chủ,Bộ Đầu Chậm,Thầy Đồ goc=-6 xa=1.25
+"Có người đã thấy" máy đặt -.7,1.7,5.6 -.1,1.25,-.3 f=46
+"Ba trăm luật sư" máy đặt .7,2.1,6.4 .1,1.25,-.6 f=46
 "Sau lưng Minh chủ" máy lui #nui goc=6 ngua=-6
 "lâu lâu lại rung" #nui:rung ; rung .05 ; kho Giấy bay @0,1.8,-.8 *1.2 ~2.4
 "Bị cáo Bà" Minh chủ:chỉ ; Minh chủ:mặt gan ; máy trung Minh chủ goc=6 ngua=-8

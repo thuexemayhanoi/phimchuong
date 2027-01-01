@@ -8,7 +8,8 @@ Cách đo: lấy luồng quang học giữa hai khung cách nhau 1/10 giây, tì
 """
 import sys, json, subprocess, tempfile, os
 import numpy as np, cv2
-W = 270; NGUONG, NGUONG_GIAY = .040, .020   # xem --tu-kiem: ảnh tĩnh giả phải nằm dưới, phim thật nằm trên rất xa
+W = 270; NGUONG, NGUONG_GIAY = .040, .020; TINH_NGAN, TINH_DAI = (.08, 2), (.20, 5)   # (tỉ lệ số giây lặng, chuỗi lặng dài nhất): phim ngắn và phim trên 5 phút. Phim kể chuyện 10 phút có đoạn nhân vật ngồi nghe, ngồi nghĩ; ảnh tĩnh giả thì giây nào cũng lặng nên vẫn trượt
+#  # xem --tu-kiem: ảnh tĩnh giả phải nằm dưới, phim thật nằm trên rất xa
 def khung(f, fps=20):
     J = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'json', f]))['streams'][0]; h = int(W * J['height'] / J['width']) // 2 * 2
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', f, '-vf', f'fps={fps},scale={W}:{h}:flags=area,format=gray', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE); K = []
@@ -32,7 +33,7 @@ def do(f, fps=20):
     tinh = [i for i, g in enumerate(giay) if g < NGUONG_GIAY]; dai = mx = 0
     for g in giay: dai = dai + 1 if g < NGUONG_GIAY else 0; mx = max(mx, dai)
     r = dict(tep=os.path.basename(f), giay=round(len(K) / fps, 2), dien_tich_cu_dong_trung_binh=round(float(D[~cat].mean()), 4), dien_tich_cu_dong_trung_vi=round(float(np.median(D[~cat])), 4), tung_giay=giay, giay_khong_co_cu_dong_that=tinh, chuoi_tinh_dai_nhat=mx, so_cu_cat=int((cat & ~np.r_[False, cat[:-1]]).sum()))
-    r['dat'] = bool(r['dien_tich_cu_dong_trung_binh'] >= NGUONG and len(tinh) <= max(1, len(giay) * .08) and mx <= 2); return r
+    tl, ch = TINH_DAI if len(giay) > 300 else TINH_NGAN; r['nguong_giay_lang'] = [tl, ch]; r['dat'] = bool(r['dien_tich_cu_dong_trung_binh'] >= NGUONG and len(tinh) <= max(1, len(giay) * tl) and mx <= ch); return r
 def tu_kiem(f):
     """video giả làm từ đúng một khung của video thật; máy đo phải cho TRƯỢT hết, còn video thật phải ĐẠT"""
     c = cv2.VideoCapture(f); n = int(c.get(7)); A = []; r = {}

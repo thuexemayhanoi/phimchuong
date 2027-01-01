@@ -9,5 +9,19 @@ window.soat=async(a,b,asp)=>{const R=[];for(let k=a;k<b;k++){const t=k/P.fps+1e-
  // cùng một giây phải ra cùng một hình, dù trước đó vẽ giây nào: nhảy lại vài khung theo thứ tự ngược rồi so tọa độ
  for(let i=R.length-1;i>=0;i-=17){const x=R[i],t=(a+i)/P.fps+1e-4;if(S.canhTai(t)!==S.i)break;const y=S.do(t,asp);for(const v in x.vai)for(const q in x.vai[v]){const A=x.vai[v][q],B=y.vai[v][q];if(Array.isArray(A)&&Math.hypot(...A.map((z,j)=>z-B[j]))>.0006){lech.push({t:x.t,ai:v,khop:q,met:+Math.hypot(...A.map((z,j)=>z-B[j])).toFixed(4)});break;}}if(Math.hypot(...x.may.map((z,j)=>z-y.may[j]))>.0006)lech.push({t:x.t,ai:'máy quay'});}
  return R;};const lech=window.lech=[];
+// góc máy có bị che không: bắn tia từ máy quay tới mặt người (hay vật) mà góc máy đang nhắm; và có cái đầu nào không phải chủ thể choán hết khung không
+import * as T3 from 'three';
+window.chan=async(asp)=>{const R=[],ray=new T3.Raycaster(),o=new T3.Vector3(),n=new T3.Vector3(),q=new T3.Vector3(),b=new T3.Box3(),sz=new T3.Vector3();
+ for(const[ci,c]of P.canh.entries()){const het=P.canh[ci+1]?.t??P.dai;for(const[gi,g]of c.goc.entries()){const t1=c.goc[gi+1]?.t??het,ten=new Set((g.ai||[]).map(x=>x.split('.')[0])),Lan=[];for(const u of[.3,.8]){const t=g.t+(t1-g.t)*u;await S.dung(S.canhTai(t));S.do(t,asp);S.Q.sc.updateMatrixWorld(true);const m=S.m;o.fromArray(m.o);n.fromArray(m.n);const tan=Math.tan((m.f||40)*Math.PI/360);
+  const nhom=new Map();for(const[k,d]of S.V)if(d.g.visible)nhom.set(d.g,k);for(const[k,d]of S.Do)if(d.g.visible)nhom.set(d.g,'do:'+k.replace(/^do:/,''));
+  const cua=x=>{for(;x;x=x.parent)if(nhom.has(x))return nhom.get(x);return'';};const M=[];S.Q.sc.traverseVisible(x=>{if(x.isMesh&&x.geometry?.attributes?.position){const v=Array.isArray(x.material)?x.material[0]:x.material;if(v&&!v.transparent&&v.side!==T3.BackSide)M.push(x);}});
+  const nhin=n.clone().sub(o).normalize(),phai=new T3.Vector3().crossVectors(nhin,new T3.Vector3(0,1,0)).normalize(),L=[];
+  const ban=(dich,lech,boQua)=>{let che=0,ai={};for(const[a,e]of[[0,0],[-lech,0],[lech,0],[0,lech*.8],[0,-lech*.8]]){q.copy(dich).addScaledVector(phai,a);q.y+=e;const d=q.distanceTo(o);ray.set(o,q.clone().sub(o).normalize());ray.near=.05;ray.far=d-lech*1.5;const h=ray.intersectObjects(M,false).find(h=>cua(h.object)!==boQua&&!cua(h.object).startsWith(boQua));if(h){che++;const k=cua(h.object)||'cảnh vật';ai[k]=(ai[k]||0)+1;}}return[che,Object.keys(ai).join(',')];};
+  for(const k of ten){const la=k.startsWith('do:'),d=la?S.Do.get(k)||S.Do.get(k.slice(3)):S.V.get(k);if(!d||!d.g.visible)continue;b.setFromObject(d.g);b.getSize(sz);const p=new T3.Vector3();if(la)b.getCenter(p);else{const h=d.doKhop().dau;h?p.fromArray(h):p.set((b.min.x+b.max.x)/2,b.min.y+sz.y*.68,(b.min.z+b.max.z)/2);}const[che,ai]=ban(p,Math.min(.3,sz.y*.2),k);if(che>=3)L.push(`${k} bị ${ai} che ${che}/5`);}
+  for(const[k,d]of S.V){if(!d.g.visible||ten.has(k))continue;const h=d.doKhop().dau;if(!h)continue;const p=new T3.Vector3().fromArray(h),r=p.clone().sub(o),z=r.dot(nhin);if(z<.15)continue;const x=r.dot(phai)/(z*tan*asp),y=(r.y-nhin.y*z)/(z*tan),co=.45*(d.g.scale.y||1)/(z*tan);if(Math.abs(x)<.75&&Math.abs(y)<1&&co>.62)L.push(`đầu ${k} choán ${(co*100).toFixed(0)}% chiều cao khung`);}
+  if(!ten.size){const[che,ai]=ban(n,.25,'#');if(che>=4&&ai==='cảnh vật')L.push('cảnh vật chắn giữa máy và chỗ nhìn');}
+  Lan.push(L);}
+  const ca=Lan[0].map(x=>x.split(' ').slice(0,3).join(' ')).filter(k=>Lan[1].some(x=>x.startsWith(k)));if(ca.length||Lan.some(l=>l.some(x=>x.includes('choán'))))R.push({canh:ci+1,goc:gi,t:+g.t.toFixed(2),dai:+(t1-g.t).toFixed(2),kieu:g.kieu||'đặt',thay:[...new Set(Lan.flat())]});}}
+ return R;};
 window.xong=1;
 </script>

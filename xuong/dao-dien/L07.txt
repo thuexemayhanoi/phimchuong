@@ -197,7 +197,7 @@ do Xâu tiền -1.4,1.2 *.8 | Bàn tính Quản Gia.tayP *.8 | -Sổ nợ | +Đ�
 [14]
 bối cảnh Làng đêm | khuya
 vai Chú Hóng -2.6,.6 | Ông Trưởng Ca .6,.0 | Mèo Mướp 4.4,1.6 *.9 | Đệ tử các phái -4.4,-2.0 | +Thợ Hàn Nồi 3.4,.1
-do Tờ rơi tranh cử Chú Hóng.tayP *.8 | -Hồ dán | -Đèn lồng | +Biển chữ .6,.35,.0 *1.15 #to "BẦU TÔI/dán đè lên đây" | +Biển chữ -1.2,-.2 *.9 #t1 "BẦU TÔI" | +Biển chữ 2.6,-.7 *.9 #t2 "BẦU TÔI NỮA"
+do Tờ rơi tranh cử Chú Hóng.tayP *.8 | -Hồ dán | -Đèn lồng | +Biển chữ .6,.5,.0 *.66 #to "BẦU TÔI/dán đè lên đây" | +Biển chữ -1.2,-.2 *.9 #t1 "BẦU TÔI" | +Biển chữ 2.6,-.7 *.9 #t2 "BẦU TÔI NỮA"
 "^" #to:ẩn ; #t1:ẩn ; #t2:ẩn ; Ông Trưởng Ca:ẩn ; máy rộng .0,2.5,8.6 ; Chú Hóng:rón -1.4,.7~2.4 ; Thợ Hàn Nồi:rón 2.5,.0~2.4
 "Nhóm này dán" #t1:hiện ; bụi @-1.2,.5,.0 *.8 ; Chú Hóng:gõ ; máy trung Chú Hóng,#t1 goc=6 ; tiếng AT160 -6
 "thì nhóm kia" #t2:hiện ; bụi @2.6,.5,-.3 *.8 ; Thợ Hàn Nồi:gõ ; máy trung Thợ Hàn Nồi,#t2 goc=-6

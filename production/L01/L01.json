@@ -1,0 +1,102 @@
+{
+  "id": "L01",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "Ngày cả làng có võ: uống nước giếng xong là bay | Phim hoạt hình hài Làng Chưởng",
+  "description": "Một ngôi sao rơi trúng cái giếng làng. Sáng ra, ai uống nước giếng cũng bỗng nhiên có võ: ông gánh nước bay lên ngọn cây, thầy đồ viết chữ nào chữ đó bỏ chạy, còn Tèo thì ngắm một đằng đánh trúng một nẻo. Vui được đúng ba ngày, rồi cái chợ nổ tung, làng bên sang kiện và quan huyện về lấp giếng. Hết nước thì có hết võ không? Câu hỏi của cu Hỏi làm cả làng phải đứng lại nghĩ.\n\nĐây là tập mở đầu của Làng Chưởng, ngôi làng mà mỗi người có một môn võ từ chính nghề của mình.\n\nNội dung theo chương:\n0:00 Ngôi sao rơi xuống giếng\n1:18 Vui như hội\n2:45 Cái chợ nổ tung\n3:47 Mái bay, làng bên kiện\n4:38 Quan huyện về lập biên bản\n5:37 Ngày hết võ\n6:55 Cướp tới\n8:18 Cái giếng ở đâu\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "phim hoạt hình hài",
+  "keywords": [
+    "phim hoạt hình hài",
+    "hoạt hình võ thuật",
+    "phim hoạt hình 3d việt nam",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "truyện cười kiếm hiệp",
+    "phim chưởng hài",
+    "hoạt hình hài hước cho cả nhà",
+    "tèo một chiêu",
+    "bà bán cá",
+    "chuyện làng quê vui",
+    "kiếm hiệp hài"
+  ],
+  "tags": [
+    "phim hoạt hình hài",
+    "hoạt hình võ thuật",
+    "phim hoạt hình 3d việt nam",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "truyện cười kiếm hiệp",
+    "phim chưởng hài",
+    "hoạt hình hài hước cho cả nhà",
+    "tèo một chiêu",
+    "bà bán cá",
+    "chuyện làng quê vui",
+    "kiếm hiệp hài"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Ngôi sao rơi xuống giếng"
+    },
+    {
+      "time": "1:18",
+      "seconds": 78.4,
+      "title": "Vui như hội"
+    },
+    {
+      "time": "2:45",
+      "seconds": 165.8,
+      "title": "Cái chợ nổ tung"
+    },
+    {
+      "time": "3:47",
+      "seconds": 227.2,
+      "title": "Mái bay, làng bên kiện"
+    },
+    {
+      "time": "4:38",
+      "seconds": 278.5,
+      "title": "Quan huyện về lập biên bản"
+    },
+    {
+      "time": "5:37",
+      "seconds": 337.6,
+      "title": "Ngày hết võ"
+    },
+    {
+      "time": "6:55",
+      "seconds": 415.9,
+      "title": "Cướp tới"
+    },
+    {
+      "time": "8:18",
+      "seconds": 498.3,
+      "title": "Cái giếng ở đâu"
+    }
+  ],
+  "duration_seconds": 608.8,
+  "scheduled_day": 1,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L01.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L01.mp4",
+  "video_bytes": 322351054,
+  "video_sha256": "1a0f57ca7f75b1e1ad82efdd26b39b8cf5545342b9af36e75ccb9ad633ee7b42",
+  "subtitle_file": "L01.srt",
+  "thumbnail_file": "L01.jpg",
+  "qa_status": "OWNER_REVIEW"
+}

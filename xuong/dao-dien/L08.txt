@@ -123,7 +123,7 @@ do -Rèm che | -Khăn bịt mắt | Đống nón 2.7,-.6 *.7 | Bát thuốc Th�
 "Ông Nón bán" máy trung Ông Nón goc=-12 ; Ông Nón:vẫy ; Ông Nón:mặt vui
 "Có nhà treo" Ông Nón:mặt ngu ; máy rộng .0,2.0,7 ; hơi @-.4,.1,1.5 *1.2 ~5
 "Nửa đêm cả nhà" Bà Xôi:chạy -1.0,1.4~.5 ; Bà Xôi:mặt het ; kho Mặt đỏ bốc khói @Bà Xôi *.9 ~2.4 ; máy trung Bà Xôi goc=-6
-"Có người đào" máy toan Chú Hóng,Ông Nón goc=-6 ; Chú Hóng:cúi ; bụi @1.6,.1,.9 *1.0 ; tiếng AT160 -8
+"Có người đào" máy đặt 1.5,1.7,5.0 1.9,.95,.3 1.6,1.6,4.5 1.9,.95,.3 f=44 ; Chú Hóng:cúi ; bụi @1.6,.1,.9 *1.0 ; tiếng AT160 -8
 "thì gặp người" Chú Hóng:giật mình~.8 ; Chú Hóng:mặt ngo ; Ông Nón:mặt ngo ; Ông Nón:nhìn Chú Hóng
 "Bệnh này tôi" máy can Thầy Lang goc=10 ; Thầy Lang:lắc đầu ; Thầy Lang:mặt buon
 "Có ai đứng nhìn" Thầy Lang:nhìn quanh~1.4 ; máy day Thầy Lang goc=-6
@@ -174,7 +174,7 @@ do -Sách bí kíp | Chõng tre .6,.6 *1.1 #ch | +Đùi gà Tèo.tayP *1.1 #dui 
 "Nó là chưởng" máy can Râu Cong goc=-10 ; Râu Cong:mặt lac ; Râu Cong:lắc đầu
 "Rồi Râu Cong" #dui:ẩn ; Râu Cong:ngáp ; máy can Râu Cong goc=6 ; tiếng AT141 -4
 "Hai thầy trò ngồi" #ch:hiện ; Tèo:bay 1.35,.38,-.3~.1 ; Râu Cong:bay -1.35,.38,-.1~.1 ; Tèo:ngồi ghế ; Râu Cong:ngồi ghế ; Tèo:quay -70~.1 ; Râu Cong:quay 70~.1 ; Tèo:mặt ngu ; Râu Cong:mặt ngu ; máy đặt .42,1.9,3.8 .54,1.25,.66 f=46
-"Một con ruồi" #ruoi:hiện ; #ruoi:trôi .05,-.42,-.3~1.6 ; máy can Râu Cong goc=12 ; tiếng AT079 -14
+"Một con ruồi" #ruoi:hiện ; #ruoi:trôi .05,-.42,-.3~1.6 ; máy can Râu Cong goc=12 ; tiếng AT280 -16
 "nó cũng mệt" máy lui Tèo,Râu Cong goc=0
 
 [12]
@@ -252,8 +252,8 @@ vai Thầy Đồ -1.4,-.5 | Cu Hỏi .2,1.1 | Trò Thước -1.3,1.2 | Trò Ph�
 do Bàn học tre .2,1.9 *.7 | -Sách chữ nho | -Khăn bịt mắt | +Tủ gỗ 2.4,-.7 *1.25 #tu | +Bàn học tre -1.3,2.0 *.7 | +Bàn học tre 1.6,2.0 *.7 | +Biển chữ -2.4,-.7 *.7 #ch2 "NGỦ/NGỦ/NGỦ"
 "^" #ch2:ẩn ; Cu Hỏi:mặt ngo ; Trò Thước:mặt ngo ; Trò Phấn:mặt ngo ; máy rộng .1,2.1,7.2
 "Thầy Đồ viết" Thầy Đồ:viết ; Thầy Đồ:quay 180~.3 ; máy trung Thầy Đồ goc=10
-"Thầy viết hết" #ch2:hiện ; Thầy Đồ:đi -2.0,-.1~1 ; máy toan Thầy Đồ goc=-8
-"rồi viết lên lưng" Thầy Đồ:đi -1.4,.5~.8 ; Thầy Đồ:viết ; Trò Thước:mặt ngu ; máy trung Trò Thước,Thầy Đồ goc=6
+"Thầy viết hết" #ch2:hiện ; Thầy Đồ:đi -1.9,-.1~1 ; máy đặt -.9,1.9,4.6 -1.9,1.1,-.5 -1.0,1.8,4.2 -1.9,1.1,-.5 f=42
+"rồi viết lên lưng" Thầy Đồ:đi -1.4,.5~.8 ; Thầy Đồ:viết ; Trò Thước:mặt ngu ; máy trung Trò Thước,Thầy Đồ goc=12
 "Thầy ơi Vì" máy can Cu Hỏi goc=-10 ; Cu Hỏi:mặt buon ; Cu Hỏi:nhìn Thầy Đồ
 "Thầy Đồ quay lại" Thầy Đồ:quay 0~.3 ; Thầy Đồ:mặt ngut ; Thầy Đồ:gật đầu ; máy can Thầy Đồ goc=8
 "rồi đi thẳng" Thầy Đồ:đi 2.4,-.2~1.8 ; máy lia Thầy Đồ goc=-4

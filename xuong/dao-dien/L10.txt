@@ -291,7 +291,7 @@ do -Bút lông to | -Bản đồ làng | Nến -1.9,1.5 #nen | +Bản đồ sàn
 "Thầy không tính" Thầy Đồ:mặt hoe ; Thầy Đồ:nhìn xuống ; máy day Thầy Đồ goc=-4
 "Cu Hỏi không" Cu Hỏi:đi .5,.9~1.2 ; Cu Hỏi:ngồi ; máy toan Thầy Đồ,Cu Hỏi goc=4
 "Rồi nó nghe" Cu Hỏi:mặt ngo ; Cu Hỏi:nhìn phải ; máy can Cu Hỏi goc=-10
-"!Ụ MÒOO" rung .05 ; tiếng AT068 -2 ; Cu Hỏi:đứng ; Thầy Đồ:nhìn phải ; Thầy Đồ:mặt ngo ; máy toan Cu Hỏi,Thầy Đồ goc=-6
+"!Ụ MÒOO" rung .05 ; tiếng AL028 -2 ; Cu Hỏi:đứng ; Thầy Đồ:nhìn phải ; Thầy Đồ:mặt ngo ; máy toan Cu Hỏi,Thầy Đồ goc=-6
 
 [18]
 gio đêm sương

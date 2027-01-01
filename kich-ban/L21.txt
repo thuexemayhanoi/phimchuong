@@ -15,7 +15,7 @@ Người mở hàng là Ông Ve Chai. Ông có một chiêu bẻ cong thìa, h�
 Bá Hộ (quyết đoán): Năm chục đồng!
 Năm chục đồng mua được một con lợn. Cả chợ nín thở. Ông Ve Chai áp tay vào miệng hũ. Một làn khói vàng chui ra khỏi vai ông, chui tọt vào trong. Quản Gia đậy nắp, dán nhãn, ghi sổ.
 Ông Ve Chai vươn vai thử. Người nhẹ hơn một chút, túi nặng hơn rất nhiều.
-Ông Ve Chai (vui): Ủa, chẳng đau gì hết bà con ơi!
+Ông Ve Chai (vui): Ơ, chẳng đau gì hết bà con ơi!
 
 # Ai cũng bán
 ## Chợ phiên, trưa | Bá Hộ, Quản Gia, Bác Gạo, Cô Hai Rau Răm, Bà Ru Cháu, Ông Quạt, Đám dân làng | Vé số thứ tự, Hũ chiêu dán nhãn, Xâu tiền | Hàng người dài, Công lực bay ra
@@ -26,7 +26,7 @@ Mà lạ lắm. Bán một nửa rồi, nhìn nửa còn lại, nó cứ lẻ lo
 
 ## Võ đường, chiều | Đệ tử các phái, Đệ Tử Cả, Quản Gia | Cờ các phái, Phiếu cầm, Đai các màu | Giấy bay, Công lực bay ra
 Tới lượt các môn phái. Phái Ngủ Trưa bán nguyên gói, kèm theo bốn chục cái chiếu. Phái Quạt thanh lý cuối mùa. Có phái bán xong mới nhớ ra chưởng môn đi vắng chưa về.
-Đệ Tử Cả (lo lắng): Anh Quản Gia, tụi tôi bán hết chiêu rồi thì tụi tôi là phái gì?
+Đệ Tử Cả (lo lắng): Anh Quản Gia, chúng tôi bán hết chiêu rồi thì chúng tôi là phái gì?
 Quản Gia lật sổ, liếm ngón tay, tra một lúc.
 Quản Gia (bình tĩnh): Là phái có tiền.
 ## Lớp Thầy Đồ, chiều | Thầy Đồ, Trò Mực, Cu Hỏi, Trẻ con làng | Bút lông to, Giấy dó, Xâu tiền | Chữ mực bay, Công lực bay ra
@@ -43,7 +43,7 @@ Quản Gia (bình tĩnh): Dạ, trong sổ em ghi là đang thương lượng.
 Bá Hộ tới tận nhà Tèo. Ông soi cái tay phải của Tèo bằng kính lúp, soi rất lâu.
 Bá Hộ (mỉa mai): Chưởng này lệch. Hàng lỗi. Ta trả hai hào.
 Tèo (buồn): Hai hào thôi ạ?
-Tèo nhìn cái tay. Nó đánh trật từ hồi nào tới giờ. Nó làm Tèo ăn cơm một mình cả tháng trời. Bán quách đi, mai ngồi ăn chung với người ta cho vui.
+Tèo nhìn cái tay. Nó đánh trật từ xưa nay. Nó làm Tèo ăn cơm một mình cả tháng trời. Bán quách đi, mai ngồi ăn chung với người ta cho vui.
 Râu Cong ngồi ở góc nhà, im lặng nãy giờ. Ông cũng vừa bán xong. Ông trả được đúng một chủ nợ trong mười bốn người.
 (Tèo áp tay vào miệng hũ. Khói cam chui vào. Cái hũ giật mình, lệch sang một bên)
 Chưởng của Tèo chui vào cái hũ thứ chín trăm chín mươi chín. Cái hũ giật mình, lăn lệch qua một bên.
@@ -67,7 +67,7 @@ Bá Hộ (vui): Quản Gia! Giờ ai là người mạnh nhất thiên hạ?
 Quản Gia (bình tĩnh): Dạ, là ông chủ. Theo sổ sách thì vậy.
 Bá Hộ cười khà khà. Ông đi tới đi lui. Ông ôm thử một hũ. Ông áp tai vào nghe, tiếng chưởng ù ù bên trong, nghe như tiếng biển.
 Rồi ông chợt dừng lại. Ông gãi đầu.
-Bá Hộ (tò mò): Mà… mở ra thì xài làm sao?
+Bá Hộ (tò mò): Mà… mở ra thì dùng làm sao?
 ## Nhà Bá Hộ, đêm | Bá Hộ, Quản Gia | Hũ chiêu dán nhãn, Gương, Cọc gỗ tập | Chiêu thoát khỏi hũ, Chữ Z ngủ, Bay văng
 (Bá Hộ đứng tấn trước gương, bụng chắn mất tầm nhìn xuống chân)
 Đêm đó ông thử. Ông chọn hũ rẻ nhất, hé nắp một chút, hít một hơi. Ông nhấc chân lên cho giống cao thủ. Ông nhìn xuống. Ông không thấy chân đâu. Ông ngã.
@@ -95,7 +95,7 @@ Con chó đi ngang, nhìn cọng hành, lắc đầu, đi tiếp.
 ## Cổng làng, đêm | Lính Đầu Nón, Hắc Y Nhân | Đèn dầu, Mõ canh | Gió mát
 Đêm xuống, Lính Đầu Nón gác cổng. Anh cũng bán mất gậy tuần rồi, giờ cầm cái chổi cho có.
 Hắc Y Nhân đi ngang, thấy cổng làng vắng, thấy người gác ôm chổi run cầm cập. Hắn đứng một lúc, rồi thở dài.
-Hắc Y Nhân (bình tĩnh): Thế này thì trộm cũng ngại vào. Anh cài then lại giùm tôi cái.
+Hắc Y Nhân (bình tĩnh): Thế này thì trộm cũng ngại vào. Anh cài then lại hộ tôi cái.
 Nhưng không phải tên trộm nào cũng biết ngại.
 
 # Cướp ngửi thấy mùi tiền
@@ -115,7 +115,7 @@ Cổng đổ. Ba trăm tên cướp tràn vào, cười vang. Cướp Râu Xanh 
 Không có gì xảy ra. Cả bọn cười ầm lên.
 
 ## Sân đình, trưa | Cướp Râu Xanh, Toán cướp, Bác Gạo, Bà Ru Cháu, Tèo, Đám dân làng | Bao tiền cướp, Xâu tiền, Xe bò | Tiền bay
-Chúng lấy tiền trước. Rồi lấy gạo. Lấy nồi. Lấy cái võng của Bà Ru Cháu, đứa nhỏ còn nằm trong đó, bà phải chạy theo giằng lại.
+Chúng lấy tiền trước. Rồi lấy gạo. Lấy nồi. Lấy cái võng của Bà Ru Cháu, đứa bé còn nằm trong đó, bà phải chạy theo giằng lại.
 Bác Gạo đứng chắn trước cửa nhà, không có võ, chỉ có cái thân. Người ta xô bác ngã. Bác lại đứng lên.
 Tiền bán võ, cuối cùng chúng lấy sạch, không sót một đồng. Kể cả hai hào của Tèo. Mà lúc đó, chẳng ai tiếc tiền nữa.
 Tèo (quyết đoán): Mọi người giữ chân chúng. Em đi tìm Bá Hộ!
@@ -134,12 +134,12 @@ Cướp Râu Xanh cũng khựng lại. Hắn biết trong đó có gì.
 Bá Hộ giơ hũ thứ nhất lên. Ông đọc nhãn: chưởng bao gạo, năm mươi đồng. Ông nhăn mặt. Ông đổi hũ khác. Gió mùa đông, bảy mươi đồng. Mắt ông rơm rớm.
 Bá Hộ (lo lắng): Quản Gia! Tìm cho ta cái nào rẻ rẻ!
 Quản Gia (căng thẳng): Dạ bẻ cong thìa! Mà cũng năm chục!
-Cướp Râu Xanh ngồi xuống đất, chống cằm chờ. Hắn nói với đàn em: ổng không ném đâu. Ta biết ổng mười năm nay. Có lần rớt một đồng xuống ao, ổng thuê người tát ao hết ba đồng.
+Cướp Râu Xanh ngồi xuống đất, chống cằm chờ. Hắn nói với đàn em: ông ấy không ném đâu. Ta biết ông ấy mười năm nay. Có lần rơi một đồng xuống ao, ông ấy thuê người tát ao hết ba đồng.
 
 ## Kho Tập Đoàn, trưa | Bá Hộ, Tèo, Cướp Râu Xanh, Quản Gia, Đám dân làng | Hũ chiêu dán nhãn | Tay run, Nước mắt phun
 Tèo (buồn): Ông ơi. Ông mua hết võ của cả làng, mà ông không dám dùng. Vậy thì nó có khác gì cái hũ không đâu?
 Bá Hộ ôm chặt hai cái hũ. Ông nhìn xuống. Lần đầu tiên, ông thấy người ta đứng kín cửa kho mà không phải để bán, cũng không phải để mua.
-Bá Hộ (buồn): Ta biết chứ. Mà hồi nhỏ nhà ta nghèo lắm. Ta quen rồi. Cái gì vô tay ta là ta không mở ra được nữa.
+Bá Hộ (buồn): Ta biết chứ. Mà hồi bé nhà ta nghèo lắm. Ta quen rồi. Cái gì vào tay ta là ta không mở ra được nữa.
 (Ngoài cửa kho có tiếng gánh kẽo kẹt)
 
 # Cú ném
@@ -196,10 +196,10 @@ Bá Hộ gật gù. Lạ ghê, ông thấy đói bụng, mà không thấy đau 
 ## Kho Tập Đoàn, tối | Bá Hộ, Đám dân làng, Bác Gạo, Cô Hai Rau Răm, Tèo, Bà Bán Cá | Mâm cơm, Đèn lồng, Hũ nội công | Hào quang nhạt
 (Dân làng kéo tới, mỗi người bưng một món)
 Ngoài cửa có tiếng chân. Dân làng kéo tới, người bưng nồi, người bưng rau. Bá Hộ lùi lại, tưởng họ tới đòi.
-Bác Gạo (ấm áp): Năm chục đồng của ông tụi tôi chưa trả được. Thôi, để trả dần bằng cơm.
+Bác Gạo (ấm áp): Năm chục đồng của ông chúng tôi chưa trả được. Thôi, để trả dần bằng cơm.
 Cô Hai đặt xuống rổ rau. Bà Bán Cá đặt xuống con cá trắm, rồi chìa tay ra.
 Bà Bán Cá (bình tĩnh): Còn năm hào kia?
-Cả kho cười ầm. Bá Hộ lục khắp người, lục ra được đúng một đồng cuối cùng. Ông cầm nó, nhìn nó một lúc. Rồi ông đặt vào tay bà, không đòi thối lại.
+Cả kho cười ầm. Bá Hộ lục khắp người, lục ra được đúng một đồng cuối cùng. Ông cầm nó, nhìn nó một lúc. Rồi ông đặt vào tay bà, không đòi trả lại tiền thừa.
 Cất trong kho thì của gì cũng chỉ là cái hũ. Phải có người dùng nó, nó mới là võ.
 
 ## Chợ phiên, sáng hôm sau | Bá Hộ, Quản Gia, Tèo, Cu Hỏi, Gà, Đám dân làng | Biển thu mua, Hũ nội công | Dấu hỏi quanh đầu
@@ -207,5 +207,5 @@ Sáng hôm sau, tấm biển được gỡ xuống. Tèo đi ngang, thấy Bá H
 Cu Hỏi (tò mò): Ông ơi, vì sao ông chưa bỏ nghề ạ?
 Bá Hộ (vui): Bỏ gì! Ta nghĩ ra rồi. Mua thì ai cũng bán. Vậy từ nay, ta cho thuê!
 (Tấm biển mới hiện ra: CHO THUÊ KHO TRỐNG. Bên trong kho, một cái hũ nhỏ không nhãn khẽ lắc lư)
-Ông không để ý, ở góc kho còn sót lại một cái hũ nhỏ xíu, không dán nhãn. Nó đang lắc lư. Hồi nãy, Gà đi ngang, có ợ vào trong đó một cái.
-Trời ơi, ai đậy cái nắp đó lại giùm đi! Bà con đăng ký kênh Võ Lâm Luận Kiếm, rồi mình cùng lùi ra xa một chút nhé!
+Ông không để ý, ở góc kho còn sót lại một cái hũ nhỏ xíu, không dán nhãn. Nó đang lắc lư. Lúc nãy, Gà đi ngang, có ợ vào trong đó một cái.
+Trời ơi, ai đậy cái nắp đó lại hộ đi! Bà con đăng ký kênh Võ Lâm Luận Kiếm, rồi mình cùng lùi ra xa một chút nhé!

@@ -4,7 +4,7 @@ L12 | Thách đấu làng bên
 ## Cổng làng, sáng | Trưởng Làng Bên, Dân làng bên, Minh chủ, Đám dân làng | Thư thách đấu, Cờ hội, Xâu tiền | Khói giận
 (Trưởng Làng Bên dẫn một đoàn người, trống cờ rầm rộ, đứng chắn trước cổng làng)
 Làng tôi với làng bên cách nhau có một con sông. Cách nhau một con sông, mà so nhau từ cái giếng tới con gà.
-Trưởng Làng Bên (mỉa mai): Nghe nói làng bên đây có võ. Sao tôi đi ngang toàn thấy người bay vô bụi không vậy?
+Trưởng Làng Bên (mỉa mai): Nghe nói làng bên đây có võ. Sao tôi đi ngang toàn thấy người bay vào bụi không vậy?
 Minh chủ đỏ mặt. Câu đó đúng quá, nên ông càng đỏ.
 Trưởng Làng Bên (đe dọa): Đấu ba trận! Bên nào thua, phải đổi tên làng. Thua thì làng này sẽ tên là… Làng Nhì!
 
@@ -44,15 +44,15 @@ Hai ông ngồi nghĩ mãi, quen ở đâu. Ngoài cửa sổ có tiếng Bà B�
 
 ## Đường làng, rạng sáng | Đám dân làng, Bà Bán Cá, Cụ Trầu, Trẻ con làng, Chú Cờ | Cờ hội, Trống đình, Giỏ đi chợ, Gói xôi | Hàng người dài, Sương mơ
 Trời chưa sáng, cả làng đã lên đường. Người đội trống, người vác cờ. Chú Cờ đi trước, vướng gió, cờ quấn kín người, trông như cái bánh chưng biết đi.
-Bà Bán Cá cũng đi theo cho vui. Bà ít khi ra khỏi bến sông. Bà mang theo rổ rau, định ngồi coi rồi vặt cho đỡ phí thì giờ.
-Bà Bán Cá (ấm áp): Bên đó, tôi có thằng cháu. Mấy năm rồi không thấy về. Không biết nó có đi coi không.
+Bà Bán Cá cũng đi theo cho vui. Bà ít khi ra khỏi bến sông. Bà mang theo rổ rau, định ngồi xem rồi vặt cho đỡ phí thì giờ.
+Bà Bán Cá (ấm áp): Bên đó, tôi có thằng cháu. Mấy năm rồi không thấy về. Không biết nó có đi xem không.
 Người ta đang lo đánh nhau, nghe câu được câu chăng, ừ một tiếng rồi đi tiếp.
 
 # Trận một
 ## Võ đài, sáng | Ông Đô Vật, Dân làng bên, Trưởng Làng Bên, Minh chủ, Cô Bảy, Đám dân làng | Bảng điểm, Cờ hội, Chiếu vật, Trống đình | Đám đông hò reo
 (Võ đài dựng giữa sông, hai bên bờ hai màu cờ, người đông nghẹt)
 Võ đài dựng ngay giữa sông, cho công bằng. Hai bên bờ, hai làng, hai màu cờ.
-Cô Bảy (vui): Loa làng xin tường thuật! Trận một! Bên ta, Ông Đô Vật, nặng một trăm ký… lô mét! À quên!
+Cô Bảy (vui): Loa làng xin tường thuật! Trận một! Bên ta, Ông Đô Vật, nặng một trăm ki… lô mét! À quên!
 Ông Đô Vật bước ra, rung cả sàn. Bên kia là một anh ốm nhom, tay không, ướt sũng, tự giới thiệu là người bắt cá.
 Ông Đô Vật cười hiền. Ông bảo thôi để tôi nhẹ tay.
 
@@ -69,7 +69,7 @@ Làng bên một điểm.
 Bên kia sông người ta reo như sấm. Trưởng Làng Bên đứng dậy, chống nạnh.
 Trưởng Làng Bên (vui): Làng Nhì ơi! Có cần tôi cho mượn người không?
 Minh chủ bóp cái ấn kêu răng rắc. Trẻ con hai làng đứng hai bờ lè lưỡi với nhau. Có đứa lè lâu quá, mỏi, rụt lại không được.
-Bà Bán Cá ngồi ở hàng cuối, đang vặt rau. Bà hỏi người bên cạnh, hôm nay họ đánh nhau vì chuyện gì. Người ta bảo vì cái tên làng. Bà nói vậy hả, rồi bà vặt rau tiếp.
+Bà Bán Cá ngồi ở hàng cuối, đang vặt rau. Bà hỏi người bên cạnh, hôm nay họ đánh nhau vì chuyện gì. Người ta bảo vì cái tên làng. Bà nói thế à, rồi bà vặt rau tiếp.
 
 # Trận hai
 ## Võ đài, chiều | Tèo, Thầy Toán, Cô Bảy, Trưởng Làng Bên, Đám dân làng | Bàn tính, Bảng điểm, Trống đình | Chưởng cam lệch, Số đếm bay
@@ -91,14 +91,14 @@ Làng bên hai điểm.
 ## Bến sông, chiều tối | Tèo, Cu Hỏi, Bác Gạo, Ông Đô Vật | Khăn lau, Băng cá nhân, Bát cháo | Gió mát, Lá khô lăn
 Tèo ngồi bó gối ở bến sông, nhìn sang bờ bên kia đèn đuốc sáng trưng. Ông Đô Vật ngồi bên cạnh, người còn mùi lươn.
 Tèo (buồn): Tại con mà làng mình sắp mất tên.
-Cu Hỏi (tò mò): Anh Tèo ơi, tên làng mình là gì vậy ạ?
+Cu Hỏi (tò mò): Anh Tèo ơi, tên làng mình là gì thế ạ?
 Tèo há miệng. Ông Đô Vật há miệng. Người ta gọi là làng mình, làng tôi, làng ta. Còn cái tên thật, ba người nghĩ mãi, không ai chắc.
 Ông Đô Vật (lo lắng): Hình như… tôi có nghe ông nội nói một lần.
 
 ## Làng bên, tối | Cháu Bà Bán Cá, Trưởng Làng Bên, Dân làng bên | Dao phay, Đèn lồng, Mâm cỗ | Hai dao lóe sáng, Gió mát
 Bên kia sông, người ta đang mừng công sớm. Rượu thịt ê hề. Trưởng Làng Bên vỗ vai chàng trai đánh hai dao.
 Trưởng Làng Bên (vui): Mai cậu thắng trận nữa, ta đúc tượng cậu ở cổng làng!
-Chàng trai cười, mà mắt cứ nhìn qua sông. Bên đó có một cái bếp nhỏ còn sáng đèn. Anh nhìn hoài.
+Chàng trai cười, mà mắt cứ nhìn qua sông. Bên đó có một cái bếp nhỏ còn sáng đèn. Anh nhìn mãi.
 Anh về phòng, mài hai con dao. Trên cán dao có khắc một con cá, nét khắc vụng về. Con dao này là quà của bà, hồi anh sáu tuổi. Bà dặn, giỏi hay không giỏi cũng được, chặt thì nhớ coi chừng tay.
 
 # Ba trăm đồng
@@ -142,7 +142,7 @@ Con Gà ngạc nhiên lắm. Nó gáy tiếng thứ hai. Anh xẻ làm bốn. N�
 ## Võ đài, trưa | Gà, Cháu Bà Bán Cá, Trưởng Làng Bên, Trẻ con làng, Minh chủ | Dây diều, Dao phay, Cờ hội | Bóng diều hâu, Mồ hôi hột
 Hai bên ngang sức. Cho tới lúc có một cái bóng đen lướt qua mặt đài.
 (Một con diều giấy hình chim bay qua, bóng in lên sàn)
-Con diều của đứa nhỏ làng bên. Nhưng con Gà chỉ nhìn cái bóng. Mà cái bóng thì giống diều hâu lắm.
+Con diều của đứa bé làng bên. Nhưng con Gà chỉ nhìn cái bóng. Mà cái bóng thì giống diều hâu lắm.
 Nó đứng im một giây. Cái mào xẹp xuống. Rồi sáu mươi năm công lực chạy chui vào dưới áo Minh chủ.
 Minh chủ (sợ hãi): Ra đi! Diều giấy! Diều giấy thôi mà Gà ơi!
 Trên khán đài, làng bên đếm. Mười. Chín. Tám.
@@ -156,10 +156,10 @@ Trưởng Làng Bên (vui): Năm! Bốn!
 # Bà gọi về ăn cơm
 ## Võ đài, trưa | Bà Bán Cá, Cháu Bà Bán Cá, Đám dân làng, Dân làng bên | Giỏ đi chợ, Dao phay | Đứng hình, Gió mát
 Bà Bán Cá (bình tĩnh): Thằng Cu Tí đó hả?
-Chàng trai trên đài cứng người. Hai con dao ngừng quay. Mặt anh tái mét, như đứa nhỏ bị bắt gặp đang trèo cây.
+Chàng trai trên đài cứng người. Hai con dao ngừng quay. Mặt anh tái mét, như đứa bé bị bắt gặp đang trèo cây.
 Cháu Bà Bán Cá (sợ hãi): Bà… bà ngoại?
-Hai bờ sông im phăng phắc. Dao Thớt Đời Hai. Hèn gì nghe quen.
-Bà Bán Cá (bình tĩnh): Trưa nắng vầy, không nón không mũ. Xuống đây. Về ăn cơm.
+Hai bờ sông im phăng phắc. Dao Thớt Đời Hai. Hèn nào nghe quen.
+Bà Bán Cá (bình tĩnh): Trưa nắng thế này, không nón không mũ. Xuống đây. Về ăn cơm.
 
 ## Võ đài, trưa | Cháu Bà Bán Cá, Trưởng Làng Bên, Bà Bán Cá, Minh chủ, Dân làng bên | Dao phay, Bảng điểm, Giỏ đi chợ | Mồ hôi hột, Cười lăn
 Cháu Bà Bán Cá (lo lắng): Bà ơi, con đang thi đấu. Còn ba giây nữa là con thắng.
@@ -167,7 +167,7 @@ Trưởng Làng Bên (căng thẳng): Đúng rồi! Đứng yên đó! Ba!
 Bà không nói gì. Bà chỉ nhìn. Cái nhìn đó, ai từng có bà ngoại thì biết. Nó không giận. Nó chỉ hỏi con có nghe bà nói gì không.
 Chàng trai nhìn Trưởng Làng. Nhìn bà. Nhìn con dao.
 !TÕM!
-Anh nhảy luôn xuống sông, bơi vào bờ, chạy tới xách rổ rau cho bà. Trên đài trống không. Trọng tài Cụ Đếm đếm tới hai, rồi quên số kế tiếp.
+Anh nhảy luôn xuống sông, bơi vào bờ, chạy tới xách rổ rau cho bà. Trên đài trống không. Trọng tài Cụ Đếm đếm tới hai, rồi quên số tiếp theo.
 
 ## Bến sông, trưa | Trưởng Làng Bên, Minh chủ, Cụ Đếm, Thầy Toán, Đám dân làng, Dân làng bên | Bảng điểm, Bàn tính, Biển hiệu phái | Chữ cãi nhau bay, Dấu hỏi quanh đầu
 Cả hai bên cùng ùa ra cãi. Bên này nói đối thủ bỏ trận. Bên kia nói con Gà chạy trước.
@@ -177,8 +177,8 @@ Người ta chạy đi tìm. Cả hai làng, mấy trăm người, kéo nhau đi
 
 ## Đường làng, trưa | Đám dân làng, Dân làng bên, Trưởng Làng Bên, Minh chủ, Hai Ông Ngõ | Cờ hội, Giỏ đi chợ | Hàng người dài, Nắng gắt, Dấu chân sáng
 Hai làng đi chung một đường mà không thèm nhìn nhau. Bên trái cờ đỏ, bên phải cờ xanh. Đường thì hẹp. Đi một lúc, vai chạm vai.
-Có ông làng bên vấp cục đá, có ông làng tôi đỡ. Đỡ xong mới nhớ ra, vội buông. Ông kia ngã thiệt.
-Hai Ông Ngõ (mỉa mai): Tụi tôi ghét nhau bốn chục năm, mà có đỡ thì đỡ cho trót. Mấy người ghét nhau còn non quá.
+Có ông làng bên vấp cục đá, có ông làng tôi đỡ. Đỡ xong mới nhớ ra, vội buông. Ông kia ngã thật.
+Hai Ông Ngõ (mỉa mai): Chúng tôi ghét nhau bốn chục năm, mà có đỡ thì đỡ cho trót. Mấy người ghét nhau còn non quá.
 Trẻ con thì đã lẫn vào nhau từ lâu. Đứa cờ xanh cầm nhầm cờ đỏ. Đứa cờ đỏ đang được đứa cờ xanh cõng.
 
 # Mâm cơm
@@ -195,7 +195,7 @@ Trưởng Làng Bên (giận dữ): Anh kia! Ra ngoài…
 Mùi cá kho bay qua mũi ông. Câu nói gãy làm đôi.
 !ỌC!
 Bụng ông kêu. Bụng Minh chủ kêu đáp lại. Từ sáng tới giờ lo đánh nhau, chưa ai ăn gì cả.
-Bà Bán Cá (bình tĩnh): Đông dữ vậy. Thôi, ai đứng gần thì lấy giùm tôi chồng bát. Ai rảnh thì nhặt thêm rau.
+Bà Bán Cá (bình tĩnh): Đông thế. Thôi, ai đứng gần thì lấy hộ tôi chồng bát. Ai rảnh thì nhặt thêm rau.
 
 ## Bến sông, chiều | Đám dân làng, Dân làng bên, Bà Bán Cá, Cháu Bà Bán Cá, Bà Xôi | Cá to, Dao phay, Mâm cỗ, Bếp than | Khói bếp, Chưởng tách sông, Hai dao lóe sáng
 Một mâm không đủ. Người ta dọn ra bến. Hai bà cháu đứng cạnh nhau, chặt cá.
@@ -212,7 +212,7 @@ Thầy Toán (vui): Ba nồi cơm chia cho sáu trăm người. Kết quả là�
 # Tên làng
 ## Bến sông, hoàng hôn | Trưởng Làng Bên, Minh chủ, Cụ Trầu, Bà Bán Cá, Đám dân làng | Chén chè, Biển hiệu phái, Trầu cau | Gió mát, Hồi tưởng màu cũ
 Trưởng Làng Bên ngồi cạnh Minh chủ, hai ông cùng xỉa răng, cùng nhìn sông.
-Trưởng Làng Bên (bình tĩnh): Thôi, bỏ vụ đổi tên đi. Mà này, làng ông tên gì vậy?
+Trưởng Làng Bên (bình tĩnh): Thôi, bỏ vụ đổi tên đi. Mà này, làng ông tên gì thế?
 Minh chủ ú ớ. Ông quay sang Cụ Trầu cầu cứu. Cụ nhai trầu, nhìn hai bờ sông một lúc.
 Cụ Trầu (bình tĩnh): Hồi tôi còn nhỏ, làm gì có hai làng. Có một làng thôi. Sông đổi dòng, chảy vào giữa. Nhà ai ở bên nào thì ở luôn bên đó.
 Hai ông trưởng làng quay sang nhìn nhau.
@@ -224,7 +224,7 @@ So nhau hơn thua, thì con sông cứ rộng mãi. Mà chỉ cần có một ng
 
 ## Bến sông, sáng hôm sau | Cháu Bà Bán Cá, Bà Bán Cá, Cu Hỏi, Gà | Sạp cá, Dao phay, Cầu ván, Giỏ đi chợ | Chưởng tách sông, Nước bắn
 Từ đó, sáng nào chàng trai cũng chạy qua cầu phụ bà dọn hàng.
-Cháu Bà Bán Cá (tò mò): Bà ơi, cái chiêu lúc bà chặt cá đó… bà học của ai vậy?
+Cháu Bà Bán Cá (tò mò): Bà ơi, cái chiêu lúc bà chặt cá đó… bà học của ai thế?
 Cả bến đứng hình. Con Gà ngừng mổ. Cu Hỏi nhảy vào bịt miệng anh, mà với không tới.
 Bà Bán Cá (tò mò): Chiêu gì con?
 Chết rồi, chết rồi! Cả làng ơi chạy ra đánh lạc hướng mau! Đăng ký kênh Võ Lâm Luận Kiếm đi bạn, rồi cùng hét lên với tôi: mây hôm nay đẹp quá!

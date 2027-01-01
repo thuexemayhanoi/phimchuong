@@ -20,3 +20,7 @@ python3 cong-cu/soat-kich-ban.py S033 L01   # soát vài bài
 ```
 
 Thời lượng do máy ước tính từ tốc độ đọc đo trên 100 Shorts của Bi, chưa phải thời lượng giọng thật.
+
+## Cách nói
+
+Phần lớn giọng nhân vật là giọng Bắc, nên lời viết theo cách nói chung, nghiêng về miền Bắc: nhé, này, vào, thật, hộ, xem, quả, lợn. Chạy `python3 cong-cu/chuan-tieng.py kich-ban/S001.txt` để đổi những từ miền Nam lỡ viết.

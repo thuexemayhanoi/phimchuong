@@ -69,7 +69,7 @@ Ba ứng viên cùng lúc tìm ra bến sông. Ai cũng biết Bà Bán Cá mạ
 Bá Hộ (vui): Bà theo ta đi! Ta mua hết sạp cá này!
 Bà Xôi (quyết đoán): Chị theo em! Mình là đàn bà với nhau!
 Bà nhìn ba lá cờ. Bà cầm lên, vò vò, thử xem vải có thấm nước không.
-Bà Bán Cá (bình tĩnh): Vải này lau thớt được nè. Ba người cho tôi hả? Cảm ơn nha.
+Bà Bán Cá (bình tĩnh): Vải này lau thớt được này. Ba người cho tôi hả? Cảm ơn nhé.
 Ba người lủi thủi đi về, mỗi người một ngả. Sau lưng họ, con sông tách ra rồi khép lại.
 
 # Mua phiếu
@@ -109,7 +109,7 @@ Xôi bay. Nồi bay. Chưởng xanh, chưởng đỏ, chưởng tiền. Ông M�
 Họ đánh từ võ đường ra sân, từ sân vào trong đình. Ai cũng muốn giành cái hòm phiếu. Mười bốn luồng chưởng cùng bay về một chỗ.
 Ông Thủ Từ (sợ hãi): Đừng! Cái cột đó! Cái cột đó đỡ cả mái!
 !RẦMMM!
-(Nửa mái đình sập xuống, bụi mù mịt, nắng chiều xuyên qua lỗ hổng)
+(Nửa mái đình sập xuống, bụi mù mịt, nắng chiều xuyên qua lỗ không)
 Nửa mái đình sập xuống. Mái đình ba trăm tuổi. Nơi cả làng cưới, cả làng giỗ, cả làng trú mưa.
 Bụi lắng dần. Mười bốn vị chưởng môn đứng giữa đống ngói vỡ. Không ai dám nhìn ai.
 
@@ -128,7 +128,7 @@ Con Gà ưỡn ngực đứng lên bàn. Cứ mỗi lá phiếu mở ra, nó m�
 
 ## Sân đình, trưa | Gà, Ông Thủ Từ, Cô Bảy, Bác Gạo, Đám dân làng | Hòm phiếu, Loa làng, Tờ rơi tranh cử | Nhịp tim chạy theo chỉ
 Trong bụng ai cũng phân vân. Bác Gạo cầm bút, nghĩ tới từng người.
-Người này hứa trâu. Người kia hứa trăng. Người nào cũng có xôi. Mà nghĩ kỹ lại, mười bữa nay, có ai trong số đó ghé hỏi bác câu nào đâu.
+Người này hứa trâu. Người kia hứa trăng. Người nào cũng có xôi. Mà nghĩ kỹ lại, mười hôm nay, có ai trong số đó ghé hỏi bác câu nào đâu.
 Rồi bác nhớ ra. Có. Có một đứa. Hôm kia trời lạnh, nó tới, leo lên đùi bác nằm, nằm cả buổi chiều. Nó chẳng hứa gì cả.
 Ở cuối danh sách, dòng thứ mười bốn, có một dấu chân nhỏ.
 Bác Gạo cười một mình. Bác khoanh vào đó.
@@ -152,7 +152,7 @@ Bà cụ bảo, hôm tôi ốm, mấy vị bận dán tờ rơi. Nó vào nằm 
 (Con mèo ngồi trên ghế minh chủ, mũ rèm trùm xuống tận mũi)
 Luật là luật. Người ta đội mũ cho nó. Cái mũ trùm xuống tận mũi, nó ngồi im trong đó, chỉ thấy hai cái ria.
 Minh chủ cũ đứng nhìn cái ghế. Ông cắn môi. Rồi ông bước tới, chỉnh lại cái mũ cho nó khỏi che mắt.
-Minh chủ (buồn): Ngồi lâu đau lưng đó nha Mướp.
+Minh chủ (buồn): Ngồi lâu đau lưng đó nhé Mướp.
 Ông Thủ Từ hỏi tân Minh chủ có lời gì muốn nói với bà con không. Cả làng nín thở. Con mèo há miệng ra. Nó ngáp.
 Ba trăm người vỗ tay rầm rầm. Diễn văn hay nhất từ trước tới giờ. Ngắn.
 
@@ -195,7 +195,7 @@ Lạ một chỗ, không có ai chỉ thị, mà việc gì cũng có người l
 ## Đường làng, đêm | Minh chủ, Mèo đội mũ minh chủ, Cu Hỏi | Đèn lồng, Sổ dài | Trăng nồi đồng, Gió mát
 Cu Hỏi núp sau bụi chuối, nhận ra người đó ngay.
 Cu Hỏi (tò mò): Ông ơi, ông đâu còn làm Minh chủ nữa. Vì sao ông còn đi tuần ạ?
-Ông giật mình, suýt rớt cái đèn. Ông lúng túng giấu quyển sổ ra sau lưng.
+Ông giật mình, suýt rơi cái đèn. Ông lúng túng giấu quyển sổ ra sau lưng.
 Minh chủ (lo lắng): À… ta quen chân rồi. Không đi, ta ngủ không được.
 Con mèo ngồi trên bờ tường, mũ lệch một bên. Nó nhìn ông một lúc lâu. Rồi nó nhảy xuống, đi bên cạnh ông, đủ ba vòng.
 
@@ -216,4 +216,4 @@ Người hứa nhiều thì mình nhớ lời họ. Người ngồi xuống cạ
 Chỉ còn một chuyện chưa ai tính. Ông Thủ Từ xé tờ lịch hôm nay, lật mặt sau.
 Ông Thủ Từ (lo lắng): Chết rồi. Mai là bầu chức Phó.
 Cô Bảy (vui): Loa làng thông báo! Ứng viên số một, Trâu Đồng! Ứng viên số hai… sao lại là cái chổi của ông Quét Sân?
-Cái chổi đó đang dẫn đầu rồi bà con ơi! Muốn bỏ phiếu thì đăng ký kênh Võ Lâm Luận Kiếm mau lên! Nhớ nha, ai hứa cho bạn trâu thì đừng có tin!
+Cái chổi đó đang dẫn đầu rồi bà con ơi! Muốn bỏ phiếu thì đăng ký kênh Võ Lâm Luận Kiếm mau lên! Nhớ nhé, ai hứa cho bạn trâu thì đừng có tin!

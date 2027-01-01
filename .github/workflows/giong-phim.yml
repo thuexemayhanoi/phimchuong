@@ -25,7 +25,7 @@ jobs:
           case "$so" in ''|*[!0-9]*) echo "số máy không hợp lệ"; exit 1;; esac
           [ "$so" -ge 1 ] && [ "$so" -le 8 ] || { echo "chỉ cho 1 tới 8 máy"; exit 1; }
           echo "so=$so" >> "$GITHUB_OUTPUT"
-          echo "may=$(jq -nc --argjson n "$so" '[range($n)]')" >> "$GITHUB_OUTPUT"
+          echo "may=$(jq -c '(.chi // [range(.may)]) | map(select(type=="number" and . >= 0 and . < 8))' xuong/may-chu/yeu-cau.json)" >> "$GITHUB_OUTPUT"
   thu:
     needs: chia
     runs-on: ubuntu-latest

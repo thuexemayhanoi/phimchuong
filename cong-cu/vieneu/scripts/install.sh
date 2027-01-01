@@ -58,4 +58,4 @@ print('  ✓ $DIR')"
 fi
 
 echo "… kiểm tra"
-"$PY" -I "$HERE/vieneu_tts.py" doctor --smoke >/dev/null && echo "✓ vieneu-tts sẵn sàng (offline). Python: $PY"
+"$PY" -I "$HERE/vieneu_tts.py" doctor --smoke $([ "$PRECISION" = both ] || echo --precision "$PRECISION") >/dev/null && echo "✓ vieneu-tts sẵn sàng (offline). Python: $PY"

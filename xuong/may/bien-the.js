@@ -9,6 +9,7 @@ import {NV0} from '../../tai-san/kho/lang/con-vat-lang.js';
 import {bienThe} from '../../tai-san/kho/lang/khung.js';
 import {nv,riaT,X,D1,D2} from '../../tai-san/kho/lang/nguoi-hay-gap.js';
 const T='#1a1416',TOC=`b .74,.16,.63@0,.40,-.02,.07:${T}%;b .10,.30,.34@.325,.17,-.10,.045:${T} mx;b .62,.36,.12@0,.12,-.25,.05:${T}`;
+const DAO_=s=>`c .024,.18@0,-.12,0:gd;b .22,.19,.016@${.08*s},.07,0,.01:#cfd8df~;b .22,.026,.009@${.08*s},.07,0:#ffffff~`;
 Object.assign(NV,{
  // trước ngày sao rơi: tay Tèo chưa phát sáng
  'Tèo chưa có võ':bienThe(NV['Tèo'],{them:[]}),
@@ -17,6 +18,8 @@ Object.assign(NV,{
  // lúc đặt mũ rèm xuống: vẫn áo minh chủ, đầu trần tóc bạc
  'Minh chủ đầu trần':bienThe(NV['Minh chủ'],{dauThem:TOC.replaceAll(T,'#a9a6a8')}),
  'Gà thường':NV0['Gà mái'],'Trâu thường':NV0['Trâu chuồng'],'Ếch':NV0['Ếch'],
+ // kịch bản L09, L12, L50 đều kể đây là một chàng trai: giữ nón lá nhỏ, ủng vàng, tạp dề, hai con dao; tóc ngắn, áo xanh, người lớn
+ 'Cháu Bà Bán Cá':nv({k:'g',ti:1.06,da:D1,ao:'#4f86c6',vien:'#1f3f6e',lot:'#f7f0df',quan:'#26262c',dai:'khong',toc:'tóc ngắn rẽ ngôi',ung:1,giay:'#ffc62e',m:'cuoi',mat:{may:.75,ma:1.4},vat:.18,th:'camP+camT',d:'k .49,.27,18@0,.635,-.02:#e3c97e;c .495,.022@0,.635,-.02:#b98a30',b:'b .46,.36,.05@0,-.13,.215/-5,0,0,.03:#f0e2c0%;b .30,.14,.04@0,.18,.20/4,0,0,.02:#f0e2c0%;e .16,.07,.02,3@0,-.10,.245/-5,0,0:#4fa6c9;b .05,.07,.02@.10,-.10,.245/0,0,45,.01:#4fa6c9',p:DAO_(1),t:DAO_(-1)}),
  // tách riêng hai ông trong ngõ nhỏ để họ còn đánh nhau, đi riêng, nắm áo nhau
  'Ông Ngõ Cam':nv({k:'g',da:D2,ao:'#c9562a',vien:'#5a2412',lot:'#ffe9c0',quan:'#4a3a30',dai:'#33241c',toc:'đầu hói',tocMau:X,m:'gian',d:riaT(X)}),
  'Ông Ngõ Xanh':nv({k:'r',da:D1,ao:'#3a6ab5',vien:'#1c3460',lot:'#e4edf8',quan:'#33343c',dai:'#1c2030',toc:'tóc vuốt ngược',tocMau:X,m:'gian',mat:{ng:.7}}),

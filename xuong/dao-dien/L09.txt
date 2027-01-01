@@ -283,7 +283,7 @@ do Mâm giỗ 2.9,.3 *.9 | -Dao phay | +Chõng tre -.1,.5 *1.1 | +Tạp dề 9,-
 "mà sao lần" Cháu Bà Bán Cá:gật đầu ; Cháu Bà Bán Cá:mặt ngo
 "Tại bà mạnh" máy can Tèo goc=10 ; Tèo:mặt buon
 "Hồi bé tôi" máy can Cháu Bà Bán Cá goc=-8 ; Cháu Bà Bán Cá:mặt ngut ; kho Hồi tưởng màu cũ @.6,1.9,-.5 *1.1 ~6
-"Có lần dì" máy trung Cháu Bà Bán Cá goc=6
+"Có lần bà" máy trung Cháu Bà Bán Cá goc=6
 "Hôm đó tôi" Cháu Bà Bán Cá:nhìn xuống ; Cháu Bà Bán Cá:cầm đồ ; máy can Cháu Bà Bán Cá goc=10
 "Tèo nhìn xuống" Tèo:cầm đồ ; Tèo:nhìn xuống ; Tèo:mặt ngo ; máy trung Tèo goc=-8
 "Xưa nay nó" máy can Tèo goc=8 ; Tèo:mặt lo

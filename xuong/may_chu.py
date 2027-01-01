@@ -29,6 +29,7 @@ def lay(phim):
     if w['conclusion'] != 'success': sys.exit(1)
     D = P / 'ra/doan'; shutil.rmtree(D, ignore_errors=True); D.mkdir(parents=True); chay('gh', 'run', 'download', str(w['id']), '-R', KHO, '-D', str(D / 't'))
     for f in (D / 't').rglob('*.mp4'): shutil.move(str(f), D / f.name)
-    shutil.rmtree(D / 't'); ghep.main(P); chay('git', 'push', '-q', 'origin', '--delete', Y['nhanh'])
+    shutil.rmtree(D / 't'); ghep.main(P)
+    if subprocess.run(['git', 'push', '-q', 'origin', '--delete', Y['nhanh']], cwd=G, capture_output=True).returncode: print('LƯU Ý: chưa xóa được nhánh tạm', Y['nhanh'], '- xóa tay trên GitHub, hoặc để đó, lần quay sau sẽ ghi đè.')
 if __name__ == '__main__':
     a = sys.argv[1:]; may = a[a.index('--may') + 1] if '--may' in a else 4; {'gui': lambda: gui(a[1], may), 'lay': lambda: lay(a[1])}[a[0]]()

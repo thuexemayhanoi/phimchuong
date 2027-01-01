@@ -5,6 +5,9 @@ window.P=P;window.S=S;
 window.khung=async(t,w,h,N=3,q=.93,tl=1)=>{M??=new MayPhim(w,h,2048);M.co(w,h,N,tl);await S.dung(S.canhTai(t));S.dat(t,w/h);const may={...S.may,...(S.sangGoc||{})};// màn trập không được mở vắt qua nhát cắt: nếu không hai góc máy sẽ chồng lên nhau trong một khung
  const cat=S.gocTai(t)[1]-2e-4;const el=M.khung(S.Q.sc,S.Q.cam,may,N,i=>{if(i)S.dat(Math.max(t,Math.min(t+i*TRAP/N/P.fps,cat)),w/h);},S.Q.c.g,S.i+':'+S.gi);return q?el.toDataURL('image/jpeg',q):0;};
 window.tenMay=()=>{const g=M.R.getContext();return g.getParameter(g.getExtension('WEBGL_debug_renderer_info')?.UNMASKED_RENDERER_WEBGL||g.RENDERER);};
-window.soat=async(a,b,asp)=>{const R=[];for(let k=a;k<b;k++){const t=k/P.fps+1e-4;await S.dung(S.canhTai(t));R.push(S.do(t,asp));}return R;};
+window.soat=async(a,b,asp)=>{const R=[];for(let k=a;k<b;k++){const t=k/P.fps+1e-4;await S.dung(S.canhTai(t));R.push(S.do(t,asp));}
+ // cùng một giây phải ra cùng một hình, dù trước đó vẽ giây nào: nhảy lại vài khung theo thứ tự ngược rồi so tọa độ
+ for(let i=R.length-1;i>=0;i-=17){const x=R[i],t=(a+i)/P.fps+1e-4;if(S.canhTai(t)!==S.i)break;const y=S.do(t,asp);for(const v in x.vai)for(const q in x.vai[v]){const A=x.vai[v][q],B=y.vai[v][q];if(Array.isArray(A)&&Math.hypot(...A.map((z,j)=>z-B[j]))>.0006){lech.push({t:x.t,ai:v,khop:q,met:+Math.hypot(...A.map((z,j)=>z-B[j])).toFixed(4)});break;}}if(Math.hypot(...x.may.map((z,j)=>z-y.may[j]))>.0006)lech.push({t:x.t,ai:'máy quay'});}
+ return R;};const lech=window.lech=[];
 window.xong=1;
 </script>

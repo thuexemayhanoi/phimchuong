@@ -32,8 +32,28 @@ Khâu nào xong rồi thì bỏ qua, ngắt giữa chừng chạy lại là nố
 - `may-quay.js`: máy quay đi thật trong không gian; 12 kiểu có sẵn hoặc tự đặt khóa; bám người, rung có chủ đích.
 - `hieu-ung.js`: chưởng, tụ lực, nổ, vệt lao, hào quang, chữ khối, CTA; `kho:<tên>` gọi 243 hiệu ứng của Làng Chưởng.
 - `san-khau.js`: dựng cảnh một lần, diễn lại đúng mọi thứ của giây bất kỳ. Cùng một giây luôn ra cùng một hình.
-- `may-chup.js`: nhòe chuyển động thật bằng cách vẽ nhiều thời điểm trong một khung; `giam-luoi.js` bớt lưới cho đám đông và cây.
+- `may-chup.js`: mỗi khung là ba hình ở ba thời điểm, lệch nhau một phần điểm ảnh, rồi ghép lại: vừa nhòe chuyển động thật vừa mịn cạnh. `giam-luoi.js` bớt lưới cho đám đông và cây.
 - `co-nguoi.js`, `luat-co-tuong.js`: bàn cờ người và bộ kiểm luật cờ tướng. Nước sai luật là dừng, không dựng.
+
+## Quay nhanh tới đâu
+
+Đo ngày 01/01/2027 trên máy 2 nhân, 8 GB, clip cờ người 900 khung 1080×1920:
+
+| | Trước | Nay |
+|---|---|---|
+| Một khung | 2,5 giây | 0,71 giây |
+| Cả clip 30 giây | 37 phút | 10 phút 41 giây |
+| Giống bản chuẩn 15 mẫu (PSNR, cao hơn là tốt hơn) | 31,9 dB | 34,5 dB |
+
+Một Short 168 giây vì vậy mất khoảng 1 giờ quay, phim dài 10 phút khoảng 3 giờ rưỡi.
+
+Ba nguyên nhân chậm đã sửa, đều tìm ra bằng cách đo từng công đoạn:
+
+1. Khử răng cưa 4 mẫu của trình vẽ CPU làm mỗi điểm ảnh bị tô hai lần và tắt việc bỏ qua điểm bị che. Nay vẽ ba hình lệch nhau ở cỡ 75% rồi ghép.
+2. Mỗi khung vẽ lại bóng của cả làng. Nay bóng của cảnh đứng yên được giữ theo góc máy, chỉ vẽ thêm bóng của người và vật động, đám đông đổ bóng bằng lưới thưa.
+3. three.js xếp vật theo chất liệu nên tô cả phần bị che. Nay vẽ từ gần ra xa.
+
+`--net` quay bốn hình đủ cỡ, chậm khoảng gấp đôi, dành cho cảnh có nhiều chữ nhỏ.
 
 ## Viết `kich.json`
 

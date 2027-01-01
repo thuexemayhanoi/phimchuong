@@ -83,8 +83,8 @@
   {
    "ten": "Quay bằng CPU",
    "trang_thai": "XONG",
-   "bang_chung": "Không card đồ họa, không API. Nối tiếp được, chia máy được (--phan), quay lại riêng một đoạn (--lai), Chrome chết thì tự mở lại.",
-   "con_thieu": "Chậm: đo thật 2,5 giây một khung 1080×1920 trên máy 2 nhân. Xem mục xung đột số 1."
+   "bang_chung": "Không card đồ họa, không API. Nối tiếp được, chia máy được (--phan), quay lại riêng một đoạn (--lai), Chrome chết thì tự mở lại. Đo ngày 01/01/2027: 0,71 giây một khung 1080×1920 trên máy 2 nhân (trước đó 2,5).",
+   "con_thieu": "Một Short 168 giây còn khoảng 1 giờ quay. Muốn nhanh hơn thì chia máy."
   },
   {
    "ten": "Ghép MP4, phụ đề rời",
@@ -128,43 +128,48 @@
    "viec": "Khối lượng so với CPU",
    "hien_tai": "Đo thật: 2,5 giây một khung ở 1080×1920 (900 khung hết 37 phút, máy 2 nhân). Một Short 168 giây là 5.040 khung, khoảng 3 giờ rưỡi. 150 Shorts khoảng 22 ngày chạy liên tục. 50 phim dài từ 10 phút, mỗi phim 18.000 khung, khoảng 26 ngày.",
    "v1": "\"CPU-first, không bắt buộc GPU\" cho cả 200 tập",
-   "de_xuat": "Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác."
+   "de_xuat": "Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác.",
+   "ket_qua": "ĐÃ SỬA. Quay nhanh hơn 3,5 lần (0,71 giây một khung, 30 giây phim hết 10 phút 41 giây trên máy 2 nhân), hình gần bản chuẩn 15 mẫu hơn bản cũ. Chia được cho nhiều máy bằng xuong/may_chu.py. Không cần hạ phim dài xuống 720p."
   },
   {
    "viec": "Minh họa tĩnh",
    "hien_tai": "AGENTS.md mục 7 cho phép \"minh họa tĩnh có chủ ý kèm nhịp dựng phù hợp\".",
    "v1": "Cấm video một ảnh và zoom ảnh giả chuyển động.",
-   "de_xuat": "Theo V1: bỏ câu cho phép ảnh tĩnh trong AGENTS.md."
+   "de_xuat": "Theo V1: bỏ câu cho phép ảnh tĩnh trong AGENTS.md.",
+   "ket_qua": "ĐÃ SỬA. AGENTS.md mục 7 cấm ảnh tĩnh giả chuyển động; phim không qua do_dong.py là FAILED."
   },
   {
    "viec": "Điểm QA của kho",
    "hien_tai": "1.046 món hình có điểm do AI xem ảnh tĩnh chấm. 205 tiếng giữ điểm có sẵn của kho Bi, nhiều món 10/10 mà chưa ai nghe.",
    "v1": "Cấm điểm QA tự sinh.",
-   "de_xuat": "Giữ điểm cũ nhưng ghi rõ ai chấm (đã làm ở trang Nghiệm thu). Điểm chính thức của từng tập chỉ lấy từ chủ kênh xem, nghe."
+   "de_xuat": "Giữ điểm cũ nhưng ghi rõ ai chấm (đã làm ở trang Nghiệm thu). Điểm chính thức của từng tập chỉ lấy từ chủ kênh xem, nghe.",
+   "ket_qua": "ĐÃ SỬA. AGENTS.md mục 7: điểm chính thức chỉ lấy từ chủ kênh hoặc người được giao; điểm AI cũ giữ để tham khảo, ghi rõ ai chấm."
   },
   {
    "viec": "Clip cờ tướng nằm ngoài Matrix",
    "hien_tai": "Matrix chỉ có S001–S150 dài 160–175 giây và L01–L50. Clip này 30 giây.",
    "v1": "Không áp dụng",
-   "de_xuat": "Coi là phim thử engine, không tính vào 200 tập. Muốn làm tiếp cờ người thì mở mã riêng, ví dụ C01."
+   "de_xuat": "Coi là phim thử engine, không tính vào 200 tập. Muốn làm tiếp cờ người thì mở mã riêng, ví dụ C01.",
+   "ket_qua": "ĐÃ SỬA. Clip cờ là phim thử engine, không tính vào 200 ID. Repo này chỉ làm cho Võ Lâm Luận Kiếm nên không mở mã cờ."
   },
   {
    "viec": "Kênh đăng clip cờ tướng",
    "hien_tai": "CTA trong clip mời đăng ký Võ Lâm Luận Kiếm, theo AGENTS.md. Chủ kênh còn có kênh cờ riêng.",
    "v1": "Không áp dụng",
-   "de_xuat": "Đăng ở Võ Lâm Luận Kiếm. Muốn đăng kênh cờ thì chỉ cần thay câu CTA và quay lại 4 giây cuối."
+   "de_xuat": "Đăng ở Võ Lâm Luận Kiếm. Muốn đăng kênh cờ thì chỉ cần thay câu CTA và quay lại 4 giây cuối.",
+   "ket_qua": "ĐÃ SỬA. Không đăng clip cờ lên Võ Lâm Luận Kiếm. Đem sang kênh cờ thì phải thay lời và chữ mời đăng ký."
   },
   {
    "viec": "Chuẩn của kho mượn",
    "hien_tai": "youtube-phimtruong làm người thật 24 fps; hoathinh có phim ngang 16:9. Làng Chưởng là người khối, 30 fps, Shorts dọc.",
    "v1": "\"Tận dụng /hoathinh và /youtube-phimtruong\"",
-   "de_xuat": "Chỉ mượn cách làm, giữ kiểu hình và 30 fps của Làng Chưởng."
+   "de_xuat": "Chỉ mượn cách làm, giữ kiểu hình và 30 fps của Làng Chưởng.",
+   "ket_qua": "ĐÃ SỬA. AGENTS.md mục 1: chỉ mượn cách làm, giữ nhân vật khối và 30 khung hình mỗi giây."
   }
  ],
  "viec_ke_tiep": [
   "Chủ kênh gửi bản gốc ULTRA STUDIO V1 (nếu có) để đối chiếu lại 20 hạng mục.",
   "Chủ kênh xem clip cờ người, chấm vào qa-xem.json hoặc nhắn điểm.",
-  "Chủ kênh quyết 6 chỗ xung đột.",
   "Khi có lệnh sản xuất: làm trọn S002 trước làm mẫu, rồi mới tới lô 1.",
   "Làm công cụ ảnh bìa và JSON SEO trước khi giao tập đầu tiên.",
   "Làm lại HU082, HU199; nghe chấm 255 tiếng và nhạc."

@@ -1,0 +1,22 @@
+# Kịch bản
+
+Mỗi bài một tệp: `S001.txt` đến `S150.txt` là Shorts (2 phút 40 đến 2 phút 55), `L01.txt` đến `L50.txt` là phim dài (10 đến 15 phút).
+
+```
+S033 | Tiêu đề, trùng với Excel
+
+## Bối cảnh, lúc nào | Nhân vật | Đồ vật | Hiệu ứng, động tác
+(Chỉ dẫn hình, không đọc thành tiếng)
+Dòng thường là lời người kể, đọc bằng giọng MC Bi.
+Tèo (lo lắng): Lời nhân vật, đọc bằng giọng trong tai-san/giong-doc/vai.json, trong ngoặc là cảm xúc.
+!BÙM!    chữ tiếng động hiện to trên hình
+```
+
+Phim dài có thêm dòng `# Tên chương`. Câu cuối bài nào cũng là lời mời đăng ký kênh Võ Lâm Luận Kiếm.
+
+```sh
+python3 cong-cu/soat-kich-ban.py            # soát tất cả, ghi kich-ban/thieu.json: món kịch bản cần mà kho chưa có
+python3 cong-cu/soat-kich-ban.py S033 L01   # soát vài bài
+```
+
+Thời lượng do máy ước tính từ tốc độ đọc đo trên 100 Shorts của Bi, chưa phải thời lượng giọng thật.

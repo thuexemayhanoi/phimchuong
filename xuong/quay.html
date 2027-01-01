@@ -2,8 +2,8 @@
 import * as L from '/tai-san/kho/loi.js';await L.napChu();const{SanKhau}=await import('/xuong/may/san-khau.js'),{MayPhim}=await import('/xuong/may/may-chup.js');
 const P=await(await fetch('/phim.json')).json(),S=new SanKhau(P);let M;const TRAP=.5;   // màn trập mở nửa khung (180 độ)
 window.P=P;window.S=S;
-window.khung=async(t,w,h,N=2,q=.93)=>{M??=new MayPhim(w,h,2048);M.co(w,h);await S.dung(S.canhTai(t));S.dat(t,w/h);const may={...S.may,...(S.sangGoc||{})};// màn trập không được mở vắt qua nhát cắt: nếu không hai góc máy sẽ chồng lên nhau trong một khung
- const cat=S.gocTai(t)[1]-2e-4;const el=M.khung(S.Q.sc,S.Q.cam,may,N,i=>{if(i)S.dat(Math.max(t,Math.min(t+i*TRAP/N/P.fps,cat)),w/h);});return q?el.toDataURL('image/jpeg',q):0;};
+window.khung=async(t,w,h,N=3,q=.93,tl=1)=>{M??=new MayPhim(w,h,2048);M.co(w,h,N,tl);await S.dung(S.canhTai(t));S.dat(t,w/h);const may={...S.may,...(S.sangGoc||{})};// màn trập không được mở vắt qua nhát cắt: nếu không hai góc máy sẽ chồng lên nhau trong một khung
+ const cat=S.gocTai(t)[1]-2e-4;const el=M.khung(S.Q.sc,S.Q.cam,may,N,i=>{if(i)S.dat(Math.max(t,Math.min(t+i*TRAP/N/P.fps,cat)),w/h);},S.Q.c.g,S.i+':'+S.gi);return q?el.toDataURL('image/jpeg',q):0;};
 window.soat=async(a,b,asp)=>{const R=[];for(let k=a;k<b;k++){const t=k/P.fps+1e-4;await S.dung(S.canhTai(t));R.push(S.do(t,asp));}return R;};
 window.xong=1;
 </script>

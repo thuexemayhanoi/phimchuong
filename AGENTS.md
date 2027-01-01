@@ -117,8 +117,9 @@ JSON phải parse được bằng trình đọc JSON chuẩn, UTF-8, không có 
 Chủ kênh chọn ngày 01/01/2027: **dùng giọng MC của Bi cho cả video ngắn và video dài.** Quy định cũ về TTS Hải Đăng hết hiệu lực.
 
 - Cấu hình đã khóa: `tai-san/giong-bi/giong-mc.json` (chép nguyên từ `bi-video`, trạng thái đã duyệt 26/12/2026). VieNeu-TTS v3 Turbo, chạy offline trên CPU, pha Adam bựa 0,61 và Ngọc Huyền 0,39, 178 Hz. Mẫu chuẩn: `tai-san/giong-bi/mau-giong-mc.mp3`. Không tự đổi tỉ lệ pha, cao độ hay tốc độ.
-- Công cụ đọc nằm ở `bi-video/cong-cu/doc-giong-mc.py` (và `xuong/doc.py` cho dây chuyền). Toàn bộ lời kể và CTA đọc bằng giọng này, không tự rơi về giọng khác.
-- Nhân vật được nói câu ngắn bằng giọng dựng sẵn của VieNeu theo bảng đề xuất trong Excel (trang "Giọng đọc"). Bảng đó chưa được nghe duyệt, phải nghe thử trước khi dùng. Không nhân bản giọng người thật.
+- Tốc độ đọc hiện tại đã được chủ kênh nghe trên video mẫu 20 giây và chốt ngày 01/01/2027.
+- Công cụ đọc: `cong-cu/doc-giong-mc.py` trong repo này (chép từ `bi-video`, nơi có thêm `xuong/doc.py` cho dây chuyền). Toàn bộ lời kể và CTA đọc bằng giọng này, không tự rơi về giọng khác.
+- Nhân vật nói câu ngắn bằng kho giọng `tai-san/giong-doc/` (25 giọng mang từ `xalo2097`, 17 cảm xúc), đọc bằng `tai-san/giong-doc/doc-vai.py`. Nhân vật nào dùng giọng nào ghi ở `vai.json`. Bảng đó là đề xuất, chưa được chủ kênh nghe duyệt. Không nhân bản giọng người thật.
 - Độ dài lời: Short 160–175 giây khoảng 770–843 tiếng; phim dài 10–15 phút khoảng 2.660–3.990 tiếng.
 - QA JSON ghi: `mc_identity: MC_BI`, cấu hình và phiên bản thực tế, số đoạn dự kiến và số đoạn đã kiểm, `tts_voice_match`, `tts_no_fallback`, `tts_cta_voice_match`, `tts_evidence`. Thiếu bằng chứng thì HOLD.
 - Khi đăng phải bật nhãn nội dung tổng hợp của YouTube và ghi trong mô tả là giọng AI.

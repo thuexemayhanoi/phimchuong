@@ -74,7 +74,7 @@ do -Cờ các phái | Bảng công lực -.6,-1.5 *1.25 #bang
 "Ta mà ra tay" Râu Cong:phất tay ; Râu Cong:mặt liec ; máy can Râu Cong goc=10
 "thôi ta không" Râu Cong:khoanh tay ; Râu Cong:mặt kieu ; Tèo:mặt ngu
 "Ba người cùng" Ông Đô Vật:quay 170~.5 ; Đệ Tử Cả:quay 180~.5 ; Râu Cong:quay 190~.5 ; máy đặt .0,1.7,4.6 -.5,1.2,-1.4 f=46
-"Hàng trên cùng" máy can #bang goc=0
+"Hàng trên cùng" máy đặt -.6,1.9,.6 -.6,1.5,-1.5 -.6,1.8,.35 -.6,1.5,-1.5 f=52
 "Cả làng không" máy toan Minh chủ,Tèo goc=-8 ; Minh chủ:mặt so ; Minh chủ:lắc đầu
 "Giờ hàng đó" sao @-.6,2.2,-1.3 *1.0 ; máy day #bang goc=0 ; tiếng AT165 -6
 
@@ -118,7 +118,7 @@ do Sạp cá trống .9,.0 *1.1 #sap | Bát bún Cô Bún.tayP *1.0 | -Mâm cơm
 "Người ta đứng" Cu Hỏi:đi .0,.4~1 ; Bác Gạo:đi -.6,.9~1 ; Cô Bún:đi -1.5,.9~1.2 ; Cô Bún:mặt buon ; Bác Gạo:mặt buon ; Bà Xôi:đi -2.5,.6~1.2 ; máy rộng .6,2.2,7.8
 "Ai cũng cầm" máy toan Bác Gạo,Cu Hỏi,Cô Bún goc=8 ; Cu Hỏi:mặt buon
 "Mới biết ngày" máy trung #sap,Mèo Mướp goc=0 ; hào quang @.9,1.0,-.3 màu=#ffe7b0,#fff6da *.9 ~4
-"mà chẳng ai" máy lui #sap goc=0
+"mà chẳng ai" máy đặt .5,2.3,6.4 .6,1.0,.0 .4,2.5,7.2 .6,1.0,.0 f=42
 
 [7]
 vai Hai Ông Ngõ .0,.5 | -Bà Ru Cháu | -Thầy Lang | +Cu Hỏi 1.5,1.5 | +Ông Ngõ Cam -.62,.55 | +Ông Ngõ Xanh .50,.5
@@ -369,7 +369,7 @@ do Đao mẻ Cướp Râu Xanh.tayP *1.1 | Ghế minh chủ 1.6,-.6 *1.05 | Tạ
 "Đứng yên" gió @-3.2,1.0,.6 *1.0 ; tiếng AT445 -6
 "Hắn nheo mắt" Cướp Râu Xanh:mặt ngo ; Cướp Râu Xanh:nhìn Tèo ; máy can Cướp Râu Xanh goc=-10
 "Hắn chỉ thấy" máy quavai Cướp Râu Xanh,Tèo
-"Chân hắn tự" Cướp Râu Xanh:lùi ; Cướp Râu Xanh:mặt so ; máy trung Cướp Râu Xanh goc=8
+"Chân hắn tự" Cướp Râu Xanh:đi 2.2,.15~1.2 ; Cướp Râu Xanh:mặt so ; máy trung Cướp Râu Xanh goc=8
 "Cái bóng bước" Tèo:đi -2.4,.6~.5 ; máy toan Tèo goc=10
 "Hắn lùi ba" Cướp Râu Xanh:đi 2.8,.2~.8 ; Cướp Râu Xanh:run ; Cướp Râu Xanh:mặt het
 "Cái bóng vấp" Tèo:đi -1.5,.8~.4 ; Tèo:cúi~.6 ; #non:ẩn ; #non2:hiện ; #non2:rung ; Tèo:mặt ngo ; bụi @-1.3,.1,1.0 *.7 ; tiếng AT139 -5 ; máy trung Tèo goc=-4

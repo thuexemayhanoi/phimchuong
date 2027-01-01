@@ -347,8 +347,8 @@ do -Dây thừng | -Đèn lồng | +Đường gạch 1.4,1.9,.02 *1.1 @-64 #d
 "Mắt thấy đường" Cu Hỏi:bay .3,0,.5~1 ; Bác Gạo:bay .2,0,.5~1 ; Bà Hương:bay -.2,0,-.4~1 ; Bà Xôi:bay .2,0,.4~1 ; máy rộng -.2,2.4,7.6
 "Sợi dây căng" Thầy Đồ:run ; Thầy Đồ:mặt lac ; rung .05 ; máy toan Thầy Đồ,Cu Hỏi goc=-4
 "Con trâu khựng" Trâu Đồng:mặt gian ; Trâu Đồng:lắc đầu ; máy can Trâu Đồng goc=-8
-"Bưu Tá đứng" Bưu Tá:quay 0~.4 ; Bưu Tá:đứng ; Bưu Tá:mặt buon ; máy trung Bưu Tá goc=8
-"Anh biết rõ" máy can Bưu Tá goc=-6 ; Bưu Tá:mặt gan
+"Bưu Tá đứng" Bưu Tá:đi -.5,1.75~.6 ; Bưu Tá:mặt buon ; máy trung Bưu Tá goc=8
+"Anh biết rõ" Bưu Tá:quay 0~.3 ; Bưu Tá:đứng ; máy can Bưu Tá goc=-6 ; Bưu Tá:mặt gan
 "Nhắm mắt lại Mọi" Bưu Tá:vẫy ; Bưu Tá:mặt het ; rung .05 ; máy trung Bưu Tá goc=6
 "Đừng nhìn đường" Bưu Tá:mặt gan ; Bưu Tá:lắc đầu ; máy day Bưu Tá goc=-4
 

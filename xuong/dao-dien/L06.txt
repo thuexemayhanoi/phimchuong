@@ -312,7 +312,7 @@ do Kim châm Thầy Đồ.tayP *.8 | Đèn dầu -1.9,-.2,.5 *.9 | -Sơ đồ hu
 "Từng cây kim" Thầy Đồ:điểm huyệt ; kho Kinh mạch phát sáng @Bé Út Khóc *.8 ~5 ; máy trung Thầy Đồ,Bé Út Khóc goc=4 ; tiếng AL026 -8
 "Bé Út ho" Bé Út Khóc:cúi~.8 ; máy can Bé Út Khóc goc=-4
 "Mồ hôi rịn" Bé Út Khóc:mặt nham ; Bé Út Khóc:ngồi ; kho Mồ hôi hột @Bé Út Khóc *.7 ~2
-"Bà Ru Cháu ngồi" Bà Ru Cháu:ngồi ; Bà Ru Cháu:khóc ; Bà Ru Cháu:mặt hoe ; máy trung Bà Ru Cháu,Bé Út Khóc goc=-8
+"Bà Ru Cháu ngồi" Bà Ru Cháu:ngồi ; Bà Ru Cháu:khóc ; Bà Ru Cháu:mặt hoe ; máy đặt 1.3,1.5,4.5 1.9,.85,.35 1.4,1.4,4.0 1.9,.85,.35 f=42
 "Hai ông thầy cũng" Thầy Đồ:đi -.35,1.6~.5 ; Thầy Lang:đi .5,1.6~.5 ; Thầy Đồ:ngồi ; Thầy Lang:ngồi ; máy trung Thầy Đồ,Thầy Lang goc=0 ; Thầy Đồ:mặt lac ; Thầy Lang:mặt lac
 "Hai mươi năm" máy can Thầy Đồ goc=8 ; Thầy Đồ:mặt buon ; Thầy Đồ:nhìn Thầy Lang
 "Đêm nào cũng run" máy can Thầy Lang goc=-8 ; Thầy Lang:mặt vui

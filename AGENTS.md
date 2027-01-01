@@ -159,6 +159,9 @@ Mọi Short và video dài của Võ Lâm Luận Kiếm phải có thiết kế 
 3. Trạng thái dùng: TODO, IN_PROGRESS, QA_PASS, PUBLISHED, MONITORING, BLOCKED, OWNER_REVIEW. Chỉ ghi PUBLISHED khi đã kiểm tra video công khai đúng kênh.
 4. Không ghi token hay thông tin đăng nhập vào repo, không tự phát sinh chi phí.
 
+5. Xưởng phim ở `xuong/`, cách dùng ở `xuong/README.md`. Vào việc thì đọc `CHECKPOINT.json` trước; xong một lô thì chạy `sh cong-cu/chot-lo.sh` rồi mới commit.
+6. Bản dàn cảnh do máy dịch còn dấu `"nhap": true` thì không quay bản đầy đủ.
+
 ## 9. Báo cáo
 
 Báo bằng tiếng Việt, ngắn: đã làm, đã kiểm, còn thiếu, bị chặn vì sao, lô tiếp theo. Tách rõ việc đã làm với việc mới đề xuất. Không báo hoàn thành khi chưa có bằng chứng.

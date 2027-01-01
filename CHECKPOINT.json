@@ -1,0 +1,118 @@
+{
+ "mo_ta": "Checkpoint của kho phim Làng Chưởng. Do cong-cu/checkpoint.py ghi từ trạng thái thật.",
+ "cap_nhat": "2027-01-01T19:17:20+07:00",
+ "nhanh": "xuong-phim-v1",
+ "commit_truoc": "b19dfb3cadf7fa831402cea7a4a91832388ca720",
+ "moc_ban_giao": "b19dfb3cadf7fa831402cea7a4a91832388ca720",
+ "da_xong": {
+  "kich_ban": {
+   "so": 200,
+   "loi": 0,
+   "thieu_tai_san": 0
+  },
+  "tai_san": {
+   "so": 1301,
+   "dat_tu_7_5": 1301,
+   "co_tep_va_checksum": 1301
+  },
+  "giong_vai": 25,
+  "giong_mc": "MC Bi, đã khóa",
+  "matrix": {
+   "tep": "matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx",
+   "sha256": "af057e22d43ced7fc2abf4b904235018eee0a3ebfa438754fee0da5ecea0f1e2"
+  },
+  "cu_dong_do_duoc": {
+   "Nhân vật": {
+    "tong": 132,
+    "co_cu_dong": 132
+   },
+   "Con vật": {
+    "tong": 31,
+    "co_cu_dong": 31
+   },
+   "Đám đông": {
+    "tong": 11,
+    "co_cu_dong": 11
+   },
+   "Biến thể nhân vật": {
+    "tong": 28,
+    "co_cu_dong": 28
+   },
+   "Hiệu ứng hình": {
+    "tong": 243,
+    "co_cu_dong": 241
+   },
+   "Động tác": {
+    "tong": 67,
+    "co_cu_dong": 67
+   },
+   "Đồ vật, binh khí": {
+    "tong": 480,
+    "co_cu_dong": null,
+    "ghi_chu": "món tĩnh, cử động nhờ khóa xê dịch hoặc gắn vào tay nhân vật"
+   },
+   "Bối cảnh": {
+    "tong": 54,
+    "co_cu_dong": null,
+    "ghi_chu": "món tĩnh, cử động nhờ khóa xê dịch hoặc gắn vào tay nhân vật"
+   }
+  }
+ },
+ "hang_muc_v1": {
+  "ban": "TẠM: chưa có bản gốc ULTRA STUDIO V1",
+  "XONG": 16,
+  "MỘT PHẦN": 3,
+  "CHƯA": 1
+ },
+ "phim": [],
+ "san_xuat_200_tap": {
+  "TODO": 200,
+  "ghi_chu": "Chưa có lệnh sản xuất. 200 tập vẫn TODO."
+ },
+ "cho_chu_kenh_quyet": [
+  {
+   "so": 1,
+   "viec": "Khối lượng so với CPU",
+   "de_xuat": "Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác."
+  },
+  {
+   "so": 2,
+   "viec": "Minh họa tĩnh",
+   "de_xuat": "Theo V1: bỏ câu cho phép ảnh tĩnh trong AGENTS.md."
+  },
+  {
+   "so": 3,
+   "viec": "Điểm QA của kho",
+   "de_xuat": "Giữ điểm cũ nhưng ghi rõ ai chấm (đã làm ở trang Nghiệm thu). Điểm chính thức của từng tập chỉ lấy từ chủ kênh xem, nghe."
+  },
+  {
+   "so": 4,
+   "viec": "Clip cờ tướng nằm ngoài Matrix",
+   "de_xuat": "Coi là phim thử engine, không tính vào 200 tập. Muốn làm tiếp cờ người thì mở mã riêng, ví dụ C01."
+  },
+  {
+   "so": 5,
+   "viec": "Kênh đăng clip cờ tướng",
+   "de_xuat": "Đăng ở Võ Lâm Luận Kiếm. Muốn đăng kênh cờ thì chỉ cần thay câu CTA và quay lại 4 giây cuối."
+  },
+  {
+   "so": 6,
+   "viec": "Chuẩn của kho mượn",
+   "de_xuat": "Chỉ mượn cách làm, giữ kiểu hình và 30 fps của Làng Chưởng."
+  }
+ ],
+ "viec_ke_tiep": [
+  "Chủ kênh gửi bản gốc ULTRA STUDIO V1 (nếu có) để đối chiếu lại 20 hạng mục.",
+  "Chủ kênh xem clip cờ người, chấm vào qa-xem.json hoặc nhắn điểm.",
+  "Chủ kênh quyết 6 chỗ xung đột.",
+  "Khi có lệnh sản xuất: làm trọn S002 trước làm mẫu, rồi mới tới lô 1.",
+  "Làm công cụ ảnh bìa và JSON SEO trước khi giao tập đầu tiên.",
+  "Làm lại HU082, HU199; nghe chấm 255 tiếng và nhạc."
+ ],
+ "cach_tiep_tuc": [
+  "git pull; đọc AGENTS.md, CHECKPOINT.json, docs/ULTRA-V1-KIEM-KE.md",
+  "python3 cong-cu/kiem-ke.py --soat   # kho còn nguyên không",
+  "sh xuong/lam.sh <thư mục phim>      # khâu xong rồi thì tự bỏ qua",
+  "xong một lô: sh cong-cu/chot-lo.sh, rồi commit và push"
+ ]
+}

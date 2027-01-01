@@ -37,7 +37,7 @@ CC={'A':'Phóng đại dây chuyền','B':'Hiểu nhầm, sai chữ','C':'Đảo
 US='S002 S005 S006 S013 S014 S016 S031 S033 S036 S038 S049 S053 S066 S076 S081 S094 S111 S122 S138 S150'.split();UL='L01 L21 L09 L31 L46'.split()
 SS=US+[v['id'] for v in gom.V if v['id'][0]=='S' and v['id'] not in US];LL=UL+[v['id'] for v in gom.V if v['id'][0]=='L' and v['id'] not in UL]
 LO={i:n//15+1 for n,i in enumerate(SS)}|{i:n//5+1 for n,i in enumerate(LL)};TT={i:n+1 for n,i in enumerate(SS)}|{i:n+1 for n,i in enumerate(LL)}
-tk=tr('Tổng kết');cd=tr('200 chủ đề');kb=tr('Kịch bản');bs=tr('Cần bổ sung','C46A1A');ts=tr('Tài sản','3A6AB5');tv=tr('Tài sản theo video','3A6AB5');nv=tr('Nhân vật','3A6AB5');gd=tr('Giọng đọc','4F8A3A');lo=tr('Thứ tự làm','4F8A3A');gc=tr('Ghi chú','777777')
+tk=tr('Tổng kết');cd=tr('200 chủ đề');kb=tr('Kịch bản');bs=tr('Cần bổ sung','C46A1A');ts=tr('Tài sản','3A6AB5');tv=tr('Tài sản theo video','3A6AB5');nv=tr('Nhân vật','3A6AB5');gd=tr('Giọng đọc','4F8A3A');lo=tr('Thứ tự làm','4F8A3A');nt=tr('Nghiệm thu','C46A1A');hm=tr('20 hạng mục','C46A1A');gc=tr('Ghi chú','777777')
 # ---- Tài sản theo video
 LOAI=[('nv','Nhân vật',('Nhân vật','Con vật','Đám đông')),('bt','Biến thể',('Biến thể nhân vật',)),('bc','Bối cảnh',('Bối cảnh',)),('do','Đồ vật',('Đồ vật, binh khí','Con vật')),('hu','Hiệu ứng',('Hiệu ứng hình',))]
 td(tv,'Tài sản theo từng video','Mỗi dòng là một món của một video, dùng để lọc theo mã video khi dựng. Điểm QA lấy từ trang Tài sản. Món ở trang Cần bổ sung được ghép theo chữ trong lời kịch bản.',5)
@@ -59,7 +59,11 @@ assert not thieu,thieu
 nT=R-1;tv.freeze_panes='A5';tv.auto_filter.ref=f'A4:E{nT}'
 # ---- Tài sản
 td(ts,'Kho tài sản Làng Chưởng','Một dòng một món. Cột "Số video dùng" đếm từ trang Tài sản theo video. Kết quả so với ngưỡng đặt ở trang Tổng kết (ô màu vàng).',11)
-dau(ts,4,['Mã','Nhóm','Loại','Tên','Nguồn','Số video dùng','Mô tả, ghi chú','Điểm QA','Kết quả','Cách chấm','Tệp trong repo'],[9,18,20,32,17,11,62,9,10,40,34])
+dau(ts,4,['Mã','Nhóm','Loại','Tên','Nguồn','Số video dùng','Mô tả, ghi chú','Điểm QA','Kết quả','Cách chấm','Tệp trong repo','Cử động (máy đo)','Checksum (12 ký tự đầu)'],[9,18,20,32,17,11,62,9,10,40,34,16,18])
+from pathlib import Path as P_
+DO_DONG=json.loads(P_(GOC+'/tai-san/do-chuyen-dong.json').read_text('utf8'))['mon'] if os.path.exists(GOC+'/tai-san/do-chuyen-dong.json') else {}
+MAN={m['ma']:m for m in json.loads(P_(GOC+'/manifest/tai-san.json').read_text('utf8'))['mon']} if os.path.exists(GOC+'/manifest/tai-san.json') else {}
+TINH={'Đồ vật, binh khí','Bối cảnh'}
 NEN_={d['ten'] for d in DM if d['ma'][:2]=='NV' and not d['video']}
 for i,d in enumerate(DM,5):
     mo=d.get('mo','') or ''
@@ -67,8 +71,8 @@ for i,d in enumerate(DM,5):
     if d['ma'][:2]=='DT': mo='Dùng chung cho mọi nhân vật, chọn khi viết phân cảnh.'
     for c,x in enumerate((d['ma'],d['nhom'],d['con'],d['ten'],d['nguon']),1): o(ts,i,c,x,goi=c==4)
     o(ts,i,6,f"=COUNTIF('Tài sản theo video'!$C$5:$C${nT},A{i})",giua=True,so='0;-0;-');o(ts,i,7,mo.strip(' —') or None);o(ts,i,8,d['diem'],giua=True,so='0.0',mau='0000FF')
-    o(ts,i,9,f"=IF(H{i}>='Tổng kết'!$C$5,\"ĐẠT\",\"LÀM LẠI\")",giua=True);o(ts,i,10,d['cach_cham']);o(ts,i,11,d['tep'],goi=False)
-ts.freeze_panes='E5';ts.auto_filter.ref=f'A4:K{nD}'
+    o(ts,i,9,f"=IF(H{i}>='Tổng kết'!$C$5,\"ĐẠT\",\"LÀM LẠI\")",giua=True);o(ts,i,10,d['cach_cham']);o(ts,i,11,d['tep'],goi=False);q=DO_DONG.get(d['ma']);o(ts,i,12,'CÓ' if q and q['co_cu_dong'] else 'CHƯA THẤY' if q else 'món tĩnh' if d['nhom'] in TINH else 'âm thanh' if d['nhom'] in('Âm thanh','Nhạc') else 'chưa đo',giua=True);o(ts,i,13,(MAN.get(d['ma'],{}).get('sha256') or '')[:12] or None,giua=True,goi=False)
+ts.freeze_panes='E5';ts.auto_filter.ref=f'A4:M{nD}'
 ts.conditional_formatting.add(f'I5:I{nD}',CellIsRule(operator='equal',formula=['"ĐẠT"'],fill=PatternFill('solid',bgColor='D9EAD3')));ts.conditional_formatting.add(f'I5:I{nD}',CellIsRule(operator='equal',formula=['"LÀM LẠI"'],fill=PatternFill('solid',bgColor='F4CCCC')))
 # ---- 200 chủ đề
 td(cd,'200 chủ đề: 150 Shorts và 50 phim dài','Mỗi chủ đề có luật riêng, leo thang, cú lật và câu chốt riêng. Trạng thái để TODO tới khi có lệnh sản xuất; đổi bằng danh sách chọn ở cột cuối.',12)
@@ -163,6 +167,24 @@ e=4+len(BS);d=DataValidation(type='list',formula1='"TODO,IN_PROGRESS,QA_PASS,BO_
 for k,t in enumerate(('Đợt 1','Đợt 2','Đợt 3'),1): o(bs,e+1+k,4,t,dam=True,nen=XAM);o(bs,e+1+k,5,f'=COUNTIF($B$5:$B${e},{k})',dam=True,giua=True,nen=XAM)
 o(bs,e+5,4,'TỔNG',dam=True,nen=VG);o(bs,e+5,5,f'=SUM(E{e+2}:E{e+4})',dam=True,giua=True,nen=VG)
 bs.freeze_panes='E5';bs.auto_filter.ref=f'A4:J{e}';o(bs,e+6,4,'Đã đạt QA',dam=True,nen=XAM);o(bs,e+6,5,f'=COUNTIF($H$5:$H${e},"QA_PASS")',dam=True,giua=True,nen=XAM)
+# ---- Nghiệm thu theo nhóm tài sản
+td(nt,'Nghiệm thu từng nhóm tài sản','Tách rõ ba lớp: máy đo được gì, điểm do ai chấm và chấm trên cái gì, còn thiếu bước nào. Máy không tự cho điểm.',9)
+dau(nt,4,['Nhóm','Số món','Đạt từ ngưỡng QA','Có tệp và checksum','Có cử động (máy đo)','Chưa thấy cử động','Món tĩnh hoặc âm thanh','Điểm do ai chấm, trên cái gì','Còn thiếu để gọi là nghiệm thu xong'],[28,10,14,16,16,14,18,62,62],46)
+AI='AI xem ảnh tĩnh có mã rồi chấm; chưa có người chấm';CT={'Nhân vật':(AI,'Chủ kênh xem trong phim thật'),'Con vật':(AI,'Chủ kênh xem trong phim thật'),'Đám đông':(AI,'Chủ kênh xem trong phim thật'),'Biến thể nhân vật':(AI,'Chủ kênh xem trong phim thật'),'Đồ vật, binh khí':(AI,'Thử cầm tay, đặt cảnh khi quay từng tập'),'Bối cảnh':(AI,'Xem khi máy quay đi vòng; phía sau lưng cảnh có thể trống'),'Hiệu ứng hình':(AI,'Chủ kênh xem trong phim thật'),'Động tác':(AI,'Chủ kênh xem trong phim thật'),'Âm thanh':('205 tiếng giữ điểm của kho Bi, tiếng mới do máy đo và máy nghe; chưa có người nghe','Người nghe chấm lại'),'Nhạc':('Giữ điểm của kho Bi; chưa có người nghe','Người nghe chấm lại')}
+for i,(n,_) in enumerate(G,5):
+    o(nt,i,1,n,dam=True);o(nt,i,2,f"=COUNTIF({A('B')},A{i})",giua=True,so='#,##0');o(nt,i,3,f"=COUNTIFS({A('B')},A{i},{A('H')},\">=\"&'Tổng kết'!$C$5)",giua=True,so='#,##0');o(nt,i,4,f"=COUNTIFS({A('B')},A{i},{A('M')},\"?*\")",giua=True,so='#,##0')
+    for c,k in((5,'CÓ'),(6,'CHƯA THẤY')): o(nt,i,c,f"=COUNTIFS({A('B')},A{i},{A('L')},\"{k}\")",giua=True,so='#,##0;-#,##0;-')
+    o(nt,i,7,f"=COUNTIFS({A('B')},A{i},{A('L')},\"món tĩnh\")+COUNTIFS({A('B')},A{i},{A('L')},\"âm thanh\")",giua=True,so='#,##0;-#,##0;-');o(nt,i,8,CT[n][0]);o(nt,i,9,CT[n][1])
+e=5+len(G);o(nt,e,1,'TỔNG',dam=True,nen=VG);o(nt,e,8,None,nen=VG);o(nt,e,9,None,nen=VG)
+for c in range(2,8): o(nt,e,c,f'=SUM({CL(c)}5:{CL(c)}{e-1})',dam=True,giua=True,nen=VG,so='#,##0')
+nt.freeze_panes='B5'
+# ---- 20 hạng mục
+HM=json.loads(P_(GOC+'/docs/kiem-20-muc.json').read_text('utf8'));td(hm,'20 hạng mục ULTRA STUDIO V1 (bản tạm)',HM['ghi_chu'],5);dau(hm,4,['Số','Hạng mục','Trạng thái','Bằng chứng','Còn thiếu'],[7,34,14,90,70])
+for h,m in enumerate(HM['muc'],5):
+    o(hm,h,1,h-4,giua=True);o(hm,h,2,m['ten'],dam=True);o(hm,h,3,m['trang_thai'],giua=True,nen={'XONG':'D9EAD3','MỘT PHẦN':'FFF2CC','CHƯA':'F4CCCC'}.get(m['trang_thai']));o(hm,h,4,m['bang_chung']);o(hm,h,5,m['con_thieu'] or None)
+e=5+len(HM['muc'])
+for k,t in enumerate(('XONG','MỘT PHẦN','CHƯA')): o(hm,e+1+k,2,t,dam=True,nen=XAM);o(hm,e+1+k,3,f'=COUNTIF($C$5:$C${e-1},B{e+1+k})',dam=True,giua=True,nen=XAM)
+hm.freeze_panes='C5'
 # ---- Ghi chú
 td(gc,'Ghi chú và giới hạn','Đọc trước khi dùng số liệu.',2);dau(gc,4,['Mục','Nội dung'],[30,120])
 for h,(a,b) in enumerate([('Điểm hình','Máy kiểm tra dựng không lỗi, không số hỏng, ảnh không trống. Sau đó Claude chấm bằng mắt trên ảnh tĩnh có mã. Đây chưa phải điểm khi đã vào phim.'),('Điểm tiếng mới (AL)','5 điểm đo kỹ thuật (độ lớn, đỉnh, khoảng lặng đầu, cân hai tai) và 5 điểm do mô hình nghe CED-tiny chấm xem có nhận ra đúng loại. Chưa có người nghe.'),('Điểm tiếng, nhạc dùng lại (AT, NH)','Lấy nguyên điểm QA của kho Bi. Hai tiếng của Bi dưới 7,5 (AT003, AT044) đã bỏ, thay bằng AT042 và AT336.'),('Nguồn hình','Toàn bộ dựng bằng mã three.js, không dùng ảnh hay mô hình của bên khác. 58 đồ vật và 40 động tác dùng lại từ kho Bi; 9 món hiện đại của Bi được dựng lại theo kiểu làng.'),('Âm thanh và nhạc theo video','Ghép tự động theo bối cảnh, hiệu ứng, con vật và nhóm chủ đề. Khi dựng từng phim cần chọn lại cho khớp cảnh.'),('Dàn 300 minh chủ','Mẫu dựng một nhóm, khi vào phim được nhân bản cho đủ số đông.'),('Chủ đề S139','Đã đổi sang chuyện viết thư khất nợ, vì ý cũ đùa về thư tuyệt mệnh, dễ bị hạn chế và không hợp khán giả nhỏ tuổi.'),('Chính sách YouTube','Mỗi chủ đề có cơ chế gây cười riêng để tránh bị coi là nội dung lặp khuôn. Khi viết kịch bản vẫn phải kiểm tra trùng.'),('Trạng thái sản xuất','Đã viết đủ 200 kịch bản (trang Kịch bản). Chưa dựng và chưa đăng video nào của bộ này. Cột Trạng thái đang là TODO.'),('Tài sản theo video','Trang này lập từ bảng chủ đề, cộng 94 món bổ sung ghép theo chữ trong lời kịch bản. Khi dựng thì lấy danh sách ở dòng đầu mỗi cảnh trong tệp kịch bản.')],5):

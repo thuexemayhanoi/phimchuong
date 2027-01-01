@@ -1,3 +1,5 @@
 node_modules/
 __pycache__/
 /ra/
+/xuong/thu/*/ra/
+/production/*/ra/

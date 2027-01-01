@@ -1,0 +1,602 @@
+[
+{
+"ma": "AL001",
+"ten": "Chưởng tụ lực",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Electronic music",
+"Electronic dance music"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL002",
+"ten": "Chưởng phóng ra",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Musical instrument",
+"Synthesizer"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL003",
+"ten": "Chưởng trúng đích",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Electronic music",
+"Techno"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL004",
+"ten": "Chưởng xì hơi tắt ngúm",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Synthesizer",
+"Musical instrument"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL005",
+"ten": "Hai chưởng đấu nhau",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Electronic music",
+"Synthesizer"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL006",
+"ten": "Chưởng lệch bay vòng",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Theremin",
+"Sound effect"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL007",
+"ten": "Chưởng rẽ nước",
+"ky_thuat": 5,
+"may_nghe": [
+"Sound effect",
+"Music",
+"Plop"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL008",
+"ten": "Vận công ù ù",
+"ky_thuat": 5,
+"may_nghe": [
+"Vehicle",
+"Car",
+"Rumble"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL009",
+"ten": "Thu công hạ tay",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Sound effect",
+"Synthesizer"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL010",
+"ten": "Truyền công lực",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Synthesizer",
+"Musical instrument"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL011",
+"ten": "Hút công lực xoáy",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Siren",
+"Sound effect"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL012",
+"ten": "Khinh công vút lên",
+"ky_thuat": 5,
+"may_nghe": [
+"Whoosh, swoosh, swish",
+"Music",
+"Sound effect"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL013",
+"ten": "Đáp đất nhẹ như lông",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Drum machine",
+"Sound effect"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL014",
+"ten": "Chạy trên mặt nước",
+"ky_thuat": 5,
+"may_nghe": [
+"Sound effect",
+"Boing",
+"Music"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL015",
+"ten": "Rút kiếm khỏi vỏ",
+"ky_thuat": 5,
+"may_nghe": [
+"Ding",
+"Ping",
+"Sound effect"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL016",
+"ten": "Kiếm chém gió",
+"ky_thuat": 5,
+"may_nghe": [
+"Sound effect",
+"Whoosh, swoosh, swish",
+"Flap"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL017",
+"ten": "Kiếm chạm kiếm",
+"ky_thuat": 5,
+"may_nghe": [
+"Ding",
+"Jingle, tinkle",
+"Glockenspiel"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL018",
+"ten": "Kiếm thần ngân dài",
+"ky_thuat": 5,
+"may_nghe": [
+"Sine wave",
+"Chirp tone",
+"Tuning fork"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL019",
+"ten": "Kiếm oặt xuống",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Ding",
+"Synthesizer"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL020",
+"ten": "Đao gãy rắc",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Chink, clink",
+"Glass"
+],
+"diem": 9.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL021",
+"ten": "Kim châm phóng loạt",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Sound effect",
+"Ringtone"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL022",
+"ten": "Roi rau quất vút",
+"ky_thuat": 5,
+"may_nghe": [
+"Sound effect",
+"Insect",
+"Fly, housefly"
+],
+"diem": 7.5,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL023",
+"ten": "Gậy gỗ va côm cốp",
+"ky_thuat": 5,
+"may_nghe": [
+"Wood block",
+"Music",
+"Percussion"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL024",
+"ten": "Nồi đồng úp đầu",
+"ky_thuat": 5,
+"may_nghe": [
+"Ping",
+"Ding",
+"Sound effect"
+],
+"diem": 9.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL025",
+"ten": "Nắp nồi đỡ chiêu",
+"ky_thuat": 5,
+"may_nghe": [
+"Ding",
+"Clang",
+"Sound effect"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL026",
+"ten": "Điểm huyệt tạch",
+"ky_thuat": 5,
+"may_nghe": [
+"Ding",
+"Jingle, tinkle",
+"Ringtone"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL027",
+"ten": "Gà gáy nội công",
+"ky_thuat": 5,
+"may_nghe": [
+"Chicken, rooster",
+"Crowing, cock-a-doodle-doo",
+"Fowl"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL028",
+"ten": "Trâu rống công lực",
+"ky_thuat": 5,
+"may_nghe": [
+"Cattle, bovinae",
+"Livestock, farm animals, working animals",
+"Moo"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL029",
+"ten": "Mõ làng rao việc",
+"ky_thuat": 5,
+"may_nghe": [
+"Wood block",
+"Percussion",
+"Music"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL030",
+"ten": "Trống đình ba hồi",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Drum",
+"Musical instrument"
+],
+"diem": 9.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL031",
+"ten": "Chiêng khai cuộc tỉ võ",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Sound effect",
+"Synthesizer"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL032",
+"ten": "Chuông đình ngân",
+"ky_thuat": 5,
+"may_nghe": [
+"Ding",
+"Clang",
+"Sound effect"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL033",
+"ten": "Loa làng hú và rè",
+"ky_thuat": 5,
+"may_nghe": [
+"Chant",
+"Echo",
+"Beep, bleep"
+],
+"diem": 9.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL034",
+"ten": "Mắm sôi ọc ọc",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Synthesizer",
+"Plop"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL035",
+"ten": "Mùi mắm lan tới",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Theremin",
+"Buzz"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL036",
+"ten": "Tiền đồng rơi",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Chink, clink",
+"Glockenspiel"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL037",
+"ten": "Dấu mộc đóng cộp",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Drum machine",
+"Drum"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL038",
+"ten": "Bàn tính gảy lách cách",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Musical instrument",
+"Marimba, xylophone"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL039",
+"ten": "Giấy nợ bay phần phật",
+"ky_thuat": 5,
+"may_nghe": [
+"Sanding",
+"Rub",
+"Music"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL040",
+"ten": "Phân thân bụp bụp",
+"ky_thuat": 5,
+"may_nghe": [
+"Sound effect",
+"Music",
+"Boing"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL041",
+"ten": "Bóng tổ sư hiện về",
+"ky_thuat": 5,
+"may_nghe": [
+"Glockenspiel",
+"Marimba, xylophone",
+"Mallet percussion"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL042",
+"ten": "Cửa thời gian mở",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Sonar",
+"Sound effect"
+],
+"diem": 7.5,
+"cach_cham": "máy đo; tiếng cách điệu, máy chỉ nghe ra tiếng hiệu ứng"
+},
+{
+"ma": "AL043",
+"ten": "Ngói rơi loảng xoảng",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Musical instrument",
+"Percussion"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL044",
+"ten": "Nền lò rèn đỏ lửa",
+"ky_thuat": 5,
+"may_nghe": [
+"Chink, clink",
+"Eruption",
+"Ping"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL045",
+"ten": "Vách thủng rầm",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Drum machine",
+"Electronic music"
+],
+"diem": 9.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL046",
+"ten": "Đất nứt rền",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Wood block",
+"Percussion"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL047",
+"ten": "Chữ tên chiêu hiện ra",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Drum",
+"Wood block"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL048",
+"ten": "Nhạc hiệu Võ Lâm Luận Kiếm",
+"ky_thuat": 5,
+"may_nghe": [
+"Music",
+"Wood block",
+"Harmonic"
+],
+"diem": 8.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL049",
+"ten": "Nền chợ Làng Chưởng",
+"ky_thuat": 5,
+"may_nghe": [
+"Speech",
+"Music",
+"Conversation"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+},
+{
+"ma": "AL050",
+"ten": "Nền sân đình đại hội",
+"ky_thuat": 5,
+"may_nghe": [
+"Speech",
+"Music",
+"Inside, public space"
+],
+"diem": 10.0,
+"cach_cham": "máy đo + máy nghe nhận đúng loại"
+}
+]

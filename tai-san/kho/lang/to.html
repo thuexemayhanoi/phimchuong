@@ -1,0 +1,8 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as L from '../loi.js';
+const {THREE}=L;await L.napChu();const T=await import('./tong.js');const D=await import('./chup-mau.js');window.D=D;let M;const lay=(W,H,b)=>{M=M||new L.MayChup(W,H,b||1536);M.co(W,H);return M;};
+const nap=c=>{const q=document.createElement('canvas');q.width=c.width;q.height=c.height;q.getContext('2d').drawImage(c,0,0);return q;};
+window.to=async(loai,ten,o={})=>{const W=o.W||240,H=o.H||280,cot=o.cot||8,hang=Math.ceil(ten.length/cot),ch=26;const q=document.createElement('canvas');q.width=W*cot;q.height=(H+ch)*hang;const x=q.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,q.width,q.height);const so={};for(let i=0;i<ten.length;i++){const X=(i%cot)*W,Y=Math.floor(i/cot)*(H+ch);try{const r=await D[loai](lay(W,H),ten[i],o);x.drawImage(r.anh,X,Y,W,H);so[ten[i]]=r.so||{};}catch(e){so[ten[i]]={loi:String(e.message||e).slice(0,200)};x.fillStyle='#f66';x.fillRect(X,Y,W,H);x.fillStyle='#000';x.font='13px sans-serif';x.fillText(String(e.message).slice(0,34),X+4,Y+30);}x.fillStyle='#111';x.font='600 15px Baloo,sans-serif';x.textAlign='center';x.fillText(ten[i],X+W/2,Y+H+18,W-6);x.textAlign='left';}return{u:q.toDataURL('image/jpeg',.9),so};};
+window.mot=async(loai,ten,o={})=>{const r=await D[loai](lay(o.W||480,o.H||480),ten,o);return{u:r.anh.toDataURL('image/webp',o.q||.88),so:r.so||{}};};
+window.ten={NV:Object.keys(T.NV).filter(k=>T.NV[k]),VAT:Object.keys(T.VAT),CANH:Object.keys(T.CANH),HU:Object.keys(T.HU),DT:D.tenDT};window.xong=true;
+</script>

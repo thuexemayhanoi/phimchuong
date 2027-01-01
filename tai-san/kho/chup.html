@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as L from './loi.js';import * as K from './kho.js';
+const {THREE}=L;await L.napChu();const M=new L.MayChup(320,320,1024);
+window.mon=async(ma,o={})=>{const t0=performance.now();const r=await K.anhMau(ma,M,o);return{...r,ms:Math.round(performance.now()-t0)};};
+window.xong=true;
+</script>

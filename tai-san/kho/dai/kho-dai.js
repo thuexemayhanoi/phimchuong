@@ -1,0 +1,31 @@
+// Kho phim dài: gộp mọi tệp trong thư mục này vào các bảng tra của kho cũ (VAI, SV, đồ vật, CANH, HU, DONGTAC, MAY, CHU).
+import {VAI} from '../dan-vai.js';
+import {SV} from '../con-vat.js';
+import {themVat} from '../boi-canh.js';
+import VAI1 from './vai-1.js';
+import VAI2 from './vai-2.js';
+import VAI3 from './vai-3.js';
+import CV from './con-vat.js';
+import PH from './phuc.js';
+export const DAI={VAI:{...VAI1,...VAI2,...VAI3,...PH},SV:CV};
+Object.assign(VAI,DAI.VAI);Object.assign(SV,CV);
+import VT1 from './vat-1.js';
+import VT2 from './vat-2.js';
+import VT3 from './vat-3.js';
+export const vatDai={...VT1,...VT2,...VT3};themVat(vatDai);
+import {CANH} from '../boi-canh.js';
+import CA1 from './canh-1.js';
+import CA2 from './canh-2.js';
+import CA3 from './canh-3.js';
+export const canhDai={...CA1,...CA2,...CA3};Object.assign(CANH,canhDai);
+import DIEN from './dien-canh.js';
+import {anhMayChu,TENMAY,TENCHU} from './may-chu.js';
+import {HU as anhHU} from '../canh-quay.js';
+import HI1 from './hieu-1.js';
+import {HU} from '../hieu-ung.js';
+import HI2 from './hieu-2.js';
+export const HIEU={...HI1,...HI2};Object.assign(HU,HIEU);
+import NLUC from './nang-luc.js';
+export {DIEN,NLUC};
+// ảnh mẫu 4 khung cho động tác, máy quay, khung chữ
+export const anhDai=(d,M,o={})=>{const n=d.ma.slice(0,2);if(n==='BK')return TENMAY.includes(d.ten)||TENCHU.includes(d.ten)?anhMayChu(d,M):anhHU(d,M,{...o,bang:DIEN});if(n==='NL')return anhHU(d,M,{...o,bang:NLUC});return null;};

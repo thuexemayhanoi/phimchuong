@@ -1,0 +1,1102 @@
+{
+"AL001": [
+[
+"Music",
+0.7
+],
+[
+"Electronic music",
+0.17
+],
+[
+"Electronic dance music",
+0.15
+],
+[
+"Sound effect",
+0.13
+],
+[
+"House music",
+0.11
+]
+],
+"AL002": [
+[
+"Music",
+0.91
+],
+[
+"Musical instrument",
+0.39
+],
+[
+"Synthesizer",
+0.29
+],
+[
+"Electronic music",
+0.19
+],
+[
+"Drum",
+0.16
+]
+],
+"AL003": [
+[
+"Music",
+0.92
+],
+[
+"Electronic music",
+0.35
+],
+[
+"Techno",
+0.25
+],
+[
+"Drum machine",
+0.2
+],
+[
+"Electronic dance music",
+0.09
+]
+],
+"AL004": [
+[
+"Music",
+0.85
+],
+[
+"Synthesizer",
+0.52
+],
+[
+"Musical instrument",
+0.38
+],
+[
+"Drum machine",
+0.16
+],
+[
+"Sampler",
+0.12
+]
+],
+"AL005": [
+[
+"Music",
+0.79
+],
+[
+"Electronic music",
+0.35
+],
+[
+"Synthesizer",
+0.23
+],
+[
+"Dubstep",
+0.16
+],
+[
+"Sound effect",
+0.16
+]
+],
+"AL006": [
+[
+"Music",
+0.58
+],
+[
+"Theremin",
+0.22
+],
+[
+"Sound effect",
+0.16
+],
+[
+"Synthesizer",
+0.07
+],
+[
+"Electronic music",
+0.06
+]
+],
+"AL007": [
+[
+"Sound effect",
+0.33
+],
+[
+"Music",
+0.08
+],
+[
+"Plop",
+0.08
+],
+[
+"Gurgling",
+0.06
+],
+[
+"Water",
+0.05
+]
+],
+"AL008": [
+[
+"Vehicle",
+0.58
+],
+[
+"Car",
+0.25
+],
+[
+"Rumble",
+0.15
+],
+[
+"Traffic noise, roadway noise",
+0.12
+],
+[
+"Bus",
+0.09
+]
+],
+"AL009": [
+[
+"Music",
+0.75
+],
+[
+"Sound effect",
+0.41
+],
+[
+"Synthesizer",
+0.18
+],
+[
+"Musical instrument",
+0.12
+],
+[
+"Electronic music",
+0.1
+]
+],
+"AL010": [
+[
+"Music",
+0.67
+],
+[
+"Synthesizer",
+0.3
+],
+[
+"Musical instrument",
+0.22
+],
+[
+"Electronic music",
+0.08
+],
+[
+"Theremin",
+0.08
+]
+],
+"AL011": [
+[
+"Music",
+0.55
+],
+[
+"Siren",
+0.12
+],
+[
+"Sound effect",
+0.1
+],
+[
+"Electronic music",
+0.09
+],
+[
+"Musical instrument",
+0.06
+]
+],
+"AL012": [
+[
+"Whoosh, swoosh, swish",
+0.44
+],
+[
+"Music",
+0.35
+],
+[
+"Sound effect",
+0.27
+],
+[
+"Sampler",
+0.11
+],
+[
+"White noise",
+0.08
+]
+],
+"AL013": [
+[
+"Music",
+0.66
+],
+[
+"Drum machine",
+0.32
+],
+[
+"Sound effect",
+0.2
+],
+[
+"Drum",
+0.1
+],
+[
+"Musical instrument",
+0.08
+]
+],
+"AL014": [
+[
+"Sound effect",
+0.27
+],
+[
+"Boing",
+0.13
+],
+[
+"Music",
+0.09
+],
+[
+"Wood block",
+0.07
+],
+[
+"Plop",
+0.06
+]
+],
+"AL015": [
+[
+"Ding",
+0.31
+],
+[
+"Ping",
+0.08
+],
+[
+"Sound effect",
+0.08
+],
+[
+"Buzzer",
+0.05
+],
+[
+"Bicycle bell",
+0.03
+]
+],
+"AL016": [
+[
+"Sound effect",
+0.41
+],
+[
+"Whoosh, swoosh, swish",
+0.1
+],
+[
+"Flap",
+0.09
+],
+[
+"Static",
+0.08
+],
+[
+"Spray",
+0.05
+]
+],
+"AL017": [
+[
+"Ding",
+0.52
+],
+[
+"Jingle, tinkle",
+0.17
+],
+[
+"Glockenspiel",
+0.13
+],
+[
+"Music",
+0.12
+],
+[
+"Clang",
+0.09
+]
+],
+"AL018": [
+[
+"Sine wave",
+0.37
+],
+[
+"Chirp tone",
+0.18
+],
+[
+"Tuning fork",
+0.11
+],
+[
+"Sound effect",
+0.08
+],
+[
+"Music",
+0.05
+]
+],
+"AL019": [
+[
+"Music",
+0.31
+],
+[
+"Ding",
+0.3
+],
+[
+"Synthesizer",
+0.21
+],
+[
+"Musical instrument",
+0.06
+],
+[
+"Ping",
+0.05
+]
+],
+"AL020": [
+[
+"Music",
+0.42
+],
+[
+"Chink, clink",
+0.38
+],
+[
+"Glass",
+0.26
+],
+[
+"Percussion",
+0.12
+],
+[
+"Cowbell",
+0.08
+]
+],
+"AL021": [
+[
+"Music",
+0.32
+],
+[
+"Sound effect",
+0.07
+],
+[
+"Ringtone",
+0.07
+],
+[
+"Maraca",
+0.06
+],
+[
+"Rattle",
+0.05
+]
+],
+"AL022": [
+[
+"Sound effect",
+0.24
+],
+[
+"Insect",
+0.16
+],
+[
+"Fly, housefly",
+0.05
+],
+[
+"Spray",
+0.05
+],
+[
+"Whoosh, swoosh, swish",
+0.05
+]
+],
+"AL023": [
+[
+"Wood block",
+0.59
+],
+[
+"Music",
+0.49
+],
+[
+"Percussion",
+0.29
+],
+[
+"Musical instrument",
+0.2
+],
+[
+"Synthesizer",
+0.07
+]
+],
+"AL024": [
+[
+"Ping",
+0.21
+],
+[
+"Ding",
+0.2
+],
+[
+"Sound effect",
+0.2
+],
+[
+"Clang",
+0.09
+],
+[
+"Music",
+0.08
+]
+],
+"AL025": [
+[
+"Ding",
+0.42
+],
+[
+"Clang",
+0.27
+],
+[
+"Sound effect",
+0.22
+],
+[
+"Music",
+0.08
+],
+[
+"Jingle, tinkle",
+0.05
+]
+],
+"AL026": [
+[
+"Ding",
+0.49
+],
+[
+"Jingle, tinkle",
+0.37
+],
+[
+"Ringtone",
+0.22
+],
+[
+"Sound effect",
+0.12
+],
+[
+"Music",
+0.1
+]
+],
+"AL027": [
+[
+"Chicken, rooster",
+0.71
+],
+[
+"Crowing, cock-a-doodle-doo",
+0.53
+],
+[
+"Fowl",
+0.53
+],
+[
+"Cluck",
+0.28
+],
+[
+"Music",
+0.22
+]
+],
+"AL028": [
+[
+"Cattle, bovinae",
+0.74
+],
+[
+"Livestock, farm animals, working animals",
+0.7
+],
+[
+"Moo",
+0.67
+],
+[
+"Whale vocalization",
+0.06
+],
+[
+"Music",
+0.03
+]
+],
+"AL029": [
+[
+"Wood block",
+0.84
+],
+[
+"Percussion",
+0.52
+],
+[
+"Music",
+0.32
+],
+[
+"Drum",
+0.15
+],
+[
+"Musical instrument",
+0.13
+]
+],
+"AL030": [
+[
+"Music",
+0.79
+],
+[
+"Drum",
+0.54
+],
+[
+"Musical instrument",
+0.44
+],
+[
+"Drum machine",
+0.41
+],
+[
+"Bass drum",
+0.25
+]
+],
+"AL031": [
+[
+"Music",
+0.7
+],
+[
+"Sound effect",
+0.23
+],
+[
+"Synthesizer",
+0.18
+],
+[
+"Musical instrument",
+0.13
+],
+[
+"Electronic music",
+0.12
+]
+],
+"AL032": [
+[
+"Ding",
+0.34
+],
+[
+"Clang",
+0.29
+],
+[
+"Sound effect",
+0.15
+],
+[
+"Music",
+0.14
+],
+[
+"Ping",
+0.11
+]
+],
+"AL033": [
+[
+"Chant",
+0.11
+],
+[
+"Echo",
+0.11
+],
+[
+"Beep, bleep",
+0.1
+],
+[
+"Speech",
+0.05
+],
+[
+"Sound effect",
+0.05
+]
+],
+"AL034": [
+[
+"Music",
+0.3
+],
+[
+"Synthesizer",
+0.12
+],
+[
+"Plop",
+0.1
+],
+[
+"Sound effect",
+0.06
+],
+[
+"Musical instrument",
+0.06
+]
+],
+"AL035": [
+[
+"Music",
+0.44
+],
+[
+"Theremin",
+0.41
+],
+[
+"Buzz",
+0.28
+],
+[
+"Sound effect",
+0.23
+],
+[
+"Synthesizer",
+0.11
+]
+],
+"AL036": [
+[
+"Music",
+0.2
+],
+[
+"Chink, clink",
+0.12
+],
+[
+"Glockenspiel",
+0.08
+],
+[
+"Chime",
+0.07
+],
+[
+"Jingle, tinkle",
+0.06
+]
+],
+"AL037": [
+[
+"Music",
+0.68
+],
+[
+"Drum machine",
+0.67
+],
+[
+"Drum",
+0.23
+],
+[
+"Musical instrument",
+0.2
+],
+[
+"Sound effect",
+0.13
+]
+],
+"AL038": [
+[
+"Music",
+0.55
+],
+[
+"Musical instrument",
+0.16
+],
+[
+"Marimba, xylophone",
+0.15
+],
+[
+"Glockenspiel",
+0.15
+],
+[
+"Synthesizer",
+0.12
+]
+],
+"AL039": [
+[
+"Sanding",
+0.42
+],
+[
+"Rub",
+0.36
+],
+[
+"Music",
+0.19
+],
+[
+"Sound effect",
+0.08
+],
+[
+"Whoosh, swoosh, swish",
+0.04
+]
+],
+"AL040": [
+[
+"Sound effect",
+0.23
+],
+[
+"Music",
+0.21
+],
+[
+"Boing",
+0.16
+],
+[
+"Drum machine",
+0.11
+],
+[
+"Synthesizer",
+0.05
+]
+],
+"AL041": [
+[
+"Glockenspiel",
+0.45
+],
+[
+"Marimba, xylophone",
+0.36
+],
+[
+"Mallet percussion",
+0.32
+],
+[
+"Chime",
+0.31
+],
+[
+"Music",
+0.31
+]
+],
+"AL042": [
+[
+"Music",
+0.58
+],
+[
+"Sonar",
+0.25
+],
+[
+"Sound effect",
+0.1
+],
+[
+"Electronic music",
+0.09
+],
+[
+"Ping",
+0.06
+]
+],
+"AL043": [
+[
+"Music",
+0.79
+],
+[
+"Musical instrument",
+0.42
+],
+[
+"Percussion",
+0.19
+],
+[
+"Synthesizer",
+0.18
+],
+[
+"Wood block",
+0.13
+]
+],
+"AL044": [
+[
+"Chink, clink",
+0.34
+],
+[
+"Eruption",
+0.25
+],
+[
+"Ping",
+0.09
+],
+[
+"Glass",
+0.08
+],
+[
+"Wind",
+0.05
+]
+],
+"AL045": [
+[
+"Music",
+0.9
+],
+[
+"Drum machine",
+0.44
+],
+[
+"Electronic music",
+0.23
+],
+[
+"Musical instrument",
+0.23
+],
+[
+"Synthesizer",
+0.15
+]
+],
+"AL046": [
+[
+"Music",
+0.43
+],
+[
+"Wood block",
+0.29
+],
+[
+"Percussion",
+0.16
+],
+[
+"Sound effect",
+0.08
+],
+[
+"Drum",
+0.06
+]
+],
+"AL047": [
+[
+"Music",
+0.65
+],
+[
+"Drum",
+0.26
+],
+[
+"Wood block",
+0.24
+],
+[
+"Sound effect",
+0.2
+],
+[
+"Percussion",
+0.17
+]
+],
+"AL048": [
+[
+"Music",
+0.88
+],
+[
+"Wood block",
+0.46
+],
+[
+"Harmonic",
+0.23
+],
+[
+"Musical instrument",
+0.16
+],
+[
+"Synthesizer",
+0.13
+]
+],
+"AL049": [
+[
+"Speech",
+0.72
+],
+[
+"Music",
+0.25
+],
+[
+"Conversation",
+0.19
+],
+[
+"Ding",
+0.16
+],
+[
+"Female speech, woman speaking",
+0.07
+]
+],
+"AL050": [
+[
+"Speech",
+0.76
+],
+[
+"Music",
+0.38
+],
+[
+"Inside, public space",
+0.24
+],
+[
+"Inside, large room or hall",
+0.14
+],
+[
+"Chatter",
+0.09
+]
+]
+}

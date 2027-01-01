@@ -1,0 +1,9 @@
+<!DOCTYPE html><meta charset="utf-8"><script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as L from '../loi.js';import {VAI} from './vai.js';
+const {THREE}=L;await L.napChu();let M;
+// đặt máy vừa khít theo đỉnh lưới thật
+const khit=(cam,g,goc,le)=>{const P=[],v=new THREE.Vector3();g.traverse(m=>{if(!m.isMesh)return;const p=m.geometry.attributes.position,b=Math.max(1,Math.floor(p.count/160));for(let i=0;i<p.count;i+=b)P.push(v.fromBufferAttribute(p,i).applyMatrix4(m.matrixWorld).clone());});const d=new THREE.Vector3(...goc).normalize(),R=new THREE.Vector3(0,1,0).cross(d).normalize(),U=d.clone().cross(R),ta=Math.tan(cam.fov*Math.PI/360),c=new THREE.Vector3(0,.6,0);let D=6;for(let k=0;k<14;k++){let a=9,b=-9,e=9,f=-9;for(const q of P){v.copy(q).sub(c);const z=D-v.dot(d),x=v.dot(R)/z,y=v.dot(U)/z;a=Math.min(a,x);b=Math.max(b,x);e=Math.min(e,y);f=Math.max(f,y);}c.addScaledVector(R,(a+b)/2*D).addScaledVector(U,(e+f)/2*D);D*=Math.max((b-a)/2/(ta*cam.aspect),(f-e)/2/ta)*le;}cam.position.copy(c).addScaledVector(d,D);cam.near=.05;cam.far=D+60;cam.lookAt(c);cam.updateProjectionMatrix();return{c};};
+window.vai=(ten,o={})=>{const W=o.W||520,H=o.H||620;M=M||new L.MayChup(W,H,2048);M.co(W,H);const s=L.phongChup(o.nen||'#e9dcc0');const p=VAI[ten]();s.add(p.g);p.g.rotation.y=o.xoay??0;const cam=new THREE.PerspectiveCamera(24,W/H,.1,100);s.updateMatrixWorld(true);const c=khit(cam,p.g,o.goc||[.34,.20,1],o.le||1.10);const e=M.chup(s,cam,{N:o.N||12,tam:[c.c.x,c.c.y,c.c.z],R:1.8,sun:[-.75,1.2,1.05],env:.36,mo:.12});return e.toDataURL('image/png');};
+window.canh=async(o)=>{const m=await import('./canh.js');M=M||new L.MayChup(o.W,o.H,4096);M.co(o.W,o.H);return m.canh(M,o);};
+window.ds=Object.keys(VAI);window.xong=true;
+</script>

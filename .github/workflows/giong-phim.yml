@@ -1,0 +1,67 @@
+# Thu giọng cho một lô phim bằng vài máy GitHub cùng lúc. Chỉ chạy khi có người đẩy nhánh giong/lo bằng xuong/may_chu.py giong; không hẹn giờ.
+# Dùng chung hàng chờ với "Quay phim" nên không bao giờ quá 8 máy cùng lúc.
+name: Thu giọng
+on:
+  push:
+    branches: ['giong/**']
+permissions:
+  contents: read
+concurrency:
+  group: quay-phim
+  cancel-in-progress: false
+jobs:
+  chia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      may: ${{ steps.c.outputs.may }}
+      so: ${{ steps.c.outputs.so }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: xuong/may-chu }
+      - id: c
+        run: |
+          so=$(jq -r '.may' xuong/may-chu/yeu-cau.json)
+          case "$so" in ''|*[!0-9]*) echo "số máy không hợp lệ"; exit 1;; esac
+          [ "$so" -ge 1 ] && [ "$so" -le 8 ] || { echo "chỉ cho 1 tới 8 máy"; exit 1; }
+          echo "so=$so" >> "$GITHUB_OUTPUT"
+          echo "may=$(jq -nc --argjson n "$so" '[range($n)]')" >> "$GITHUB_OUTPUT"
+  thu:
+    needs: chia
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        i: ${{ fromJSON(needs.chia.outputs.may) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            xuong
+            cong-cu
+            tai-san/giong-doc
+            tai-san/giong-bi
+      - name: Cài
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          sh cong-cu/vieneu/scripts/install.sh --precision fp32 --with-asr --asr-model small
+          nproc; free -g | head -2
+      - name: Thu
+        env:
+          I: ${{ matrix.i }}
+          SO: ${{ needs.chia.outputs.so }}
+        run: |
+          export OMP_NUM_THREADS=1; n=$(nproc); loi=0; ds=""
+          for k in $(seq 0 $((n-1))); do
+            ( for p in $(jq -r '.phim[]' xuong/may-chu/yeu-cau.json); do "$HOME/.vieneu-tts/venv/bin/python" xuong/giong.py "xuong/may-chu/$p" --xem-thu --phan "$((I*n+k))/$((SO*n))" || exit 1; done ) & ds="$ds $!"
+          done
+          for p in $ds; do wait "$p" || loi=1; done; exit $loi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: giong-${{ matrix.i }}
+          path: xuong/may-chu/*/ra
+          retention-days: 2
+          compression-level: 1
+          if-no-files-found: error

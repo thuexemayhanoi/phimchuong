@@ -1,28 +1,685 @@
-{"ghi_chu": "Bảng giọng cho nhân vật Làng Chưởng. Chủ kênh cho dùng trong video ngày 01/01/2027. Người kể vẫn là giọng MC Bi. giong: mã trong giong.json. sach: true là bỏ hiệu ứng riêng của vai cũ (bộ đàm, vỏ máy). cao: cộng thêm nửa cung. nhanh: nhân thêm tốc độ.", "vai": {
-"Tèo": {"ma": "NV001", "giong": "016", "cam": "lo lắng", "cau": "Tránh ra, tránh ra! Tôi không biết nó bay đi đâu!"},
-"Râu Cong": {"ma": "NV002", "giong": "003", "cam": "bình tĩnh", "cau": "Ta không trốn nợ. Ta đang bế quan ở chỗ khác."},
-"Bà Bán Cá": {"ma": "NV003", "giong": "015", "cam": "căng thẳng", "cau": "Mua thì mua. Không mua, tôi tung chưởng!"},
-"Minh chủ": {"ma": "NV004", "giong": "025", "cam": "quyết đoán", "cau": "Ta tự bầu ta. Kết quả, ta thắng sát nút!"},
-"Kiếm Lười": {"ma": "NV005", "giong": "006", "cam": "mệt mỏi", "cau": "Hôm nay thứ bảy. Kiếm thần không chém."},
-"Cô Bảy": {"ma": "NV006", "giong": "014", "cam": "bình tĩnh", "cau": "Mời bà con ra đình nhận chưởng. À quên, nhận chăn."},
-"Thầy Đồ": {"ma": "NV007", "giong": "007", "cam": "buồn", "cau": "Viết sai một dấu, mực bay vào mặt thầy."},
-"Thầy Lang": {"ma": "NV008", "giong": "018", "cam": "mệt mỏi", "cau": "Bệnh này kiêng thịt, kiêng rau, kiêng luôn cả thở."},
-"Bá Hộ": {"ma": "NV009", "giong": "012", "cam": "mỉa mai", "cau": "Chưởng này bao nhiêu? Ta mua cả người tung."},
-"Cu Hỏi": {"ma": "NV010", "giong": "022", "cam": "tò mò", "sach": true, "cao": 2.2, "cau": "Chưởng màu cam, sao không có vị cam?"},
-"Chú Hóng": {"ma": "NV022", "giong": "023", "cam": "vui", "cau": "Tôi nghe rõ từng chữ. Mỗi tội chữ nào cũng sai."},
-"Cướp Râu Xanh": {"ma": "NV028", "giong": "024", "cam": "giận dữ", "cau": "Đưa tiền đây! Ơ, sao cái cây này lì thế?"},
-"Trâu Đồng": {"ma": "SV002", "giong": "005", "cam": "bình tĩnh", "cau": "Tôi không béo. Tôi là nội lực tích tụ."},
-"Đệ Tử Cả": {"ma": "NV032", "giong": "001", "cam": "quyết đoán", "cau": "Sư phụ cứ ngủ đi. Nợ để con trả dần."},
-"Cụ Trầu": {"ma": "NV026", "giong": "013", "cam": "ấm áp", "cau": "Bà chỉ ho nhẹ thôi. Sao nhà cháu sập rồi?"},
-"Bà Mối": {"ma": "NV041", "giong": "009", "cam": "vui", "cau": "Sợi chỉ này se đâu dính đó, kể cả con trâu."},
-"Cô Hai Rau Răm": {"ma": "NV036", "giong": "017", "cam": "ấm áp", "cau": "Mua rau tặng roi. Mua nhiều, tặng nhiều roi."},
-"Cô Ngại": {"ma": "NV021", "giong": "004", "cam": "sợ hãi", "cau": "Đừng khen em nữa, em hiện hình bây giờ."},
-"Cô Dâu": {"ma": "NV033", "giong": "002", "cam": "giận dữ", "cau": "Ai dám ăn trước cô dâu? Bỏ cái đùi gà xuống!"},
-"Ông Đô Vật": {"ma": "NV035", "giong": "019", "cam": "quyết đoán", "sach": true, "cau": "Xin lỗi cái cột đình. Tôi tưởng đối thủ."},
-"Hắc Y Nhân": {"ma": "NV029", "giong": "011", "cam": "lạnh lùng", "cau": "Không ai thấy ta. Trừ con chó nhà bên."},
-"Bộ Đầu Chậm": {"ma": "NV030", "giong": "010", "cam": "căng thẳng", "sach": true, "cau": "Đứng im! Ơ, vụ này xong từ hôm qua rồi à?"},
-"Ông Thủ Từ": {"ma": "NV045", "giong": "008", "cam": "bình tĩnh", "cau": "Trống điểm giờ trưa. Cả làng đi ngủ!"},
-"Bà Thầy Bói": {"ma": "NV024", "giong": "021", "cam": "bình tĩnh", "sach": true, "cau": "Hôm nay cậu gặp họa. Khoan, tôi cầm ngược quẻ."},
-"Tổ Sư": {"ma": "NV127", "giong": "020", "cam": "đe dọa", "cau": "Ta hiện về vì một việc hệ trọng. Có bánh rán không?"},
-"Gà": {"ma": "SV001", "giong": "Adam bựa", "cam": "giận dữ", "cao": 2.5, "cau": "Ò ó o! Ai bảo ba giờ sáng là sớm?"},
-"Bà Vịt": {"ma": "NV066", "giong": "Mỹ Duyên", "cam": "căng thẳng", "cao": -0.8, "cau": "Trứng của tôi, sao nó lại gáy?"}}}
+{
+ "ghi_chu": "Bảng giọng cho nhân vật Làng Chưởng. Chủ kênh cho dùng trong video ngày 01/01/2027. Người kể vẫn là giọng MC Bi. giong: mã trong giong.json. sach: true là bỏ hiệu ứng riêng của vai cũ (bộ đàm, vỏ máy). cao: cộng thêm nửa cung. nhanh: nhân thêm tốc độ.",
+ "vai": {
+  "Tèo": {
+   "ma": "NV001",
+   "giong": "016",
+   "cam": "lo lắng",
+   "cau": "Tránh ra, tránh ra! Tôi không biết nó bay đi đâu!"
+  },
+  "Râu Cong": {
+   "ma": "NV002",
+   "giong": "003",
+   "cam": "bình tĩnh",
+   "cau": "Ta không trốn nợ. Ta đang bế quan ở chỗ khác."
+  },
+  "Bà Bán Cá": {
+   "ma": "NV003",
+   "giong": "015",
+   "cam": "căng thẳng",
+   "cau": "Mua thì mua. Không mua, tôi tung chưởng!"
+  },
+  "Minh chủ": {
+   "ma": "NV004",
+   "giong": "025",
+   "cam": "quyết đoán",
+   "cau": "Ta tự bầu ta. Kết quả, ta thắng sát nút!"
+  },
+  "Kiếm Lười": {
+   "ma": "NV005",
+   "giong": "006",
+   "cam": "mệt mỏi",
+   "cau": "Hôm nay thứ bảy. Kiếm thần không chém."
+  },
+  "Cô Bảy": {
+   "ma": "NV006",
+   "giong": "014",
+   "cam": "bình tĩnh",
+   "cau": "Mời bà con ra đình nhận chưởng. À quên, nhận chăn."
+  },
+  "Thầy Đồ": {
+   "ma": "NV007",
+   "giong": "007",
+   "cam": "buồn",
+   "cau": "Viết sai một dấu, mực bay vào mặt thầy."
+  },
+  "Thầy Lang": {
+   "ma": "NV008",
+   "giong": "018",
+   "cam": "mệt mỏi",
+   "cau": "Bệnh này kiêng thịt, kiêng rau, kiêng luôn cả thở."
+  },
+  "Bá Hộ": {
+   "ma": "NV009",
+   "giong": "012",
+   "cam": "mỉa mai",
+   "cau": "Chưởng này bao nhiêu? Ta mua cả người tung."
+  },
+  "Cu Hỏi": {
+   "ma": "NV010",
+   "giong": "022",
+   "cam": "tò mò",
+   "sach": true,
+   "cao": 2.2,
+   "cau": "Chưởng màu cam, sao không có vị cam?"
+  },
+  "Chú Hóng": {
+   "ma": "NV022",
+   "giong": "023",
+   "cam": "vui",
+   "cau": "Tôi nghe rõ từng chữ. Mỗi tội chữ nào cũng sai."
+  },
+  "Cướp Râu Xanh": {
+   "ma": "NV028",
+   "giong": "024",
+   "cam": "giận dữ",
+   "cau": "Đưa tiền đây! Ơ, sao cái cây này lì thế?"
+  },
+  "Trâu Đồng": {
+   "ma": "SV002",
+   "giong": "005",
+   "cam": "bình tĩnh",
+   "cau": "Tôi không béo. Tôi là nội lực tích tụ."
+  },
+  "Đệ Tử Cả": {
+   "ma": "NV032",
+   "giong": "001",
+   "cam": "quyết đoán",
+   "cau": "Sư phụ cứ ngủ đi. Nợ để con trả dần."
+  },
+  "Cụ Trầu": {
+   "ma": "NV026",
+   "giong": "013",
+   "cam": "ấm áp",
+   "cau": "Bà chỉ ho nhẹ thôi. Sao nhà cháu sập rồi?"
+  },
+  "Bà Mối": {
+   "ma": "NV041",
+   "giong": "009",
+   "cam": "vui",
+   "cau": "Sợi chỉ này se đâu dính đó, kể cả con trâu."
+  },
+  "Cô Hai Rau Răm": {
+   "ma": "NV036",
+   "giong": "017",
+   "cam": "ấm áp",
+   "cau": "Mua rau tặng roi. Mua nhiều, tặng nhiều roi."
+  },
+  "Cô Ngại": {
+   "ma": "NV021",
+   "giong": "004",
+   "cam": "sợ hãi",
+   "cau": "Đừng khen em nữa, em hiện hình bây giờ."
+  },
+  "Cô Dâu": {
+   "ma": "NV033",
+   "giong": "002",
+   "cam": "giận dữ",
+   "cau": "Ai dám ăn trước cô dâu? Bỏ cái đùi gà xuống!"
+  },
+  "Ông Đô Vật": {
+   "ma": "NV035",
+   "giong": "019",
+   "cam": "quyết đoán",
+   "sach": true,
+   "cau": "Xin lỗi cái cột đình. Tôi tưởng đối thủ."
+  },
+  "Hắc Y Nhân": {
+   "ma": "NV029",
+   "giong": "011",
+   "cam": "lạnh lùng",
+   "cau": "Không ai thấy ta. Trừ con chó nhà bên."
+  },
+  "Bộ Đầu Chậm": {
+   "ma": "NV030",
+   "giong": "010",
+   "cam": "căng thẳng",
+   "sach": true,
+   "cau": "Đứng im! Ơ, vụ này xong từ hôm qua rồi à?"
+  },
+  "Ông Thủ Từ": {
+   "ma": "NV045",
+   "giong": "008",
+   "cam": "bình tĩnh",
+   "cau": "Trống điểm giờ trưa. Cả làng đi ngủ!"
+  },
+  "Bà Thầy Bói": {
+   "ma": "NV024",
+   "giong": "021",
+   "cam": "bình tĩnh",
+   "sach": true,
+   "cau": "Hôm nay cậu gặp họa. Khoan, tôi cầm ngược quẻ."
+  },
+  "Tổ Sư": {
+   "ma": "NV127",
+   "giong": "020",
+   "cam": "đe dọa",
+   "cau": "Ta hiện về vì một việc hệ trọng. Có bánh rán không?"
+  },
+  "Gà": {
+   "ma": "SV001",
+   "giong": "Adam bựa",
+   "cam": "giận dữ",
+   "cao": 2.5,
+   "cau": "Ò ó o! Ai bảo ba giờ sáng là sớm?"
+  },
+  "Bà Vịt": {
+   "ma": "NV066",
+   "giong": "Mỹ Duyên",
+   "cam": "căng thẳng",
+   "cao": -0.8,
+   "cau": "Trứng của tôi, sao nó lại gáy?"
+  },
+  "Bác Gạo": {
+   "ma": "NV055",
+   "giong": "Phạm Tuyên",
+   "cao": -1.0
+  },
+  "Bà Xôi": {
+   "ma": "NV050",
+   "giong": "Ngọc Trân"
+  },
+  "Chú Cày": {
+   "ma": "NV063",
+   "giong": "Xuân Vĩnh",
+   "cao": -0.5
+  },
+  "Quản Gia": {
+   "ma": "NV126",
+   "giong": "Minh Đức",
+   "cao": 0.6
+  },
+  "Anh Xe Ôm": {
+   "ma": "NV011",
+   "giong": "Hải Đăng",
+   "cao": -0.2
+  },
+  "Trưởng Làng Bên": {
+   "ma": "NV121",
+   "giong": "Minh Triết",
+   "cao": 0.3
+  },
+  "Hai Ông Ngõ": {
+   "ma": "NV038",
+   "giong": "Thiền Tâm Đức",
+   "cao": 0.8
+  },
+  "Thợ Rèn": {
+   "ma": "NV014",
+   "giong": "Quốc Tuấn",
+   "cao": -0.6
+  },
+  "Bà Hàng Xén": {
+   "ma": "NV116",
+   "giong": "Thùy Dung",
+   "cao": 0.4
+  },
+  "Ông Trưởng Ca": {
+   "ma": "NV037",
+   "giong": "Thái Sơn",
+   "cao": 0.6
+  },
+  "Ông Mắm": {
+   "ma": "NV049",
+   "giong": "Quang Sơn",
+   "cao": 0.5
+  },
+  "Bưu Tá": {
+   "ma": "NV016",
+   "giong": "Thiện Minh",
+   "cao": 0.6
+  },
+  "Đệ tử các phái": {
+   "ma": "DD002",
+   "giong": "Thanh Bình",
+   "cao": 0.6
+  },
+  "Cụ Đếm": {
+   "ma": "NV039",
+   "giong": "Thiền Tâm Đức",
+   "cao": -0.8
+  },
+  "Bé Út Khóc": {
+   "ma": "NV118",
+   "giong": "Quỳnh Anh",
+   "cao": 3.0
+  },
+  "Ông Một Mình": {
+   "ma": "NV017",
+   "giong": "Đức Trí",
+   "cao": 0.5
+  },
+  "Trẻ con làng": {
+   "ma": "DD004",
+   "giong": "Quỳnh Anh",
+   "cao": 2.0
+  },
+  "Lính Đầu Nón": {
+   "ma": "NV047",
+   "giong": "Xuân Vĩnh",
+   "cao": 0.8
+  },
+  "Chủ Quán": {
+   "ma": "NV015",
+   "giong": "Minh Triết",
+   "cao": -0.5
+  },
+  "Bà Mẹ Vợ": {
+   "ma": "NV125",
+   "giong": "Kim Thanh",
+   "cao": 1.0
+  },
+  "Tiểu Nhị": {
+   "ma": "NV058",
+   "giong": "Hải Đăng",
+   "cao": 1.6
+  },
+  "Quan Huyện": {
+   "ma": "NV120",
+   "giong": "Adam",
+   "cao": 1.0
+  },
+  "Bà Hàng Nước": {
+   "ma": "NV102",
+   "giong": "Mỹ Duyên",
+   "cao": -0.2
+  },
+  "Lão Đò": {
+   "ma": "NV071",
+   "giong": "Quang Sơn",
+   "cao": -0.6
+  },
+  "Chú Rể": {
+   "ma": "NV034",
+   "giong": "Thiện Minh",
+   "cao": 0.2
+  },
+  "Trò Mực": {
+   "ma": "NV088",
+   "giong": "Quỳnh Anh",
+   "cao": 1.2
+  },
+  "Người Lạ": {
+   "ma": "NV123",
+   "giong": "Thanh Bình",
+   "cao": -0.5
+  },
+  "Khách Năm 3000": {
+   "ma": "NV124",
+   "giong": "Minh Đức",
+   "cao": 0.2
+  },
+  "Bà Ru Cháu": {
+   "ma": "NV106",
+   "giong": "Kim Thanh",
+   "cao": 0.3
+  },
+  "Cô Bún": {
+   "ma": "NV048",
+   "giong": "Mai Anh",
+   "cao": 0.5
+  },
+  "Khách Số 7": {
+   "ma": "NV059",
+   "giong": "Phạm Tuyên",
+   "cao": -0.4
+  },
+  "Ông Bế Quan": {
+   "ma": "NV031",
+   "giong": "Đức Trí",
+   "cao": -0.5
+  },
+  "Đàn 12 kiếm có mặt": {
+   "ma": "BT027",
+   "giong": "Minh Đức",
+   "cao": -0.6
+  },
+  "Toán cướp": {
+   "ma": "DD003",
+   "giong": "Xuân Vĩnh",
+   "cao": -0.8
+  },
+  "Chị Giao Bánh": {
+   "ma": "NV012",
+   "giong": "Ngọc Huyền",
+   "cao": 0.4
+  },
+  "Dân làng bên": {
+   "ma": "DD005",
+   "giong": "Minh Triết",
+   "cao": 0.8
+  },
+  "Bà Giặt": {
+   "ma": "NV075",
+   "giong": "Thùy Dung",
+   "cao": -0.4
+  },
+  "Ông Vé Số": {
+   "ma": "NV110",
+   "giong": "Thái Sơn",
+   "cao": 0.2
+  },
+  "Đầu Bếp Ớt": {
+   "ma": "NV060",
+   "giong": "Phạm Tuyên",
+   "cao": 0.6
+  },
+  "Thằng Cuội Nhỏ": {
+   "ma": "NV044",
+   "giong": "Quỳnh Anh",
+   "cao": 1.6
+  },
+  "Ông Quạt": {
+   "ma": "NV020",
+   "giong": "Thiện Minh",
+   "cao": -1.0
+  },
+  "Cậu Sắc Thuốc": {
+   "ma": "NV094",
+   "giong": "Hải Đăng",
+   "cao": 0.8
+  },
+  "Cô Giáo Làng Bên": {
+   "ma": "NV043",
+   "giong": "Ngọc Linh"
+  },
+  "Ông Gánh Nước": {
+   "ma": "NV117",
+   "giong": "Xuân Vĩnh",
+   "cao": 0.2
+  },
+  "Cháu Bà Bán Cá": {
+   "ma": "NV122",
+   "giong": "Quỳnh Anh",
+   "cao": 2.4
+  },
+  "Cao thủ trọ": {
+   "ma": "DD007",
+   "giong": "Quốc Tuấn",
+   "cao": 0.4
+  },
+  "Ông Cầm Đồ": {
+   "ma": "NV013",
+   "giong": "Thái Sơn",
+   "cao": -0.4
+  },
+  "Chú Thợ Điện": {
+   "ma": "NV115",
+   "giong": "Thanh Bình",
+   "cao": 0.2
+  },
+  "Ông Quét Sân": {
+   "ma": "NV027",
+   "giong": "Đức Trí",
+   "cao": 0.1
+  },
+  "Du khách": {
+   "ma": "DD008",
+   "giong": "Mỹ Duyên",
+   "cao": 0.6
+  },
+  "Bà Cân Điêu": {
+   "ma": "NV019",
+   "giong": "Đoan Trang",
+   "cao": 0.8
+  },
+  "Ông Ve Chai": {
+   "ma": "NV023",
+   "giong": "Phạm Tuyên"
+  },
+  "Bà Hương": {
+   "ma": "NV077",
+   "giong": "Kim Thanh",
+   "cao": -0.3
+  },
+  "Bé Diều": {
+   "ma": "NV064",
+   "giong": "Quỳnh Anh",
+   "cao": 2.8
+  },
+  "Trò Phấn": {
+   "ma": "NV090",
+   "giong": "Quỳnh Anh",
+   "cao": 1.4
+  },
+  "Trò Thước": {
+   "ma": "NV089",
+   "giong": "Quỳnh Anh",
+   "cao": 1.0
+  },
+  "Anh Thợ Ngói": {
+   "ma": "NV040",
+   "giong": "Hải Đăng",
+   "cao": 0.2
+  },
+  "Tèo mắt thâm quầng": {
+   "ma": "BT024",
+   "giong": "016"
+  },
+  "Cô Ghế": {
+   "ma": "NV062",
+   "giong": "Trúc Ly",
+   "cao": 0.3
+  },
+  "Bà Chè": {
+   "ma": "NV046",
+   "giong": "Ngọc Trân",
+   "cao": 0.2
+  },
+  "Chị Lưới": {
+   "ma": "NV072",
+   "giong": "Mai Anh",
+   "cao": -0.4
+  },
+  "Ông Kiệu": {
+   "ma": "NV080",
+   "giong": "Quốc Tuấn"
+  },
+  "Bà Đắp Lá": {
+   "ma": "NV093",
+   "giong": "Thùy Dung",
+   "cao": -0.8
+  },
+  "Anh Đậu": {
+   "ma": "NV051",
+   "giong": "Thiện Minh",
+   "cao": 0.9
+  },
+  "Bá Hộ áo trắng phát quà": {
+   "ma": "BT002",
+   "giong": "012"
+  },
+  "Cô Văn": {
+   "ma": "NV091",
+   "giong": "Ngọc Linh",
+   "cao": 0.4
+  },
+  "Hai Râu Cong": {
+   "ma": "BT012",
+   "giong": "003"
+  },
+  "Râu Cong đeo khăn đỏ": {
+   "ma": "BT021",
+   "giong": "003"
+  },
+  "Râu Cong mất râu": {
+   "ma": "BT020",
+   "giong": "003"
+  },
+  "Bé Nòng Nọc": {
+   "ma": "NV074",
+   "giong": "Quỳnh Anh",
+   "cao": 2.2
+  },
+  "Cụ Chuông": {
+   "ma": "NV078",
+   "giong": "Thiền Tâm Đức",
+   "cao": -0.3
+  },
+  "Thầy Toán": {
+   "ma": "NV092",
+   "giong": "Minh Đức"
+  },
+  "Anh Ba 10 bản": {
+   "ma": "BT001",
+   "giong": "Xuân Vĩnh",
+   "cao": 0.5
+  },
+  "Anh Ba": {
+   "ma": "NV018",
+   "giong": "Xuân Vĩnh",
+   "cao": 0.5
+  },
+  "Anh Mạ": {
+   "ma": "NV067",
+   "giong": "Thiện Minh",
+   "cao": 0.4
+  },
+  "Thợ Mộc": {
+   "ma": "NV081",
+   "giong": "Quốc Tuấn",
+   "cao": -0.3
+  },
+  "Chú Muối": {
+   "ma": "NV056",
+   "giong": "Quang Sơn",
+   "cao": 0.2
+  },
+  "Thợ Đan Rổ": {
+   "ma": "NV085",
+   "giong": "Đức Trí",
+   "cao": 0.2
+  },
+  "Ông Lý Cũ": {
+   "ma": "NV042",
+   "giong": "Thiền Tâm Đức",
+   "cao": 0.2
+  },
+  "Anh Gác Kho": {
+   "ma": "NV107",
+   "giong": "Minh Triết"
+  },
+  "Gió có mặt": {
+   "ma": "HU062",
+   "giong": "Thục Đoan",
+   "cao": 0.4
+  },
+  "Ông Thợ Cạo": {
+   "ma": "NV025",
+   "giong": "Phạm Tuyên",
+   "cao": -0.7
+  },
+  "Chú Cờ": {
+   "ma": "NV079",
+   "giong": "Thanh Bình"
+  },
+  "Bà Trứng": {
+   "ma": "NV057",
+   "giong": "Mỹ Duyên",
+   "cao": 0.2
+  },
+  "Ông Câu": {
+   "ma": "NV073",
+   "giong": "Quang Sơn"
+  },
+  "Anh Bán Kem": {
+   "ma": "NV112",
+   "giong": "Hải Đăng",
+   "cao": 0.5
+  },
+  "Thợ Giày": {
+   "ma": "NV087",
+   "giong": "Thái Sơn"
+  },
+  "Ông Nón": {
+   "ma": "NV053",
+   "giong": "Xuân Vĩnh",
+   "cao": -0.3
+  },
+  "Thợ Hàn Nồi": {
+   "ma": "NV086",
+   "giong": "Quốc Tuấn",
+   "cao": 0.2
+  },
+  "Thợ Nề": {
+   "ma": "NV082",
+   "giong": "Phạm Tuyên",
+   "cao": 0.3
+  },
+  "Ông Gác Loa": {
+   "ma": "NV097",
+   "giong": "Đức Trí",
+   "cao": 0.3
+  },
+  "Hai Trộm": {
+   "ma": "NV128",
+   "giong": "Xuân Vĩnh",
+   "cao": 1.0
+  },
+  "Cô Cỏ": {
+   "ma": "NV069",
+   "giong": "Trúc Ly"
+  },
+  "Ông Tưới Cây": {
+   "ma": "NV113",
+   "giong": "Thái Sơn",
+   "cao": 0.3
+  },
+  "Cu Hỏi to như voi": {
+   "ma": "BT003",
+   "giong": "022",
+   "cao": -2.0,
+   "sach": true
+  },
+  "Cô Vải": {
+   "ma": "NV054",
+   "giong": "Mai Anh"
+  },
+  "Ông Bù Nhìn": {
+   "ma": "NV065",
+   "giong": "Minh Đức",
+   "cao": -0.8
+  },
+  "Minh chủ dán bảng tin": {
+   "ma": "BT016",
+   "giong": "025"
+  },
+  "Dàn 300 minh chủ": {
+   "ma": "BT006",
+   "giong": "025"
+  },
+  "Thợ May Kim": {
+   "ma": "NV083",
+   "giong": "Ngọc Huyền"
+  },
+  "Thợ Gốm": {
+   "ma": "NV084",
+   "giong": "Minh Triết",
+   "cao": -0.2
+  },
+  "Cô Bóng Bay": {
+   "ma": "NV114",
+   "giong": "Ngọc Huyền",
+   "cao": 0.8
+  },
+  "Đám dân làng": {
+   "ma": "DD001",
+   "giong": "Hải Đăng",
+   "cao": -0.5
+  },
+  "Ông Cờ Tướng": {
+   "ma": "NV103",
+   "giong": "Thiền Tâm Đức"
+  },
+  "Anh Hớt Tóc": {
+   "ma": "NV119",
+   "giong": "Thiện Minh",
+   "cao": 0.5
+  },
+  "Ông Trà": {
+   "ma": "NV061",
+   "giong": "Thái Sơn",
+   "cao": -0.2
+  }
+ }
+}

@@ -19,9 +19,9 @@ do -Nón lá
 [2]
 vai Tèo=Tèo chưa có võ -.72,-.35 @8 | Cu Hỏi .62,-.25 @-8
 do +Sao băng 2.3,-7.5,5.4 *.9 #sao | -Ghế đẩu | Gầu nước -1.9,-.6
-"^" máy đặt .2,1.15,4.9 0,1.35,-.6 .1,.95,4.2 0,1.5,-.8 f=44 ~5 ; Tèo:ngồi ; Cu Hỏi:ngồi ; Tèo:nhìn lên ; Cu Hỏi:nhìn lên ; Tèo:mặt cuoi
+"^" máy đặt .2,1.15,4.9 0,1.35,-.6 .1,.95,4.2 0,1.5,-.8 f=44 ~5 ; Tèo:ngồi ghế ; Cu Hỏi:ngồi ghế ; Tèo:nhìn lên ; Cu Hỏi:nhìn lên ; Tèo:mặt cuoi
 "vì sao có một ngôi sao" máy can Cu Hỏi goc=14 xa=1.15 ; Cu Hỏi:chỉ~2.2 ; Cu Hỏi:mặt ngo ; #sao:to 1.5
-"Chắc tại nó" máy can Tèo goc=-10 xa=1.1 ; Tèo:mặt ngu ; Tèo:ngồi
+"Chắc tại nó" máy can Tèo goc=-10 xa=1.1 ; Tèo:mặt ngu ; Tèo:ngồi ghế
 "nó to bằng cái nồi" máy đặt -.6,.75,3.6 .7,2.6,-4 f=50 ; Cu Hỏi:run~1.6 ; Cu Hỏi:mặt so ; #sao:to 2.4
 "Tèo ngồi bật dậy" Tèo:giật mình~1 ; Tèo:mặt ngo ; máy trung Tèo,Cu Hỏi goc=6 ngua=-4
 "Ngôi sao to bằng" máy đặt 0,.7,4.4 1.0,3.3,-5 f=52 ; #sao:to 3.2
@@ -267,7 +267,7 @@ do Biên bản Quan Huyện.tayT *.9 #bb | -Bút lông to | +Bàn học tre -.55
 "ha… ha" Tèo:né ; Tèo:mặt het ; máy can Tèo goc=-6
 "!ẮT XÌ!"-.1 Tèo:đẩy chưởng hai tay ; Tèo:mặt ngu ; máy đặt 1.6,1.3,6.6 -.2,1.9,-.4 1.9,1.1,7.4 -.6,3.2,-2 f=48 ~1.6
 "!ẮT XÌ!"+.05 Quan Huyện:văng sau ; nổ @-.1,1.1,.6 *1.1 màu=#ffb03a,#ff6a2a,#fff6c8 ; gió @-.6,1.0,.5 *2.0 ; #bb:bay .4,5,-4~1.2 ; Thầy Đồ:giật mình ; Gà:giật mình ; Minh chủ:giật mình ; Minh chủ:mặt het ; rung .1
-"Quan Huyện bay lên" quan2:hiện ; quan2:ngồi ; quan2:mặt lac ; máy đặt 2.4,1.2,7.5 0,4.2,-4.5 1.6,1.5,6.6 0,4.6,-4.5 f=40 ~4 ; kho Giấy bay @.4,4.8,-4.4 *1.6 ~3
+"Quan Huyện bay lên" quan2:hiện ; quan2:ngồi ghế ; quan2:mặt lac ; máy đặt 2.4,1.2,7.5 0,4.2,-4.5 1.6,1.5,6.6 0,4.6,-4.5 f=40 ~4 ; kho Giấy bay @.4,4.8,-4.4 *1.6 ~3
 "Ở trên đó" máy trung Tèo,Minh chủ goc=-8 ; Tèo:nhìn lên ; Minh chủ:nhìn lên ; Tèo:gãi đầu ; Tèo:mặt ngut
 "viết nốt dòng cuối" quan2:viết ; máy trung quan2 goc=6 ngua=-4
 "Chữ lần này" Thầy Đồ:vỗ tay~2 ; Thầy Đồ:mặt cuoi ; máy can Thầy Đồ goc=12

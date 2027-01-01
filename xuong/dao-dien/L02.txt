@@ -251,21 +251,21 @@ do -Mũ cánh chuồn | Kiệu -2.6,-.4 *.9 | Băng rôn chào mừng 0,-2.3,1.5
 [18]
 vai Quan Huyện -1.9,.3 | Minh chủ .2,.3 | Bà Xôi 2.1,.1 | Tiểu Nhị 4.6,1.0 | Đám dân làng 3.6,-2.9 | +Bác Gạo 3.3,-.2 | +Ông Đô Vật -3.5,.1 | +Cu Hỏi -.9,-.5
 do Bàn tiệc .2,1.5 *.8 | -Bát đũa | -Mâm cỗ | Nồi canh 4.0,1.2,1.0 *.8 #canh
-"^" máy rộng .4,2.7,9.5 ; Quan Huyện:ngồi ; Minh chủ:ngồi ; Bà Xôi:ngồi ; Bác Gạo:ngồi ; Ông Đô Vật:ngồi
+"^" máy rộng .4,2.7,9.5 ; Quan Huyện:ngồi ghế ; Minh chủ:ngồi ghế ; Bà Xôi:ngồi ghế ; Bác Gạo:ngồi ghế ; Ông Đô Vật:ngồi ghế
 "Mọi người ăn" máy lia Quan Huyện,Minh chủ,Bà Xôi goc=4 ; Minh chủ:ăn ; Quan Huyện:ăn ; Bà Xôi:ăn ; Minh chủ:mặt so ; Bà Xôi:mặt so
 "Gắp miếng thịt" máy can Minh chủ goc=-8 ; Minh chủ:run
 "Tiểu Nhị bưng canh" Tiểu Nhị:chạy 2.7,1.5~.9 ; #canh:trôi -1.6,.0,.3~.9 ; máy toan Tiểu Nhị,Bà Xôi goc=-8
 "trượt chân" Tiểu Nhị:ngã ; Tiểu Nhị:mặt het ; kho Trượt dài @2.6,.1,1.6 *1.0 ~1.4
 "Nồi canh bay lên" #canh:trôi -1.0,2.2,-.5~.7 ; tiếng AL012 -6 ; máy toan Minh chủ,Quan Huyện,Bà Xôi goc=0 xa=1.15
 "Theo thói quen" Bà Xôi:tấn ; Bác Gạo:tấn ; Ông Đô Vật:tấn ; Quan Huyện:tấn ; Bà Xôi:lên .3~.3 ; Bác Gạo:lên .3~.3 ; Ông Đô Vật:lên .3~.3 ; đám 1
-"Mười hai người cùng khựng" Bà Xôi:lên 0~.2 ; Bác Gạo:lên 0~.2 ; Ông Đô Vật:lên 0~.2 ; Bà Xôi:ngồi ; Bác Gạo:ngồi ; Ông Đô Vật:ngồi ; Quan Huyện:ngồi ; đám .1 ; rung .03
+"Mười hai người cùng khựng" Bà Xôi:lên 0~.2 ; Bác Gạo:lên 0~.2 ; Ông Đô Vật:lên 0~.2 ; Bà Xôi:ngồi ghế ; Bác Gạo:ngồi ghế ; Ông Đô Vật:ngồi ghế ; Quan Huyện:ngồi ghế ; đám .1 ; rung .03
 "Nồi canh rơi đúng" #canh:trôi -1.2,-1.4,-1.1~.45 ; máy trung Minh chủ goc=6
 "vào đầu Minh chủ" #canh:úp Minh chủ ; phun @Minh chủ.dau *.6 ~1.3 màu=#ffcf8a,#ffe9b8,#e8a04a ; Minh chủ:mặt lac ; rung .06
-"Không sao" Minh chủ:ngồi ; Minh chủ:mặt ngut ; máy can Minh chủ goc=-6 xa=1.25
+"Không sao" Minh chủ:ngồi ghế ; Minh chủ:mặt ngut ; máy can Minh chủ goc=-6 xa=1.25
 "canh vẫn hay" Minh chủ:chào
 "Cu Hỏi để ý" máy trung Cu Hỏi,Quan Huyện goc=10 ; Cu Hỏi:mặt liec ; Cu Hỏi:nhìn Quan Huyện
 "Quan Huyện cũng nhấp" Quan Huyện:tấn ; Quan Huyện:lên .35~.3 ; Quan Huyện:mặt gan ; máy trung Quan Huyện goc=-8
-"Mà ngài nhấp" Quan Huyện:lên 0~.25 ; Quan Huyện:ngồi ; Quan Huyện:mặt hoe
+"Mà ngài nhấp" Quan Huyện:lên 0~.25 ; Quan Huyện:ngồi ghế ; Quan Huyện:mặt hoe
 
 [19]
 vai Quan Huyện -.5,.8 | Minh chủ -2.2,.5 | Chú Cày 1.5,.7 | Lính huyện 4.2,-2.0

@@ -9,7 +9,7 @@ Cách viết (mỗi dòng một việc, các lệnh cách nhau bằng dấu ;):
   "nhắm mắt uống" Tèo:ăn ; máy can Tèo           lúc lời đọc tới cụm này thì làm gì; ">cụm" là lúc dứt câu có cụm đó; "^" đầu cảnh; "!TÙM" lúc chữ hiện; thêm +.5 để trễ
 Lệnh cho người:  Tên:<động tác>[~giây]  mặt <nét>  nhìn <ai|trái|phải|lên|xuống|máy>  đi x,z  chạy x,z  vào trái|phải  ra trái|phải  ẩn  hiện  văng trái|phải|lên|sau  nằm (cả đám một hàng ngã ngửa)
                  chưởng <ai|#đồ>  khinh công  rơi  lên <mét>  to <lần>  quay <độ|ai>  bay dx,dy,dz  xoay <vòng>  phình <ngang>[,<cao>]
-Lệnh cho đồ:     #tên:bay dx,dy,dz[~giây] (lộn vòng)  trôi dx,dy,dz[~giây] (giữ thẳng)  rơi <mét>  rung  ẩn  hiện  vỡ  úp <ai>  to <lần>
+Lệnh cho đồ:     #tên:bay dx,dy,dz[~giây] (lộn vòng)  trôi dx,dy,dz[~giây] (giữ thẳng)  quay <độ>  nháy[~giây] (hiện một lúc)  rơi <mét>  rung  ẩn  hiện  vỡ  úp <ai>  to <lần>
 Cảnh:            kho <hiệu ứng> [@ai|#đồ|x,y,z] [*cỡ] [~giây] [ry=180 quay mặt]   nổ|bụi|gió|sao|lửa|hào quang|phun (nước) @ai [*cỡ]   mưa [@x,y,z] [~giây]   chữ <chữ>   chữ dưới (hạ chữ tượng thanh xuống dưới cho khỏi che mặt)   tiếng <mã> [db]   rung [mạnh]   đám <0..1>
                  vai Tèo=Tèo chưa có võ   thay hình, giữ vai;   Tèo:chưởng #chum lệch Bác Gạo   ngắm một đằng trúng một nẻo;   màu=#7fe   đổi màu cho nổ, hào quang, sao…
                  Cảnh có bản đạo diễn thì bỏ hiệu ứng máy tự đặt ở đầu cảnh; muốn giữ thì thêm dòng: giữ hiệu ứng
@@ -25,9 +25,20 @@ NM = {'vui', 'cuoi', 'buon', 'gian', 'gan', 'ngo', 'ngu', 'nham', 'ngut', 'ranh'
 RIENG = set(re.findall(r"^ '([^']+)':", (Path(__file__).parent / 'may/bien-the.js').read_text('utf8'), re.M))
 MUA = 'AT014'
 LON = {'ngủ', 'Bị chưởng đánh bay', 'Ngất lăn quay', 'ngã', 'chạy', 'đi', 'Phi thân khinh công', 'quỳ', 'ngồi', 'bơi', 'trèo', 'lơ lửng', 'Ngồi thiền tụ khí', 'Bái sư dập đầu', 'Xoay người đá', 'rón rén'}  # động tác lớn máy đoán từ lời kể: cảnh có chỉ đạo thì để đạo diễn quyết
+DUNG_DAY = (LON - {'ngủ'}) | {'đứng thở', 'nhảy', 'ngạc nhiên lùi lại', 'Xoay người đá', 'Đứng tấn trung bình', 'Múa kiếm vòng', 'múa hát', 'quét nhà', 'đá bóng', 'Trượt lùi vì nội công', 'Giậm chân ăn vạ', 'Đứng một chân gà', 'Ngửa người né chưởng', 'đẩy và kéo', 'chèo thuyền', 'đạp xe', 'lái xe máy', 'Tung chưởng một tay', 'Chạy tại chỗ trên không', 'Ôm quyền chào'}  # việc nào làm thì hết ngồi
+BEN = {'ngủ', 'quỳ', 'bơi', 'trèo', 'lơ lửng', 'Ngồi thiền tụ khí', 'Ngất lăn quay', 'ngã', 'Bị chưởng đánh bay', 'khóc', 'run sợ', 'ôm', 'quét nhà', 'đạp xe', 'lái xe máy', 'chèo thuyền', 'bế em bé', 'múa hát', 'đánh trống', 'Múa kiếm vòng', 'Đứng tấn trung bình', 'viết', 'ăn', 'Chạy tại chỗ trên không'}  # thế kéo dài
 RIENG_VAT = {'Gà thường', 'Trâu thường', 'Ếch'}
 KHOP = {'tayP': 'banP', 'tayT': 'banT', 'dau': 'dau', 'than': 'than', 'lung': 'than'}
 chu_cai = lambda s: [x.lower() for x in re.findall(r'[\wÀ-ỹ]+', s)]
+# dòng "$TÊN = …" đặt từ tắt, chỗ khác viết $TÊN thì thay bằng cả cụm
+def doc_dong(f):
+    T, ra = {}, []
+    for l in f.read_text('utf8').splitlines():
+        m = re.match(r'^\$([A-ZÀ-Ỹ]+)\s*=\s*(.+)$', l)
+        if m: T[m[1]] = m[2]; continue
+        for _ in range(3): l = re.sub(r'\$([A-ZÀ-Ỹ]+)', lambda m: T[m[1]], l)
+        ra.append(l)
+    return ra
 class Moc:
     def __init__(s, goc, lech=0): s.goc, s.lech = goc, lech
     def __add__(s, x): return Moc(s.goc, s.lech + x)
@@ -40,9 +51,12 @@ class Canh:
         s.K, s.c, s.dong, s.nen = K, K['canh'][i], dong, nen; s.n = i + 1; s.dau = tach_moc(s.c['t']); s.V = {v.pop('goi', v['ten']): v for v in s.c['vai']}; s.D = {}; s.tt = {}; s.co_may = set(); s.sua = []
         for d in s.c['do']: s.D[d['ten']] = d
         s.con = 0; s.doc = 0; s.chi_dao = False
+        for v in s.c['vai']: [l.update(_tu=1) for l in v['lam'] if l['t'] not in (0, '0')]
     def vai(s, ten):
         if ten in s.V: return s.V[ten]
         q = [v for k, v in s.V.items() if k.lower() == ten.lower() or k.lower().endswith(ten.lower()) or k.lower().startswith(ten.lower())]
+        if len(q) == 1: return q[0]
+        q = [v for k, v in s.V.items() if ten.startswith(k + ' ')]  # gọi bằng tên biến thể cũng được
         if len(q) == 1: return q[0]
         raise SystemExit(f'cảnh {s.n}: không có người "{ten}"; có {list(s.V)}')
     def st(s, v):
@@ -107,7 +121,7 @@ class Canh:
                     d = s.do(ten); s.c['do'] = [x for x in s.c['do'] if x is not d]; continue
                 if dau == '+' or ten not in s.D:
                     if D.NHOM.get(ten) != 'Đồ vật, binh khí' and ten not in RIENG and ten != 'Biển chữ': raise SystemExit(f'cảnh {s.n}: kho không có đồ "{ten}"')
-                    s.con += 1; d = dict(id=f"{s.c['id']}d{s.con}", ten=ten, cho=[0, 0, 0]); s.c['do'].append(d); s.D.setdefault(ten, d)
+                    s.con += 1; d = dict(id=f"{s.c['id']}d{s.con}", ten=ten, cho=[0, 0, 0], **({'an': [[0, 99999]]} if ten == 'Ổ khóa đỏ' else {})); s.c['do'].append(d); s.D.setdefault(ten, d)
                 else: d = s.D[ten]
                 if goi: s.D[goi] = d
                 if bc: d['chu'] = bc[1]
@@ -118,7 +132,7 @@ class Canh:
     def lenh(s, x, t, cau):
         x = x.strip(); m = re.match(r'^(#\w+|[^:]+?):\s*(.+)$', x)
         if m and m[1].split()[0] not in ('kho', 'máy', 'tiếng', 'chữ'): return s.lenh_do(m[1][1:], m[2], t) if m[1][0] == '#' else [s.lenh_nguoi(s.vai(a.strip()), m[2], t) for a in m[1].split(',')]
-        w, *r = x.split(None, 1); r = r[0] if r else ''; mau = re.search(r'màu=(\S+)', r); r = re.sub(r'\s*màu=\S+', '', r); them = dict(mau=mau[1].split(',')) if mau else {}; xq = re.search(r'ry=(-?[\d.]+)', r); r = re.sub(r'\s*ry=\S+', '', r); co = re.search(r'\*([\d.]+)', r); dai = re.search(r'~([\d.]+)', r); db = re.search(r'\s(-\d+)$', r); o = re.search(r'@(\S+(?: [A-ZĐÀ-Ỹ]\S*)*)', r); ten = re.split(r'\s*[@*~]', r)[0].strip(); co = float(co[1]) if co else None; dai = float(dai[1]) if dai else None
+        w, *r = x.split(None, 1); r = r[0] if r else ''; mau = re.search(r'màu=(\S+)', r); r = re.sub(r'\s*màu=\S+', '', r); them = dict(mau=mau[1].split(',')) if mau else {}; xq = re.search(r'ry=(-?[\d.]+)', r); r = re.sub(r'\s*ry=\S+', '', r); co = re.search(r'\*([\d.]+)', r); dai = re.search(r'~([\d.]+)', r); db = re.search(r'\s(-\d+)$', r); r = re.sub(r' (?=#\w+( |$))', ' @', r) if w == 'kho' else r; o = re.search(r'@(\S+(?: [A-ZĐÀ-Ỹ]\S*)*)', r); ten = re.split(r'\s*[@*~]', r)[0].strip(); co = float(co[1]) if co else None; dai = float(dai[1]) if dai else None
         if w == 'máy':
             if r.split()[0] in ('rộng', 'đặt'):
                 so = [float(y) for y in re.findall(r'-?\d*\.?\d+', re.sub(r'\w+=\S+|~[\d.]+', '', r))]; f = float((re.search(r'f=([\d.]+)', r) or [0, 42])[1]); t_ = t + -.06
@@ -163,20 +177,23 @@ class Canh:
             a, *lech = [y.strip() for y in a.split(' lệch ')]; x, z = s.vi_tri(a); dx, dz = x - q['x'] - k['x'], z - q['z'] - k['z']; g = math.atan2(dx, dz) - q['h']; g = (g + math.pi) % (2 * math.pi) - math.pi; cu = k['ry']; s.khoa(v, k, t + -1.15, t + -.7, ry=g); v['lam'].append(dict(t=(t + -1.16).w(), trung=t.w(), dt='Tung chưởng một tay')); s.khoa(v, k, t + 1.0, t + 1.5, ry=cu); lam('đứng thở', t + 1.15); b = s.diem(lech[0] if lech else a); tay = v['id'] + '.tay'; tre = .5 if lech else .2
             s.c['hu'] += [dict(loai='tuluc', t=(t + -.72).w(), dai=.72, o=tay, co=.26, **mau), dict(loai='chuong', t=t.w(), dai=.9 if lech else .62, a=tay, b=b, co=.17, **mau, **({'cong': [dx * .9, 1.5, dz * .5 + .9]} if lech else {})), dict(loai='no', t=(t + tre).w(), dai=.9, o=b, co=.8, **mau)]; s.c['rung'].append(dict(t=(t + tre).w(), k=.07, d=.5)); s.tieng('AL001', t + -.75, -8, dai=.8, ra=.1); s.tieng('AL002', t, -4); s.tieng('AL003', t + tre, -4); return
         if w == 'bay': x, y, z = [float(i) for i in a.split(',')]; s.khoa(v, k, t, t + (dai or .8), 'em', x=k['x'] + x, y=k['y'] + y, z=k['z'] + z); (dai or .8) < 1.6 and s.tieng('AL012', t, -8); return
-        if w == 'xoay': s.khoa(v, k, t, t + (dai or 1.0), 'deu' if (dai or 1) > 2 else 'em', ry=k['ry'] + 2 * math.pi * float(a or 1)); return
+        if w == 'xoay' and re.match(r'^[\d.]*$', a): s.khoa(v, k, t, t + (dai or 1.0), 'deu' if (dai or 1) > 2 else 'em', ry=k['ry'] + 2 * math.pi * float(a or 1)); return
         if w == 'phình': x, y = ([float(i) for i in a.split(',')] * 2)[:2]; s.khoa(v, k, t, t + (dai or .6), 'nay', sx=x, sy=y); return
         if w == 'nằm': s.khoa(v, k, t, t + (dai or .5), 'vao', rx=-1.45, y=k['y'] + .32); s.tieng('AT139', t + .35, -7); return
         if r0 == 'khinh công': lam('Phi thân khinh công', t + -.5, trung=(t + .1).w()); s.khoa(v, k, t, t + .75, 'vao', y=k['y'] + 7.5, x=k['x'] + .6); s.an(v, t + .75, 99999); s.c['hu'].append(dict(loai='vet', t=t.w(), dai=.75, o=v['id'] + '.nguc', mau=['#eaf6ff', '#bfe3ff'])); s.tieng('AL012', t, -4); return
-        if w == 'rơi': s.an(v, 0, t + -.45); K = v.setdefault('khoa', []); K += [dict(t=(t + -.45).w(), x=0, y=6, z=0, ry=0, rx=0, rz=0, sx=1, sy=1), dict(t=t.w(), x=0, y=0, z=0, ry=0, rx=0, rz=0, sx=1.12, sy=.82, e='vao'), dict(t=(t + .22).w(), x=0, y=0, z=0, ry=0, rx=0, rz=0, sx=1, sy=1)]; s.c['hu'].append(dict(loai='bui', t=t.w(), dai=.9, o=v['id'] + '.chan', co=1.0)); s.c['rung'].append(dict(t=t.w(), k=.06, d=.5)); s.tieng('AT139', t, -4); return
+        if w == 'rơi': s.hien(v, t + -.45); lam('đứng thở', t + -.45); k.update(x=0, y=0, z=0, ry=0, rx=0, rz=0); K = v.setdefault('khoa', []); K += [dict(t=(t + -.45).w(), x=0, y=6, z=0, ry=0, rx=0, rz=0, sx=1, sy=1), dict(t=t.w(), x=0, y=0, z=0, ry=0, rx=0, rz=0, sx=1.12, sy=.82, e='vao'), dict(t=(t + .22).w(), x=0, y=0, z=0, ry=0, rx=0, rz=0, sx=1, sy=1)]; s.c['hu'].append(dict(loai='bui', t=t.w(), dai=.9, o=v['id'] + '.chan', co=1.0)); s.c['rung'].append(dict(t=t.w(), k=.06, d=.5)); s.tieng('AT139', t, -4); return
         if w == 'lên': s.khoa(v, k, t, t + (dai or .6), y=float(a)); return
         if w == 'to': z = float(a); s.khoa(v, k, t, t + (dai or .5), 'nay', sx=z, sy=z); return
         if w == 'quay':
             g = math.radians(float(a)) if re.match(r'^-?[\d.]+$', a) else math.atan2(s.vi_tri(a)[0] - q['x'] - k['x'], s.vi_tri(a)[1] - q['z'] - k['z']) - q['h']; s.khoa(v, k, t, t + (dai or .4), ry=(g + math.pi) % (2 * math.pi) - math.pi); return
+        if r0 == 'ngồi ghế': lam('ngồi', ghe=1); return
         dt = TAT.get(r0, r0); dt = next((y for y in D.DT if y.lower() == dt.lower()), dt)
         if dt not in D.DT: raise SystemExit(f'cảnh {s.n}: kho không có động tác "{r0}"')
-        lam(dt); dai and v['lam'].append(dict(t=(t + dai).w(), dt='đứng thở'))
+        lam(dt); dai and v['lam'].append(dict(t=(t + dai).w(), dt='đứng thở', _ve=1))
     def lenh_do(s, ten, r, t):
-        d = s.do(ten); k = s.tt.setdefault(d['id'], dict(x=0, y=0, z=0, rx=0, ry=0, rz=0, k=1)); w, *a = r.split(None, 1); a = a[0].strip() if a else ''; mx = re.search(r'~([\d.]+)$', r); T = float(mx[1]) if mx else .7; a = re.sub(r'\s*~[\d.]+$', '', a)
+        d = s.do(ten); k = s.tt.setdefault(d['id'], dict(x=0, y=0, z=0, rx=0, ry=0, rz=0, k=1)); w, *a = r.split(None, 1); w = re.sub(r'~[\d.]+$', '', w); a = a[0].strip() if a else ''; mx = re.search(r'~([\d.]+)$', r); T = float(mx[1]) if mx else .7; a = re.sub(r'\s*~[\d.]+$', '', a)
+        if w == 'nháy': s.hien(d, t); s.an(d, t + (float(mx[1]) if mx else 1.6), 99999); return
+        if w == 'quay': s.khoa(d, k, t, t + T, 'em', ry=math.radians(float(a))); return
         if w == 'bay': x, y, z = [float(i) for i in a.split(',')]; s.khoa(d, k, t, t + T, 'em', x=k['x'] + x, y=k['y'] + y, z=k['z'] + z, rz=k['rz'] - (4.2 if x > 0 else -4.2)); s.tieng('AT138', t, -9); return
         if w == 'rơi': y = float(a or 5); K = d.setdefault('khoa', []); b = dict(k); K += [dict(t=(t + -.5).w(), **{**b, 'y': b['y'] + y}), dict(t=t.w(), **b, e='vao')]; s.an(d, 0, t + -.5); s.c['hu'].append(dict(loai='bui', t=t.w(), dai=.9, o='do:' + d['id'], co=1.0)); s.c['rung'].append(dict(t=t.w(), k=.06, d=.5)); s.tieng('AT139', t, -5); return
         if w == 'rung': K = d.setdefault('khoa', []); [K.append(dict(t=(t + i * .07).w(), **{**k, 'rz': k['rz'] + (.13 if i % 2 else -.13) * (1 - i / 9), 'x': k['x']}, e='deu')) for i in range(9)]; K.append(dict(t=(t + .7).w(), **k)); return
@@ -187,10 +204,39 @@ class Canh:
         if w == 'úp': s.con += 1; n = dict(id=f"{s.c['id']}d{s.con}", ten=d['ten'], co=d.get('co', 1), gan=dict(ai=s.vai(a)['id'], khop='dau', cho=[0, .78, 0], xoay=[math.pi, 0, 0]), an=[[0, t.w()]]); s.c['do'].append(n); s.an(d, t, 99999); s.tieng('AL024', t, -4); s.c['rung'].append(dict(t=t.w(), k=.04, d=.4)); return
         if w == 'to': s.khoa(d, k, t, t + T, 'nay', k=float(a)); return
         raise SystemExit(f'cảnh {s.n}: không hiểu lệnh cho đồ "{r}"')
+    # giờ ước lượng của một mốc, chỉ để biết việc nào trước việc nào
+    def uoc(s, t):
+        if isinstance(t, (int, float)): return -1e6 + t
+        m = re.match(r'^@([\w-]+?)(\.het|#(\d+)|:([^+\-]+))?([+-][\d.]+)?$', str(t))
+        if not m: return -1e6
+        x = 0.
+        for l in s.dong:
+            a = chu_cai(l['chu'])
+            if l['id'] == m[1]:
+                j = len(a) if m[2] == '.het' else int(m[3]) if m[3] else next((i for i, w in enumerate(a) if m[4] and w == chu_cai(m[4])[0]), 0) if m[4] else 0
+                return x + j * .28 + float(m[5] or 0)
+            x += len(a) * .28 + .35
+        return x
+    # thế đã đặt thì giữ tới khi đạo diễn đổi: đang ngồi thì ăn, chỉ, cười vẫn ngồi; đang ngủ, khóc, run… thì máy không chen động tác đoán vào
+    def noi_the(s, L):
+        ngoi, giu, ra = 0, False, []
+        for l in sorted(L, key=lambda l: s.uoc(l['t'] if l.get('trung') is None else l['t'])):
+            if l.get('_tu'):
+                if ngoi or giu: continue
+            elif l.get('_ve'):
+                if ngoi: l['dt'] = 'ngồi'; l['ngoi'] = ngoi
+                giu = False
+            elif l['dt'] == 'ngồi': ngoi = l['ngoi'] = 1 if l.get('ghe') else 2; giu = True
+            elif l['dt'] in DUNG_DAY: ngoi = 0; giu = l['dt'] in BEN
+            else:
+                giu = l['dt'] in BEN
+                if ngoi: l['ngoi'] = ngoi
+            ra.append(l)
+        return ra
     def xong(s):
         for v in s.c['vai']:
-            if s.chi_dao: v['lam'] = [l for l in v['lam'] if not (l.get('_tu') and l['dt'] in LON)]
-            [l.pop('_tu', None) for l in v['lam']]
+            if s.chi_dao: v['lam'] = s.noi_the([l for l in v['lam'] if not (l.get('_tu') and l['dt'] in LON)])
+            for l in v['lam']: l.pop('_tu', None); l.pop('_ve', None); l.pop('ghe', None)
             if (D.NHOM.get(v['ten']) == 'Con vật' and v['ten'] not in ('Gà', 'Trâu Đồng')) or v['ten'] in RIENG_VAT: v['lam'] = [dict(t=0, dt='đứng thở')]  # con vật chưa có khớp tay chân: động tác của người làm nó nhảy dựng lên
         bo = s.co_may - {None}; lam = lambda g: (m := re.match(r'^@(\w+)', str(g['t']))) and m[1]; dau = s.dong[0]['id']
         giu = [g for g in s.c['goc'] if g.get('_tay') or not (lam(g) in bo or (str(g['t']) in ('+0', '0') and (dau in bo or None in s.co_may)))]
@@ -199,7 +245,7 @@ class Canh:
 def lam(ma):
     K, tong = D.dich(ma); _, ten, ch, C = D.KB.doc(str(G / f'kich-ban/{ma}.txt')); L = {l['id']: l for l in K['loi']}; n = 0; K['chuong'] = []; cu = -1; i = -1; dd = {}; loi = []
     f = G / f'xuong/dao-dien/{ma}.txt'; muc = None
-    for l in (f.read_text('utf8').splitlines() if f.exists() else []):
+    for l in (doc_dong(f) if f.exists() else []):
         l = l.split('//')[0].strip()
         if not l: continue
         m = re.match(r'^\[([^\]]+)\]$', l)
@@ -233,7 +279,7 @@ def lam(ma):
 def muc(ma, ten):
     """Các dòng của một mục chữ ([bìa], [seo]) trong bản đạo diễn."""
     R = []; o = False
-    for l in (G / f'xuong/dao-dien/{ma}.txt').read_text('utf8').splitlines():
+    for l in doc_dong(G / f'xuong/dao-dien/{ma}.txt'):
         l = l.split('//')[0].strip() if ten != 'seo' else l.strip(); m = re.match(r'^\[([^\]]+)\]$', l)
         if m: o = m[1] == ten; continue
         if o and l: R.append(l)

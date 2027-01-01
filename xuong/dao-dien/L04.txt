@@ -1,0 +1,508 @@
+// L04 Tèo học được chiêu thứ hai. Chưởng cũ màu cam và hay lệch; chiêu hai màu xanh, thẳng, trúng đích, nhưng lạnh.
+[1]
+vai Tèo -2.5,.8 | Bác Gạo 1.3,1.2 | Thầy Đồ 3.3,-.2 | Đám dân làng -3.8,-3.0 | +Bà Xôi .2,-1.4
+do Cọc gỗ tập -.5,.3 *.9 #coc | -Băng cá nhân
+"^" máy rộng .2,2.8,10 ; Tèo:tấn ; Bác Gạo:rón 1.9,1.2~2 ; Bà Xôi:rón 2.4,-1.8~2.4 ; Thầy Đồ:run ; đám .7
+"Không ai ghét" máy toan Bác Gạo,Thầy Đồ goc=-8 ; Bác Gạo:mặt ngut ; Bác Gạo:vẫy~1.5 ; Thầy Đồ:mặt lo
+"Tèo có một chiêu" máy can Tèo goc=14 ; Tèo:gồng ; Tèo:mặt gan ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a *.5 ~2
+"thì trúng Bác Gạo" Tèo:chưởng #coc lệch Bác Gạo ; máy đặt -.2,2.0,6.6 -.3,1.2,.4 f=46 ~2
+"trúng Bác Gạo"+.55 Bác Gạo:đánh bay~1.2 ; Bác Gạo:bay 0,1.5,0~.3 ; Bác Gạo:mặt het
+"Nhắm Bác Gạo cho" Bác Gạo:lên 0~.25 ; Bác Gạo:đứng ; Bác Gạo:mặt ngo ; máy trung Bác Gạo goc=-10 ; kho Sao xoay quanh đầu @Bác Gạo *.9 ~2
+"trúng Thầy Đồ" Tèo:chưởng Bác Gạo lệch Thầy Đồ ; máy trung Thầy Đồ goc=-12 xa=1.2
+"trúng Thầy Đồ"+.5 Thầy Đồ:văng sau ; Thầy Đồ:mặt het
+"!BÙM!"-.45 Tèo:chưởng #coc lệch Bác Gạo ; máy đặt .6,1.5,6.0 .3,1.4,.3 f=46 ~1.8
+"!BÙM!"+.05 Bác Gạo:văng phải ; Tèo:mặt ngut
+"Hôm nay lệch ít" Bác Gạo:rơi ; Bác Gạo:cười ; Bác Gạo:mặt cuoi ; máy trung Bác Gạo goc=-8
+"Hôm qua bác bay" Bác Gạo:chỉ ; Bác Gạo:nhìn lên ; máy can Bác Gạo goc=-14
+"Cả sân cười" đám 1 ; kho Cười lăn @1.6,1.0,.4 *1.3 ~2.6 ; Bà Xôi:cười ; máy toan Bác Gạo,Bà Xôi,Tèo goc=4
+"Tèo cũng cười" Tèo:cười~1.6 ; Tèo:mặt cuoi ; máy trung Tèo goc=12
+"Nhưng mà cười xong" Tèo:cúi ; Tèo:mặt buon ; Tèo:nhìn xuống ; đám .2
+"không ai thấy" máy can Tèo goc=20 ; kho Lá khô lăn @-2.0,.1,1.4 *1.0 ~2.5
+
+[2]
+vai Tèo -1.1,.9 | Râu Cong 1.0,.7
+do Chõng tre 1.3,-.3 *1.0 | Ấm tích 2.3,1.1 | -Sách bí kíp | +Bí kíp trơn Râu Cong.tayP *.9 #sach | +Giấy nợ 1.8,1.3
+"^" máy rộng 0,2.6,9 ; Râu Cong:đếm ; Tèo:đi -1.1,1.0 ; #sach:ẩn
+"Râu Cong đang ngồi" máy trung Râu Cong goc=-12 ; Râu Cong:đếm ; Râu Cong:mặt lo
+"nhét vội xuống" Râu Cong:giật mình~.9 ; Râu Cong:mặt ngut ; kho Giấy bay @1.7,.5,1.2 *.9 ~1.6
+"Thầy ơi Mười năm" máy can Tèo goc=14 ; Tèo:mặt buon
+"Mà chiêu đó toàn" Tèo:nhìn xuống ; máy can Tèo goc=8 xa=.95
+"Râu Cong nhìn nó" máy can Râu Cong goc=-12 ; Râu Cong:nhìn Tèo ; Râu Cong:mặt kieu
+"mà thấy mắt thằng" Râu Cong:mặt buon ; máy quavai Tèo,Râu Cong
+"Ông với tay lên" Râu Cong:chỉ ; Râu Cong:lên .35~.4 ; Râu Cong:nhìn lên ; máy trung Râu Cong goc=10 ngua=-6
+"lấy xuống một quyển" #sach:hiện ; Râu Cong:lên 0~.3 ; Râu Cong:cầm đồ ; bụi @1.2,1.2,1.1 *.7
+"phủ bụi dày" máy can #sach,Râu Cong goc=-4 ; bụi @1.2,1.1,1.3 *.5
+"Đây là chiêu thứ" Râu Cong:mặt ranh ; máy can Râu Cong goc=-14 ; hào quang #sach màu=#4fd0ff,#bfefff *.7 ~4
+"Chiêu này đánh đâu" Râu Cong:mặt gan ; máy day Râu Cong goc=-8
+"Tèo đưa hai tay" Tèo:đỡ nước bằng hai tay ; Tèo:mặt ngo ; máy trung Tèo,Râu Cong goc=4
+"Ông chưa buông" Râu Cong:lắc đầu~1 ; Râu Cong:mặt lo
+"Trang cuối có" máy can Râu Cong goc=-10 ; Râu Cong:nhìn #sach
+"Con học thì" Râu Cong:gãi đầu ; Râu Cong:mặt lo ; kho Dấu hỏi quanh đầu @Râu Cong *.9 ~3
+
+[3]
+bối cảnh Am sư phụ | sáng
+vai Tèo -1.9,.9 | Râu Cong -3.3,-.2
+do Cọc gỗ tập -3.0,1.6 *.8 | -Sách bí kíp | +Lá treo 2.1,.4 #la | +Lá treo thủng 2.1,.4 #thung
+"^" #thung:ẩn ; máy trung Tèo goc=12 ; Tèo:đẩy chưởng hai tay ; kho Tua nhanh ngày đêm @0,1.6,-2.2 *1.3 ~5
+"Tay phồng rộp" máy can Tèo goc=18 ; Tèo:mặt gan ; kho Mồ hôi hột @Tèo *1.0 ~2
+"Mưa cũng luyện" mưa @0,0,.5 ~2.2 ; Tèo:tung chưởng một tay ; máy toan Tèo goc=-8
+"trăng cũng luyện" Tèo:đá ; máy trung Tèo goc=-14
+"Tới sáng ngày" Tèo:tấn ; máy đặt -3.6,1.7,4.4 .9,1.2,.2 f=44 ; Tèo:mặt gan
+"treo cách ba mươi" máy can #la goc=-10
+"Tèo nhắm Tèo" Tèo:gồng ; Tèo:mặt nham ; máy can Tèo goc=16 ; hào quang Tèo.tayP màu=#3fb8ff,#bff0ff *.5 ~2
+"!VÚT!"-.2 Tèo:chưởng #la màu=#3fb8ff,#bff0ff,#ffffff ; máy đặt -.2,1.6,5.4 .1,1.25,.4 f=46 ~1.6
+"!VÚT!"+.05 #la:ẩn ; #thung:hiện ; #thung:rung
+"Một luồng chưởng xanh" máy trung #thung goc=8 ; kho Lá xoáy @2.1,1.1,.5 *.7 ~2.4
+"thủng một lỗ tròn" máy can #thung goc=-4 xa=.8 ; #thung:rung
+"Tèo đứng ngó" máy can Tèo goc=10 ; Tèo:mặt ngo
+"Tèo ngồi thụp" Tèo:khóc ; Tèo:mặt hoe ; máy toan Tèo goc=-6
+"Mười năm Mười năm" Râu Cong:mặt buon ; máy toan Tèo,Râu Cong goc=10 ; kho Nước mắt phun @Tèo *.7 ~2
+
+[4]
+vai Tèo -2.5,.9 | Bác Gạo 1.0,.1 | Cô Bảy 3.1,.9 | Ông Đô Vật 2.2,-.6 | Đám dân làng 3.2,-3.2
+do Cọc gỗ tập .0,.3 *.9 #coc | Loa làng Cô Bảy.tayP *.8 | +Bụi cây 1.9,1.5 *1.0 #bui | +Bụi cây 3.3,1.7 *1.0 #bui2
+"^" máy rộng .2,2.8,9.5 ; Tèo:đi -2.3,.9 ; Bác Gạo:vẫy
+"Vừa giơ tay" Tèo:chỉ ; Cô Bảy:chạy 3.6,.6 ; Ông Đô Vật:chạy 2.6,.7 ; đám 0 ; máy toan Ông Đô Vật,Cô Bảy goc=-8 ; Cô Bảy:mặt so ; Ông Đô Vật:mặt so
+"nhảy vào bụi" Ông Đô Vật:run ; Cô Bảy:run ; bụi @2.2,.3,1.3 *1.3
+"!BÙM!"-.2 Tèo:chưởng #coc màu=#3fb8ff,#bff0ff,#ffffff ; máy đặt -.6,1.5,5.6 -.5,1.1,.4 f=46 ~1.6
+"!BÙM!"+.05 #coc:vỡ ; kho Đồ gỗ vỡ @0,.6,.4 *1.2 ~1.6 ; Bác Gạo:giật mình ; Bác Gạo:mặt het
+"Cái cọc gỗ gãy" máy trung Bác Gạo goc=-8 ; Bác Gạo:mặt ngo
+"Không phải ai khác" Bác Gạo:nhìn xuống ; máy can Bác Gạo goc=-14
+"Người ta thò đầu" máy trung Ông Đô Vật,Cô Bảy goc=-6 ; Ông Đô Vật:mặt ngo ; Cô Bảy:mặt ngo ; đám .3
+"sờ nắn lại" Ông Đô Vật:xoa bụng ; Cô Bảy:nhìn quanh
+"Bác Gạo đứng ngay" Bác Gạo:đứng ; máy can Bác Gạo goc=6 ; Bác Gạo:mặt ngo
+"Trời đất ơi" Bác Gạo:vẫy ; Bác Gạo:mặt cuoi ; máy trung Bác Gạo goc=-10
+"Thằng Tèo nó" Bác Gạo:chỉ ; máy toan Bác Gạo,Tèo goc=6 ; Bác Gạo:nhìn Tèo
+"Họ ùa ra" đám 1 ; Ông Đô Vật:chạy -1.6,.4 ; Bác Gạo:chạy -3.2,.2 ; máy rộng -1.2,2.4,8.5 ; Tèo:mặt ngo
+"Một lần" Tèo:bay 0,2.0,0~.45 ; Tèo:nhảy ; Ông Đô Vật:vỗ tay ; Bác Gạo:vỗ tay ; kho Hoa giấy @-2.0,2.0,.4 *1.5 ~5
+"Một lần"+.5 Tèo:bay 0,-2.0,0~.4
+"Hai lần" Tèo:bay 0,2.6,0~.5 ; Tèo:mặt cuoi
+"Hai lần"+.55 Tèo:bay 0,-2.6,0~.5
+"Cô Bảy khóc" Cô Bảy:khóc ; Cô Bảy:mặt hoe ; máy trung Cô Bảy goc=-12 ; kho Sóng âm @Cô Bảy *.9 ~3 ; kho Nước mắt phun @Cô Bảy *.8 ~2.6
+
+[5]
+vai Tèo -2.3,1.0 | Cướp Râu Xanh 1.5,.9 | Toán cướp 3.0,-.9 | Đám dân làng -3.8,-2.4
+do Đao mẻ Cướp Râu Xanh.tayP *.9 | -Bao tiền cướp
+"^" máy rộng .3,2.6,9.5 ; Cướp Râu Xanh:cười to ; Cướp Râu Xanh:mặt ranh
+"Đen cho hắn" máy can Tèo goc=14 ; Tèo:mặt kieu ; Tèo:khoanh tay
+"Hắn mới nói" máy trung Cướp Râu Xanh goc=-12 ; Cướp Râu Xanh:nói ; Cướp Râu Xanh:mặt gian
+"!VÚT!"-.2 Tèo:chưởng Cướp Râu Xanh màu=#3fb8ff,#bff0ff,#ffffff ; máy đặt -.4,1.6,6.6 .3,1.2,.2 f=46 ~1.8
+"!VÚT!"+.1 nổ @2.4,1.0,-.6 *1.2 màu=#3fb8ff,#bff0ff,#ffffff ; nổ @4.0,1.2,-.9 *1.2 màu=#3fb8ff,#bff0ff,#ffffff ; Cướp Râu Xanh:văng phải~1.8 ; Toán cướp:bay 3,6,-12~2.4 ; rung .14
+"Không lệch một" máy đặt 0,1.2,6 2.5,3.4,-6 f=46 ; kho Bay văng dây chuyền @3.0,2.2,-5.0 *1.6 ~3
+"Chúng bay qua" máy đặt .2,1.0,5.4 1.2,3.6,-7 f=44 ; đám .5
+"Hôm nay không trúng" Cướp Râu Xanh:hiện ; máy lui Tèo goc=10 ; Tèo:nhìn lên ; Tèo:mặt kieu
+"Tiếng hắn nhỏ" máy trung Tèo goc=16 ; Tèo:phất tay~1.4
+"Cả cổng làng im" đám 0 ; máy rộng -.8,2.3,8.5
+"Rồi vỡ òa" đám 1 ; kho Đám đông hò reo @-2.6,1.2,-.6 *1.4 ~2.5 ; kho Hoa giấy @-1.6,2.2,.4 *1.5 ~3 ; Tèo:cười to
+
+[6]
+vai Tèo áo choàng người hùng .0,.1,.42 | Minh chủ -2.2,.8 | Cô Bảy 2.3,.8 | Đám dân làng 3.6,-3.0 | +Bà Xôi 3.4,.2 | +Bé Út Khóc 1.3,1.5 | +Cu Hỏi -1.2,1.5
+do Bục phát biểu .0,.0 *.8 #buc | -Áo choàng đỏ | Cúp nắp nồi Tèo.tayP *.9 #cup | Hoa tặng Cô Bảy.tayP *.8
+"^" máy rộng .1,2.6,9 ; đám 1 ; kho Hoa giấy @0,2.6,.3 *2.0 ~8 ; Tèo:vẫy ; Tèo:mặt cuoi ; Minh chủ:vỗ tay
+"Cái cúp làm bằng" máy can Tèo,#cup goc=8 ; Tèo:cầm đồ ; kho Sạch lấp lánh #cup *.6 ~2.6
+"Cô Vải may cho" máy vong Tèo ; Tèo:xoay 1~1.6
+"Từ hôm nay Tèo" máy trung Minh chủ goc=12 ; Minh chủ:chỉ ; Minh chủ:mặt vui
+"Tèo là Tèo Trăm" máy cau Tèo ; Tèo:cười to ; Tèo:mặt kieu ; kho Hoa giấy @0,2.6,.3 *2.0 ~4 ; đám 1
+"Trẻ con đòi" máy toan Cu Hỏi,Bé Út Khóc goc=0 ; Cu Hỏi:vẫy ; Bé Út Khóc:nhảy ; Bé Út Khóc:mặt cuoi
+"Các cụ gọi" Minh chủ:chào ; Cô Bảy:chào ; máy toan Minh chủ,Tèo goc=6
+"Tèo về nhà" máy can Tèo goc=-10 ; Tèo:ôm ; Tèo:mặt nham
+"Đêm đó Tèo" Tèo:mặt cuoi ; máy can Tèo goc=12 xa=.9 ; kho Trái tim bay @Tèo *.5 ~3
+
+[7]
+vai Tèo áo choàng người hùng -1.0,.8 | Râu Cong .9,.7 | Đám dân làng -4.2,-2.6 | +Ông Trà 3.0,.5
+do -Áo choàng đỏ | Chõng tre .9,-.3 | +Ấm tích -.1,1.5 *.7 | +Ghế tròn -.55,1.5 *.8 #gt | +Cốc nước -.55,1.5 *.7 #chen
+"^" máy rộng -.2,2.6,9 ; Râu Cong:chào ; Râu Cong:mặt kieu ; đám 1
+"gọi ông là thầy" máy trung Râu Cong goc=-10 ; Râu Cong:cười to
+"Có ông chủ nợ" máy toan Ông Trà,Râu Cong goc=-8 ; Ông Trà:chào ; kho Tiền bay @2.4,1.2,.8 *.7 ~2
+"Ông vuốt râu" máy can Râu Cong goc=-14 ; Râu Cong:nói ; Râu Cong:mặt kieu ; đám .5
+"chỉ từng li" Râu Cong:truyền công~1.4
+"Thật ra hồi đó" Râu Cong:ngủ~1.6 ; Râu Cong:mặt nham ; kho Chữ Z ngủ @Râu Cong *.9 ~1.6
+"Nhưng lúc khách" đám 0 ; Ông Trà:ra phải ; máy trung Râu Cong,Tèo goc=4 ; Râu Cong:đứng ; Râu Cong:mặt lo ; Râu Cong:nhìn Tèo
+"Hồi trước nó" máy can Tèo goc=14 ; Tèo:mặt ngu
+"Hôm nay nó đặt" máy trung Tèo,#gt goc=6 ; #chen:trôi 0,.95,0~.01
+"Hôm nay nó đặt"+.3 #chen:trôi 0,-.5,0~1.4 ; Tèo:cầm đồ ; Tèo:cúi
+"đúng ngay giữa" máy can #gt goc=0
+"Con thấy trong" máy can Râu Cong goc=-12 ; Râu Cong:mặt lo
+"Dạ không Con" máy can Tèo goc=12 ; Tèo:gồng~1.4 ; Tèo:mặt vui
+"Ông ừ một tiếng" Râu Cong:gật đầu~1 ; máy can Râu Cong goc=-8
+"Ông nhìn cái nóc" Râu Cong:nhìn lên ; máy đặt 1.6,.9,4.2 .6,3.0,-2.0 f=42
+"ông chưa muốn vá" Râu Cong:mặt buon ; máy trung Râu Cong goc=10 ; kho Lá khô lăn @.5,.1,1.5 *1.0 ~2.5
+
+[8]
+vai Tèo áo choàng người hùng -1.9,.8 | Bà Hàng Xén -.5,.5 | Cô Ngại .6,.3 | Thợ Mộc 1.7,.1 | Đám dân làng=Đám trong nhà 3.2,-.9 | +Ông Nón 2.7,.6
+do Sổ nhờ việc Tèo.tayT *.9 #so | -Hoa tặng
+"^" máy rộng .4,2.3,8 ; Bà Hàng Xén:chào ; Tèo:giật mình~1 ; Tèo:mặt ngo ; đám .6
+"Cậu Tèo ơi" máy trung Bà Hàng Xén goc=-10 ; Bà Hàng Xén:mặt vui ; Bà Hàng Xén:nhìn Tèo
+"đập mãi không" Bà Hàng Xén:chỉ
+"Tèo đánh một"+.5 Tèo:chưởng .1,1.9,1.1 màu=#3fb8ff,#bff0ff,#ffffff ; máy toan Tèo,Bà Hàng Xén goc=4
+"Trúng con ruồi" kho Nổ bụp khói @.1,1.9,1.1 *.4 ~1
+"Cả hàng vỗ tay" Bà Hàng Xén:vỗ tay ; Cô Ngại:vỗ tay ; Thợ Mộc:vỗ tay ; đám 1 ; Tèo:mặt kieu
+"Thợ Mộc nhờ" máy trung Thợ Mộc goc=-8 ; Thợ Mộc:cúi ; Thợ Mộc:mặt vui
+"Cô Ngại nhờ" máy trung Cô Ngại goc=-8 ; Cô Ngại:cúi ; kho Kim bay @.8,1.2,.9 *.6 ~1.4
+"Có bà nhờ khều" máy toan Cô Ngại,Thợ Mộc,Ông Nón goc=-4 ; Thợ Mộc:chỉ ; Thợ Mộc:nhìn lên
+"Có ông nhờ gãi" Ông Nón:quay 150~.4 ; máy trung Ông Nón goc=-6 ; Ông Nón:mặt ngut
+"lên trên một chút" Ông Nón:lên .15~.3 ; Ông Nón:run
+"đúng rồi" Ông Nón:lên 0~.2 ; Ông Nón:mặt nham ; Ông Nón:quay 0~.4
+"Người hùng mà" máy can Tèo goc=12 ; Tèo:mặt ngut ; Tèo:gãi đầu
+"Tèo lấy quyển" Tèo:viết ; máy can Tèo,#so goc=8
+"Hết trang hai" kho Giấy bay @-1.5,1.4,1.0 *.9 ~2 ; kho Số đếm bay @-1.4,1.4,.9 *.8 ~2 ; Tèo:mặt lo
+
+[9]
+vai Tèo áo choàng người hùng -1.0,1.1 | Chú Cày 1.0,.6 | Bà Trứng 2.4,1.0 | Đám dân làng 3.6,-2.8 | +Anh Xe Ôm -2.9,.1
+do Sổ nhờ việc Tèo.tayT *.9 | -Áo choàng đỏ | +Thúng 1.9,-.9 #sot | +Quả trứng rời 1.7,1.3 *.9 #trung | +Tấm ván .0,1.6 *.6 #cui
+"^" máy rộng .4,2.6,9.5 ; kho Số đếm bay @-.6,1.7,1.1 *1.0 ~4 ; Tèo:chạy .2,1.2 ; đám .7
+"Rồi năm mươi" Tèo:chạy -1.6,.9 ; kho Vệt tốc độ @-.6,.9,1.0 *1.2 ~2 ; máy lia Tèo goc=6
+"Rồi một trăm" Tèo:chạy -.8,1.2 ; Tèo:mặt lo
+"Người ta không tự" Chú Cày:khoanh tay ; Chú Cày:chỉ~1.6 ; Chú Cày:mặt kieu ; máy trung Chú Cày,#sot goc=-6
+"vì Tèo ném" Tèo:ném ; kho Giấy bay @1.2,1.2,-.2 *.8 ~1.6
+"Người ta không tự gõ" máy toan Anh Xe Ôm,Tèo goc=8 ; Anh Xe Ôm:chỉ
+"nhờ Tèo đứng xa" Tèo:chưởng -4.2,1.1,-.9 màu=#3fb8ff,#bff0ff,#ffffff ; tiếng AT368 -4
+"Đập hộ tôi" máy trung Bà Trứng goc=-10 ; Bà Trứng:mặt vui ; Bà Trứng:nhìn Tèo ; Tèo:mặt ngu
+"Tay cậu đập" Bà Trứng:vỗ tay ; máy can Bà Trứng goc=-14
+"Tèo đập trứng" Tèo:chưởng #trung màu=#3fb8ff,#bff0ff,#ffffff ; máy trung Tèo,#trung goc=4
+"Tèo đập trứng"+.2 #trung:vỡ ; sao @1.7,.5,1.4 *.4 màu=#ffd23e,#fff6c8
+"Tèo chẻ củi" Tèo:tung chưởng một tay ; kho Đồ gỗ vỡ @.0,.4,1.6 *.8 ~1.2 ; #cui:rung ; máy trung Tèo goc=-8
+"Tèo bẻ ngô" Tèo:đẩy chưởng hai tay ; kho Mồ hôi hột @Tèo *1.0 ~3 ; Tèo:mặt lac
+"Cái áo choàng" máy lia Tèo goc=12 ngua=8 ; Tèo:đi 2.9,1.5~3.6 ; kho Bùn bắn @-.2,.1,1.2 *.8 ~2 ; Tèo:mặt buon
+"Không có lúc nào" Anh Xe Ôm:vẫy ; Chú Cày:vẫy ; đám .8 ; máy rộng .8,2.5,9
+
+[10]
+vai Tèo áo choàng người hùng -1.3,1.1 | Bà Bán Cá .6,.8 | Cô Hai Rau Răm 2.8,.9 | Đám dân làng -4.0,-3.0
+do -Sạp cá | Cá to Bà Bán Cá.tayT *.8 | Sổ nhờ việc -.5,1.7 *1.2 #so | +Gầu nước Bà Bán Cá.tayP *.9 #gao
+"^" máy trung Tèo goc=12 ; Tèo:ngồi ; Tèo:mặt lac ; kho Mồ hôi hột @Tèo *1.1 ~5 ; đám .5 ; #gao:ẩn
+"Bà Bán Cá đưa" #gao:hiện ; máy trung Bà Bán Cá,Tèo goc=-4 ; Bà Bán Cá:cầm đồ ; Bà Bán Cá:nhìn Tèo ; Tèo:nhìn Bà Bán Cá
+"Con ăn gì" máy can Bà Bán Cá goc=-12 ; Bà Bán Cá:mặt lo
+"Dạ chưa Còn" máy can Tèo goc=14 ; Tèo:mặt buon
+"Bà nhìn quyển" máy can #so,Bà Bán Cá goc=-6 ; Bà Bán Cá:nhìn #so ; Bà Bán Cá:khoanh tay
+"Cả chợ này chỉ" máy toan Bà Bán Cá,Tèo goc=8 ; đám .4
+"Người ta nhờ" máy trung Bà Bán Cá goc=-14 ; Bà Bán Cá:mặt lo ; Bà Bán Cá:lắc đầu~1.2
+"Mà giúp tới mức" máy day Bà Bán Cá goc=-10 ; Bà Bán Cá:mặt buon
+"Tèo chưa kịp" Tèo:gãi đầu ; Tèo:mặt ngu ; máy can Tèo goc=10
+"thì có tiếng gọi" Cô Hai Rau Răm:vẫy ; Cô Hai Rau Răm:mặt vui ; máy trung Cô Hai Rau Răm goc=-10
+"Cái lá nằm ngay" Cô Hai Rau Răm:nhìn xuống ; Cô Hai Rau Răm:chỉ ; máy can Cô Hai Rau Răm goc=-4 ; kho Lá xoáy @3.2,.7,1.2 *.5 ~2
+
+[11]
+vai Tèo mắt thâm quầng -1.1,.8 | Cu Hỏi 2.1,.7
+do Mâm cơm -.3,1.4 *.9 | Sổ nhờ việc -2.2,1.2 #so | Cúp nắp nồi -2.7,-.5 | +Quả bóng rơm Cu Hỏi.tayP *.9
+"^" Cu Hỏi:ẩn ; máy rộng -.4,2.0,7 ; Tèo:ngồi ; Tèo:mặt lac
+"Mâm cơm nguội" máy trung Tèo goc=12 ; kho Lá khô lăn @.2,.1,1.3 *.7 ~2
+"Tèo cầm đũa" Tèo:ăn
+"!CỘC CỘC" Tèo:giật mình~.8 ; Tèo:ngồi ; Tèo:mặt buon ; rung .03
+"Lại có người" Tèo:nhìn phải ; máy can Tèo goc=-10
+"Anh Tèo ơi chiều" Cu Hỏi:hiện ; máy trung Cu Hỏi goc=-10 ; Cu Hỏi:mặt vui ; Cu Hỏi:ôm
+"Vì sao anh không" Cu Hỏi:mặt ngo ; máy can Cu Hỏi goc=-14
+"Anh bận quá" máy can Tèo goc=12 ; Tèo:mặt lac
+"Hôm qua Tèo" máy toan Tèo,Cu Hỏi goc=0
+"Hôm kia cũng" Cu Hỏi:mặt buon ; Cu Hỏi:nhìn xuống
+"Cu Hỏi gật đầu" Cu Hỏi:gật đầu~1 ; máy can Cu Hỏi goc=-8
+"ôm quả bóng" Cu Hỏi:đi 4.8,.2~3 ; máy trung Cu Hỏi,Tèo goc=10 ; Tèo:nhìn Cu Hỏi
+"Nó không hỏi" máy can Tèo goc=16 ; Tèo:mặt buon
+
+[12]
+vai Tèo áo choàng người hùng -1.9,1.0 | Cu Hỏi .7,.0 | Trò Phấn 2.9,1.2 | Trẻ con làng -4.2,-2.4 | +Bé Diều 3.7,.2
+do Quả bóng rơm -1.3,1.3 *1.2 #bong | Khung thành tre 1.6,-1.3 *1.3 #gon
+"^" máy rộng .3,2.6,9 ; Tèo:chạy -2.0,1.0 ; Tèo:mặt cuoi ; Cu Hỏi:nhảy
+"Tèo sút một" Tèo:đá bóng~.8 ; #bong:trôi 2.8,.6,-2.5~.5 ; máy đặt -1.4,1.7,5.6 .5,.9,-.3 f=46 ; tiếng AT307 -14
+"Tèo sút một"+.9 sao @1.5,.7,-1.1 *.6 ; #bong:trôi -2.8,-.6,2.5~.4
+"Tèo sút cái nữa" Tèo:đá bóng~.8 ; #bong:trôi 2.9,.8,-2.5~.5
+"Tèo sút cái nữa"+.9 #bong:trôi -2.9,-.8,2.5~.4 ; Cu Hỏi:mặt ngo
+"Nhắm mắt sút" Tèo:mặt nham ; Tèo:đá bóng~.8 ; #bong:trôi 2.7,.5,-2.5~.5 ; máy trung Tèo goc=12
+"Nhắm mắt sút"+.9 #bong:trôi -2.7,-.5,2.5~.3
+"Đá ngược bằng" Tèo:quay 180~.3 ; Tèo:đá bóng ; #bong:trôi 2.9,.7,-2.5~.5 ; máy toan Tèo,#gon goc=-8
+"Mười không" Tèo:quay 0~.4 ; Tèo:đứng ; Tèo:mặt ngut ; kho Số đếm bay @1.0,1.9,-.4 *1.0 ~3 ; Cu Hỏi:mặt ngu ; máy trung Cu Hỏi goc=6
+"Bọn trẻ đứng" Trò Phấn:mặt ngu ; Bé Diều:mặt ngu ; máy toan Cu Hỏi,Trò Phấn,Bé Diều goc=-6 ; đám 0
+"Thôi bọn em" máy can Trò Phấn goc=-12 ; Trò Phấn:mặt buon
+"Đá với anh" Trò Phấn:lắc đầu ; máy trung Trò Phấn,Tèo goc=4 ; Tèo:mặt ngo ; Trò Phấn:nhìn Tèo
+"Tèo đứng một mình" Cu Hỏi:đi 5.5,-1.5~3 ; Trò Phấn:đi 7,.5~3 ; Bé Diều:đi 7,-.5~3 ; Trẻ con làng:ẩn ; máy lui Tèo goc=4 ; Tèo:mặt buon
+"Hồi trước Tèo đá" máy can Tèo goc=14 ; Tèo:mặt nham ; kho Hồi tưởng màu cũ @-.4,1.5,-.6 *1.2 ~6
+"bóng bay lên nóc" #bong:bay -2.2,3.4,-1.5~.9 ; Tèo:nhìn lên ; máy đặt -.6,1.1,5.6 -.3,2.1,-1.6 f=46
+"Cả lũ chạy" Tèo:mặt buon ; Tèo:nhìn xuống ; máy can Tèo goc=8 xa=.95
+
+[13]
+vai Tèo áo choàng người hùng -1.4,1.0 | Bác Gạo 1.1,.9 | Thầy Đồ 3.1,.1 | Đám dân làng -4.1,-3.0 | +Bà Giặt 2.3,-.9
+do Bao gạo 2.0,1.5 | -Sạp hàng | +Rau muống Tèo.tayP *.9
+"^" máy rộng .3,2.6,9.3 ; Tèo:đi -1.2,1.0 ; đám .2
+"người ta đứng dậy" Bác Gạo:chào ; Thầy Đồ:chào ; Bà Giặt:chào ; máy toan Bác Gạo,Thầy Đồ,Bà Giặt goc=-6
+"Chào xong thì" Thầy Đồ:quay 120 ; Bà Giặt:quay -140 ; Bác Gạo:đứng
+"Không ai kéo" máy trung Tèo goc=10 ; Tèo:mặt buon ; kho Vòng tròn trống @-1.2,.05,1.0 *.9 ~3
+"Bác Gạo thấy" máy trung Bác Gạo goc=-8 ; Bác Gạo:cúi ; Bác Gạo:mặt ngut
+"Ngày xưa bác" Bác Gạo:xoa bụng~2.4 ; Bác Gạo:mặt cuoi ; kho Hồi tưởng màu cũ @1.2,1.4,-.3 *1.0 ~4
+"khoe hôm qua mày" Bác Gạo:chỉ ; máy can Bác Gạo goc=-12
+"Bác Gạo dạo này" máy can Tèo goc=12 ; Tèo:mặt vui ; Tèo:vẫy~1
+"Dạ khỏe cảm ơn" Bác Gạo:cúi ; Bác Gạo:mặt ngut ; máy can Bác Gạo goc=-10
+"Cậu Tèo Bác gọi" máy can Tèo goc=8 ; Tèo:mặt ngo
+"tay cầm mớ rau" Tèo:mặt buon ; Tèo:cầm đồ
+"dù chỉ cách bác" máy lui Tèo,Bác Gạo goc=0 ; kho Vạch đo mét @-.1,.1,1.4 *1.0 ~3
+
+[14]
+vai Tèo áo choàng người hùng -3.3,.9 | Thầy Đồ 1.6,.5 | Ông Cờ Tướng 2.7,.5 | Ông Đô Vật -1.5,-.2 | Đám dân làng=Đám trong nhà 3.4,-1.6 | +Ông Trà .6,-.5
+bối cảnh Trong đình | chiều mưa
+do Bàn cờ 2.1,1.3 *.9 | Chiếu -.4,1.0 *1.3 #chieu | Ấm tích .7,.3 *.8
+"^" tiếng AT014 -14 ; máy rộng .2,2.3,8 ; Thầy Đồ:chỉ ; Ông Trà:nói
+"Hồi trước Tèo ngồi" máy toan Thầy Đồ,Ông Cờ Tướng goc=-8 ; Thầy Đồ:cười ; Ông Cờ Tướng:cười ; kho Hồi tưởng màu cũ @1.6,1.6,-.6 *1.2 ~5
+"Ai cũng kéo" Ông Đô Vật:lùi~1 ; máy trung Ông Đô Vật,Ông Trà goc=6
+"rồi lại nhích" Ông Đô Vật:đứng ; Ông Trà:cười
+"Hôm nay Tèo bước" Tèo:đi -2.0,1.1~1.6 ; máy trung Tèo goc=14
+"Cả đình đứng" Thầy Đồ:chào ; Ông Cờ Tướng:chào ; Ông Trà:chào ; Ông Đô Vật:chào ; máy rộng .2,2.2,7.6
+"Họ nhường cho" máy tren #chieu xa=1.2
+"Mời cậu ngồi" máy trung Ông Đô Vật goc=8 ; Ông Đô Vật:mặt ngut ; Ông Đô Vật:chỉ
+"Cái chiếu rộng" Tèo:đi -.4,1.2~1.4 ; máy toan #chieu,Tèo goc=-6
+"Tèo ngồi một mình" Tèo:ngồi ; Tèo:mặt buon ; máy lui Tèo goc=0 ; kho Vòng tròn trống @-.4,.06,1.2 *1.0 ~3
+"Người ta uống trà" Thầy Đồ:cúi ; Ông Cờ Tướng:đứng ; Ông Cờ Tướng:mặt nham ; máy toan Thầy Đồ,Ông Cờ Tướng goc=-10
+"Không ai cãi nhau" Ông Trà:mặt nham ; máy can Tèo goc=12
+"Mưa rơi trên" tiếng AT014 -9 ; máy can Tèo goc=-8 ; Tèo:nhìn lên ; Tèo:mặt hoe
+
+[15]
+bối cảnh Nhà Tèo | đêm
+vai Tèo mắt thâm quầng -.4,.8
+do Cúp nắp nồi .9,1.1 *1.3 #cup | Áo choàng đỏ 2.0,-.5 | -Gương
+"^" máy trung Tèo goc=-10 ; Tèo:nhìn phải ; Tèo:mặt ngu
+"tung thử một" Tèo:tung chưởng một tay ; máy toan Tèo goc=8
+"Chưởng cũ Chưởng" kho Hồi tưởng màu cũ @-1.6,1.5,-.4 *1.0 ~4 ; Tèo:tấn ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a *.4 ~1.6
+"Không ra" Tèo:đứng ; Tèo:mặt ngo ; kho Khói xì @-.1,1.1,1.1 *.6 ~1.4 ; máy can Tèo goc=10
+"Tèo thử lần nữa" Tèo:tung chưởng một tay ; máy trung Tèo goc=-6
+"Ra nhưng mà xanh" Tèo:chưởng 1.0,4.2,-2.4 màu=#3fb8ff,#bff0ff,#ffffff ; Tèo:mặt ngo ; máy đặt -1.6,1.1,4.6 .2,1.9,-.8 f=44
+"Nó xuyên đúng" máy can Tèo goc=8 ngua=-10 ; Tèo:nhìn lên ; Tèo:mặt ngo ; sao @.9,2.7,-1.6 *.6
+"Tèo ngồi xuống" Tèo:ngồi ; Tèo:mặt buon ; máy trung Tèo,#cup goc=6
+"phản chiếu một gương" máy can #cup,Tèo goc=-4 ; kho Sạch lấp lánh #cup *.6 ~2.5
+"Tèo cố nhớ" máy can Tèo goc=14 ; Tèo:mặt lac
+"Nhớ mãi không" Tèo:mặt hoe
+"Hóa ra bàn tay" máy can Tèo goc=-8 ngua=6 ; Tèo:nhìn xuống ; hào quang Tèo.tayP màu=#3fb8ff,#bff0ff *.5 ~6
+"Mang theo cả" máy lui Tèo goc=0 ; kho Chiêu tắt ngúm @-.1,1.0,1.1 *.6 ~2
+
+[16]
+bối cảnh Vườn rau và giàn mướp | sáng sớm
+vai Tèo mắt thâm quầng -1.7,.7 | Gà .4,1.0 *.9 | Cu Hỏi 4.4,-1.4
+do Chuồng gà -3.6,-.9 | Mẹt thóc .1,1.5 *1.2 #met
+"^" máy toan Tèo,Gà goc=6 ; Tèo:ném ; Tèo:mặt lac
+"Từng hạt từng hạt" máy tren #met xa=.9 ; sao @.1,.3,1.5 *.3 màu=#ffe08a,#fff6c8 ~2
+"Con Gà nhìn" máy can Gà goc=-10 ; Gà:mặt ngu ; Gà:nhìn xuống
+"Hồi trước Tèo ném" kho Hồi tưởng màu cũ @.2,1.5,-.8 *1.2 ~5 ; Gà:chạy 2.2,.6 ; máy lia Gà goc=-4 ; sao @1.0,1.0,.8 *1.2 màu=#ffe08a,#fff6c8 ~2
+"vừa chạy vừa mổ" Gà:chạy .5,1.0 ; Gà:mặt cuoi
+"Giờ nó đứng" Gà:ăn ; Gà:mặt nham ; máy can Gà goc=-14
+"Ăn được một nửa" Gà:đi -4.6,.9~3.4 ; Gà:mặt buon ; máy toan Gà,Tèo goc=4 ; Tèo:nhìn Gà
+"Gà ơi Cả mày" máy can Tèo goc=10 ; Tèo:mặt hoe
+"Ngoài rào có" Cu Hỏi:cười ; Cu Hỏi:mặt cuoi ; máy trung Cu Hỏi goc=-4 ; kho Cười lăn @4.0,.9,-1.0 *.9 ~4
+"Đứa nào sút" Cu Hỏi:đá bóng
+"Chúng ôm bụng" Cu Hỏi:cười
+"Tèo đứng sau" máy quavai Tèo,Cu Hỏi ; Tèo:nhìn Cu Hỏi
+"không dám bước" máy can Tèo goc=-12 ; Tèo:mặt buon
+
+[17]
+vai Bá Hộ .9,.5 | Quản Gia 2.5,.3 | Tèo áo choàng người hùng -1.7,.8
+do Xâu tiền Bá Hộ.tayP *.8 | Hợp đồng Quản Gia.tayP *.8 | -Bàn tính | +Mâm cỗ -.3,1.5 *1.1 #co
+"^" máy rộng .3,2.2,7.8 ; Bá Hộ:chào ; Bá Hộ:mặt ranh
+"Cỗ bày ra" máy trung #co,Bá Hộ goc=-4 ; kho Mùi thơm hiện hình @-.3,.7,1.5 *.7 ~3
+"Tèo đói mà" Tèo:xoa bụng~1.4 ; Tèo:mặt so ; máy can Tèo goc=12 ; kho Bụng réo @Tèo *.9 ~1.6
+"không dám gắp" Tèo:đứng ; Tèo:mặt ngut
+"Ta có việc nhỏ" máy trung Bá Hộ goc=-10 ; Bá Hộ:mặt ranh ; Bá Hộ:nói
+"Làng bên có" Bá Hộ:chỉ ; máy trung Bá Hộ,Quản Gia goc=-6 ; Quản Gia:mặt ranh
+"Trăm phát trăm trúng" máy day Bá Hộ goc=-12 ; Bá Hộ:mặt liec
+"Cái đập vỡ" máy trung Quản Gia goc=-10 ; Quản Gia:đếm ; kho Tiền bay @2.3,1.5,.7 *.9 ~4
+"thì họ phải mua" Bá Hộ:cười to ; Bá Hộ:mặt cuoi ; máy trung Bá Hộ goc=4
+"Quản Gia đã in" Quản Gia:cầm đồ ; máy can Quản Gia goc=-14
+"Con không làm" Tèo:lắc đầu ; Tèo:mặt gan ; máy can Tèo goc=14
+"Không làm thì" Bá Hộ:phất tay~1.2 ; Bá Hộ:mặt gian ; máy trung Bá Hộ goc=-8
+"Ta đã thuê" máy day Bá Hộ goc=-12 ngua=-6 ; Bá Hộ:mặt ranh
+"Trong quyển sổ" Tèo:giật mình ; Tèo:mặt ngo ; máy can Tèo goc=10
+"cậu quên rồi" Tèo:mặt so ; máy quavai Bá Hộ,Tèo
+
+[18]
+bối cảnh Làng đêm | đêm mưa
+vai Tèo mắt thâm quầng -1.2,1.0 | Râu Cong 1.0,.8 | +Hắc Y Nhân 2.9,-.4
+do Sổ nhờ việc Tèo.tayP *1.0 #so | Đèn lồng -2.0,1.4 | +Nón lá Hắc Y Nhân.dau *1.1
+"^" Râu Cong:ẩn ; Hắc Y Nhân:ẩn ; mưa @0,0,.6 ~40 ; máy trung Tèo goc=10 ; Tèo:cầm đồ
+"Trang mười chín" máy can Tèo,#so goc=14 ; Tèo:mặt ngo
+"Có một ông khách" Hắc Y Nhân:hiện ; Hắc Y Nhân:cúi ; máy trung Hắc Y Nhân goc=-10 ; kho Hồi tưởng màu cũ @2.6,1.5,-1.4 *1.2 ~6
+"Bận quá Tèo" máy toan Tèo,Hắc Y Nhân goc=4
+"Tèo dạy luôn" Hắc Y Nhân:tấn ; máy can Hắc Y Nhân goc=-14
+"Tèo chạy lên" Hắc Y Nhân:ẩn ; Râu Cong:hiện ; Tèo:chạy -.6,1.0 ; máy toan Tèo,Râu Cong goc=-4 ; kho Vệt tốc độ @-1.2,.9,1.0 *1.0 ~1.4 ; Tèo:mặt het
+"Ông nghe xong" máy can Râu Cong goc=-10 ; Râu Cong:mặt buon ; Râu Cong:nhìn Tèo
+"Chiêu hai thì" máy trung Râu Cong goc=-12 ; Râu Cong:mặt lo
+"Hai người cùng biết" kho Đẩy chưởng hai màu @.1,1.2,-.4 *1.0 ~4 ; máy trung Râu Cong,Tèo goc=6
+"Không ai trúng" Râu Cong:lắc đầu~1.2
+"Vậy làm sao" máy can Tèo goc=12 ; Tèo:mặt lo ; Tèo:nhìn Râu Cong
+"Râu Cong nhìn ra" Râu Cong:nhìn phải ; máy can Râu Cong goc=14
+"Ông nói một câu" máy trung Râu Cong goc=8 ; Râu Cong:mặt gan
+"chỉ có một chiêu" máy day Râu Cong goc=-10 ; kho Nhịp tim chạy theo chỉ @0,1.5,-.6 *1.0 ~4
+"Vì chính người đánh" Tèo:mặt ngo ; máy can Tèo goc=8 ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a *.5 ~3
+
+[19]
+bối cảnh Am sư phụ | khuya
+vai Tèo mắt thâm quầng -.9,.9 | Râu Cong 1.3,.6
+do -Sách bí kíp | +Bí kíp trơn .1,1.5 *1.2 #sach | -Áo choàng đỏ | Đèn dầu .9,1.5 | +Áo choàng đỏ -1.9,1.3 #ao
+"^" mưa @0,0,-1.5 ~30 ; #ao:ẩn ; máy trung Râu Cong goc=-12 ; Râu Cong:mặt vui
+"Trả rồi con" Râu Cong:mặt lo ; máy can Râu Cong goc=-8
+"Con nghĩ cho" Râu Cong:nhìn Tèo ; máy quavai Tèo,Râu Cong
+"Tèo nhìn hai bàn" Tèo:đỡ nước bằng hai tay ; Tèo:nhìn xuống ; Tèo:mặt buon ; máy can Tèo goc=12 ngua=4 ; hào quang Tèo.tayP màu=#3fb8ff,#bff0ff *.5 ~7
+"Nhớ cái bục" kho Hồi tưởng màu cũ @-.9,1.9,-.6 *1.2 ~5 ; máy trung Tèo goc=-8 ; Tèo:mặt nham
+"Nhớ luôn mâm cơm" Tèo:mặt hoe ; máy can Tèo goc=10
+"và quả bóng rơm" máy day Tèo goc=6
+"Tèo cởi cái" #ao:hiện ; Tèo:cúi ; máy toan Tèo,#ao goc=8
+"Tèo đặt tay" Tèo:truyền công ; Tèo:mặt gan ; máy trung Tèo,#sach goc=-6 ; kho Kinh mạch phát sáng @Tèo *1.0 ~4
+"Tèo đặt tay"+1.0 kho Công lực truyền tay @-.3,.8,1.3 *.8 ~3 ; hào quang #sach màu=#3fb8ff,#bff0ff,#ffffff *1.1 ~4
+"Nó đi rồi" Tèo:đứng ; Tèo:mặt ngo ; máy can Tèo goc=10 ngua=4
+"chỉ còn một đốm" hào quang Tèo.tayP màu=#ff9a3a,#ffd27a *.4 ~6 ; Tèo:nhìn xuống ; máy can Tèo goc=18 xa=.9
+"như con đom đóm" Tèo:mặt vui ; Râu Cong:mặt vui ; máy trung Tèo,Râu Cong goc=4
+
+[20]
+bối cảnh Làng đêm | khuya mưa
+vai Tèo -3.0,1.1 | Râu Cong -5.6,.4 | Bác Gạo 1.9,.3
+do Đèn lồng Bác Gạo.tayP *.8 | -Ô giấy | Bao gạo Bác Gạo.dau *.9 #bao
+"^" mưa @0,0,.6 ~30 ; Bác Gạo:ẩn ; máy lia Tèo goc=8 ; Tèo:chạy -.9,1.1~2.4 ; Tèo:mặt lo
+"cửa bật mở" Bác Gạo:hiện ; Bác Gạo:chạy 1.2,.9 ; máy toan Bác Gạo,Tèo goc=-4 ; tiếng AT139 -6
+"Bác đội cái bao" Bác Gạo:mặt lo ; máy trung Bác Gạo goc=-10
+"Cậu Tèo Khuya" máy can Bác Gạo goc=-14 ; Bác Gạo:nhìn Tèo
+"Cháu ra đê" máy can Tèo goc=12 ; Tèo:mặt lo ; Tèo:chỉ
+"cháu đánh lệch" Tèo:mặt so ; Tèo:run ; máy can Tèo goc=6 xa=.95
+"Bác đứng khựng" Tèo:chạy -6.5,1.0 ; Bác Gạo:mặt ngo ; máy can Bác Gạo goc=-8
+"Nước chảy ròng" Bác Gạo:mặt hoe ; máy day Bác Gạo goc=-4
+"Rồi bác vứt" #bao:ẩn ; bụi @1.7,.2,1.2 *1.0 ; Bác Gạo:mặt gan ; rung .05 ; máy trung Bác Gạo goc=-10
+"Mười năm nay" Bác Gạo:gồng ; máy can Bác Gạo goc=-12 ngua=-6
+"Thêm một lần" Bác Gạo:chạy -6.5,1.3 ; máy lia Bác Gạo goc=6 ; kho Vệt tốc độ @.2,.9,1.0 *1.1 ~1.6
+
+[21]
+gio rạng sáng mưa
+vai Tèo -3.6,1.0 | Hắc Y Nhân .9,.7 | Bá Hộ 2.7,.3 | Quản Gia 3.8,-.1
+do Nón lá Hắc Y Nhân.dau *1.1 | -Biển cấm đánh | +Ô giấy Bá Hộ.tayP *1.0 | +Đập nước -1.2,-4.6 *1.1 #dap
+"^" mưa @0,0,.4 ~40 ; máy rộng .2,2.5,9.5 ; Hắc Y Nhân:khoanh tay ; Tèo:ẩn
+"Áo đen từ đầu" máy cau Hắc Y Nhân ; Hắc Y Nhân:mặt gian
+"Bá Hộ che ô" máy trung Bá Hộ,Quản Gia goc=-8 ; Bá Hộ:mặt ranh ; Quản Gia:mặt ranh
+"Cái đập nước nằm" máy đặt -.4,1.9,4.2 -1.2,1.2,-4.6 f=40 ~4
+"Nhà làng bên" máy đặt -.8,1.8,3.0 -1.2,1.1,-4.6 f=42 ~4
+"Cậu Tèo Cảm ơn" Tèo:hiện ; máy trung Hắc Y Nhân goc=-10 ngua=-5 ; Hắc Y Nhân:nói
+"Hai ta cùng chiêu" Hắc Y Nhân:chỉ ; máy toan Hắc Y Nhân,Tèo goc=6
+"Hắn giơ tay" Hắc Y Nhân:gồng ; hào quang Hắc Y Nhân.tayP màu=#3fb8ff,#bff0ff,#ffffff *.7 ~5 ; máy can Hắc Y Nhân goc=-14
+"Hắn nhắm vào" Hắc Y Nhân:quay #dap ; máy đặt 1.9,1.9,3.4 -.8,1.1,-3.6 f=42
+"Tèo bước ra" Tèo:đi -1.5,1.2~2 ; Tèo:mặt so ; máy trung Tèo goc=14
+"Không áo choàng" Tèo:run ; máy can Tèo goc=8
+"Tèo giơ bàn tay" Tèo:tấn ; Tèo:mặt gan ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a,#fff0c8 *.8 ~4 ; máy cau Tèo
+
+[22]
+gio rạng sáng mưa
+vai Tèo -2.6,1.1 | Hắc Y Nhân .4,.7 | Bá Hộ 2.1,.5 | Quản Gia 3.5,.2
+do -Ô giấy | +Nón lá Hắc Y Nhân.dau *1.1 | +Ô giấy Bá Hộ.tayP *1.0 #o | +Đập nước -1.2,-4.6 *1.1 #dap
+"^" mưa @0,0,.4 ~24 ; máy can Hắc Y Nhân goc=-12 ; Hắc Y Nhân:mặt liec ; Hắc Y Nhân:nhìn Tèo
+"Cậu ta nhắm" máy quavai Hắc Y Nhân,Tèo
+"Hắn nghiêng người" Hắc Y Nhân:né~1.4 ; Hắc Y Nhân:bay .25,0,0~.4 ; máy trung Hắc Y Nhân goc=-8 ; Hắc Y Nhân:mặt kieu
+"!BÙM!"-.2 Tèo:chưởng Hắc Y Nhân lệch -.4,3.6,.6 ; máy đặt -.8,1.5,6.2 -.9,1.6,.6 f=46 ~2
+"Chưởng cam bay ra" kho Chưởng cam lệch @-.6,1.5,.9 *1.5 ~4 ; Hắc Y Nhân:mặt ngu ; máy đặt 0,1.3,6.4 -.2,2.2,.4 f=46
+"Nó vòng lên trời" kho Chưởng cam lệch @.6,2.3,.6 *1.4 ~4 ; Hắc Y Nhân:nhìn lên ; Bá Hộ:nhìn lên ; Quản Gia:nhìn lên ; Tèo:nhìn lên ; máy toan Hắc Y Nhân,Bá Hộ,Quản Gia goc=-4 ngua=-8
+"Nó ngó nghiêng" Bá Hộ:mặt ngo ; Quản Gia:mặt ngo ; máy can Bá Hộ goc=-8
+"Nó thấy ai đứng" Bá Hộ:run ; Bá Hộ:mặt so ; máy day Bá Hộ goc=-4
+"Nó trúng Bá Hộ" nổ @2.1,1.1,.7 *1.1 màu=#ff9a3a,#ffd27a,#fff6c8 ; Bá Hộ:đánh bay ; Bá Hộ:bay 1.1,.9,-.2~.4 ; Bá Hộ:mặt het ; #o:ẩn ; rung .1 ; máy đặt 1.6,1.6,6.0 2.0,1.3,.3 f=46 ; tiếng AL003 -4
+"Bá Hộ bay trúng" nổ @3.3,1.2,.4 *.9 màu=#ffffff,#ffd27a ; Quản Gia:đánh bay ; Quản Gia:bay -1.8,1.1,.2~.45 ; Quản Gia:mặt het ; rung .08
+"Quản Gia bay trúng" nổ @1.2,1.3,.7 *.9 màu=#ffffff,#ffd27a ; Hắc Y Nhân:đánh bay ; Hắc Y Nhân:bay .9,.5,0~.4 ; Hắc Y Nhân:mặt het ; rung .08 ; kho Bay văng dây chuyền @1.4,1.2,.4 *1.2 ~1.6
+"Luồng xanh vọt" phun @1.2,1.2,.6 *1.4 ~.6 màu=#3fb8ff,#bff0ff ; kho Mây thủng @.6,3.2,-2.0 *1.3 ~3 ; máy đặt .2,.9,6.2 .9,3.0,-1 f=46 ; tiếng AL002 -4
+"Cái đập nước vẫn" máy đặt -1.0,1.9,3.0 -1.2,1.2,-4.6 f=42
+"Trên đê có ba" Hắc Y Nhân:bay .1,-.5,0~.3 ; Quản Gia:bay .0,-.62,.25~.3 ; Bá Hộ:bay -1.45,.08,.3~.35 ; Hắc Y Nhân:ngất ; Quản Gia:ngất ; Bá Hộ:ngất ; bụi @1.7,.2,.9 *1.4 ; kho Sao xoay quanh đầu @1.7,1.9,.8 *1.2 ~4 ; máy đặt 1.2,1.7,5.9 1.6,.8,.5 f=44
+"Hắn nhắm hắn" máy đặt 1.5,1.2,4.9 1.7,.8,.5 f=42
+"Dạ con cũng" máy trung Tèo goc=12 ; Tèo:gãi đầu ; Tèo:mặt cuoi
+
+[23]
+vai Tèo -.6,1.0 | Cu Hỏi -3.0,1.2 | Bác Gạo 1.9,.3 | Trưởng Làng Bên 3.3,.5 | Đám dân làng -4.0,-2.2
+bối cảnh Bờ đê | sáng
+do -Ô giấy | -Khăn trắng
+"^" kho Mây thủng @-.3,3.2,-2.0 *1.4 ~6 ; hào quang @-.6,.2,1.0 màu=#ffe08a,#fff6c8 *1.2 ~6 ; máy rộng -.3,2.5,9 ; Tèo:nhìn lên ; Tèo:mặt cuoi
+"Người hai làng" Bác Gạo:vào phải~1.3 ; Trưởng Làng Bên:vào phải~1.6 ; đám .8 ; máy toan Bác Gạo,Trưởng Làng Bên goc=-6
+"Cu Hỏi chạy trước" Cu Hỏi:chạy -1.6,1.2 ; máy lia Cu Hỏi goc=8
+"nhìn vệt khói cam" Cu Hỏi:nhìn lên ; kho Đường xoắn lại @.2,2.5,-.4 *1.0 ~3
+"Mắt nó sáng" máy can Cu Hỏi goc=12 ; Cu Hỏi:mặt cuoi ; sao @-1.6,1.7,1.5 *.5
+"Anh Tèo Anh đánh" Cu Hỏi:nhảy ; Cu Hỏi:nhìn Tèo ; máy trung Cu Hỏi,Tèo goc=8
+"Ừ Lệch rồi" máy can Tèo goc=-10 ; Tèo:nhảy ; Tèo:mặt cuoi
+"Hai anh em ôm" Cu Hỏi:chạy -1.15,1.1~.4 ; Tèo:ôm ; Cu Hỏi:ôm ; máy trung Tèo,Cu Hỏi goc=0 ; kho Hoa giấy @-.9,2.2,1.0 *1.3 ~4
+"Hai anh em ôm"+1.2 Tèo:nhảy ; Cu Hỏi:nhảy
+"trong khi ai cũng" Bác Gạo:mặt ngu ; Trưởng Làng Bên:gãi đầu ; Trưởng Làng Bên:mặt ngu ; máy toan Bác Gạo,Trưởng Làng Bên goc=-8 ; đám 0
+"Chưa thấy ai" máy rộng 0,2.3,8.6 ; Bác Gạo:cười ; Bác Gạo:mặt cuoi
+
+[24]
+bối cảnh Bờ đê | trưa
+vai Bá Hộ .7,1.1 | Quản Gia 1.5,.5 | Hắc Y Nhân 2.3,1.1 | Trưởng Làng Bên -1.0,.3 | Bộ Đầu Chậm 3.7,.6 | Tèo -2.5,.9
+do Sổ biên bản Bộ Đầu Chậm.tayP *.9 | -Còng tay | Hợp đồng Trưởng Làng Bên.tayP *.9 #hd
+"^" #hd:ẩn ; Bá Hộ:ngồi ; Quản Gia:ngồi ; Hắc Y Nhân:ngồi ; Bá Hộ:mặt lac ; Quản Gia:mặt lac ; Hắc Y Nhân:mặt lac ; Bộ Đầu Chậm:vào phải~2.4 ; máy rộng .5,2.4,9
+"Ông mở sổ" máy trung Bộ Đầu Chậm goc=-12 ; Bộ Đầu Chậm:viết ; Bộ Đầu Chậm:nhìn quanh~1.6
+"Ba người đáng nghi" máy toan Bá Hộ,Quản Gia,Hắc Y Nhân,Bộ Đầu Chậm goc=-4 ; Bộ Đầu Chậm:mặt ngu ; kho Sao xoay quanh đầu @Quản Gia *1.0 ~3
+"Trưởng Làng Bên nhặt" #hd:hiện ; Trưởng Làng Bên:cúi~.9 ; máy trung Trưởng Làng Bên goc=10
+"Ông đọc xong" Trưởng Làng Bên:mặt gian ; kho Khói tai @Trưởng Làng Bên *1.0 ~2 ; máy can Trưởng Làng Bên goc=-8
+"rồi quay sang" Trưởng Làng Bên:nhìn Tèo ; Trưởng Làng Bên:mặt ngo
+"Ruộng làng tôi" Trưởng Làng Bên:chào ; Trưởng Làng Bên:mặt vui ; máy trung Trưởng Làng Bên,Tèo goc=6
+"Cậu nhóc chiêu" máy can Trưởng Làng Bên goc=-12
+"Dạ Chưởng Lệch" máy can Tèo goc=14 ; Tèo:mặt cuoi ; Tèo:gãi đầu
+"Mà nó đi đâu" Tèo:cười
+"Bá Hộ bị phạt" Bá Hộ:đứng ; Bá Hộ:quét ; Bá Hộ:mặt buon ; máy trung Bá Hộ goc=-8 ; kho Mồ hôi hột @Bá Hộ *1.0 ~4 ; kho Bùn bắn @.9,.1,1.3 *.7 ~2
+"hết một mùa nước" Quản Gia:mặt buon ; Hắc Y Nhân:mặt buon ; máy toan Bá Hộ,Quản Gia,Hắc Y Nhân goc=-6
+"Hôm đó có cầu" kho Cầu vồng @-1.2,.4,-7.0 *4.2 ~5 ; máy rộng -.2,2.0,9.5
+"Nó cũng hơi" Tèo:chỉ ; Tèo:nhìn lên
+
+[25]
+bối cảnh Sân đình | chiều
+vai Tèo -2.6,.9 | Bác Gạo 1.5,.9 | Minh chủ 2.9,-.3 | Đám dân làng 3.8,-3.0 | Bá Hộ -.7,-1.9 | +Bà Xôi .2,1.2
+do Cọc gỗ tập -.8,.2 *.9 #coc | Cúp nắp nồi Tèo.tayP *.9 #cup | Nồi canh .9,1.7 *1.0 #noi | +Cúp nắp nồi .9,1.7,.42 *.8 #nap
+"^" #nap:ẩn ; máy rộng .1,2.7,9.5 ; Tèo:đi -.6,1.3 ; đám .8
+"Bà Xôi đang thiếu" máy trung Bà Xôi,Tèo goc=6 ; Bà Xôi:mặt cuoi ; Bà Xôi:vỗ tay
+"úp luôn lên" #cup:ẩn ; #nap:hiện ; #nap:trôi 0,.8,0~.01
+"úp luôn lên"+.1 #nap:trôi 0,-.8,0~.25 ; tiếng AL024 -2 ; Bà Xôi:cúi~.7 ; máy trung #noi,Bà Xôi goc=-4
+"Tèo đứng tấn" Tèo:đi -2.5,.9~.8 ; máy trung Tèo goc=12
+"Nhắm cái cọc" Tèo:tấn ; Tèo:mặt gan ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a *.6 ~3
+"Cả làng nhìn nhau" máy toan Bác Gạo,Bà Xôi,Minh chủ goc=-6 ; Bác Gạo:mặt ngo ; Minh chủ:mặt ngo ; Bà Xôi:mặt ngo
+"rồi cùng cười" Bác Gạo:cười~.9 ; Bà Xôi:cười~.9 ; Minh chủ:cười~.9 ; Bác Gạo:mặt cuoi ; Bà Xôi:mặt cuoi ; Minh chủ:mặt cuoi
+"rồi cùng chạy" Bà Xôi:chạy 3.4,.8 ; Minh chủ:chạy 4.6,-.8 ; Bác Gạo:chạy 2.0,.9 ; đám 1 ; máy rộng .4,2.5,9
+"!BÙM!"-.45 Tèo:chưởng #coc lệch Bác Gạo ; máy đặt .2,1.6,6.4 .0,1.4,.3 f=46 ~1.6
+"!BÙM!"+.05 Bác Gạo:văng trái~1.4
+"Bác Gạo bay một" máy đặt .2,1.0,6.0 -3.0,3.6,-3.4 f=46 ; Bác Gạo:ẩn ; kho Bay văng @-2.0,2.9,-2.6 *1.3 ~2
+"đáp xuống đống" Bác Gạo:hiện ; Bác Gạo:rơi ; Bác Gạo:ngồi ; máy trung Bác Gạo goc=-8 ; sao @2.0,.4,.9 *1.0 màu=#ffe08a,#e8c35a
+"Bác ngồi dậy" Bác Gạo:đứng ; Bác Gạo:xoa bụng
+"Mặt bác rạng" Bác Gạo:mặt cuoi ; máy can Bác Gạo goc=-12
+"Thằng Tèo Mày" Bác Gạo:vẫy ; Bác Gạo:mặt hoe ; máy can Bác Gạo goc=-6
+"Lần này bác" Tèo:mặt hoe ; máy can Tèo goc=12 ; kho Trái tim bay @Tèo *.5 ~3
+
+[26]
+bối cảnh Nhà Tèo | tối
+vai Tèo -.3,.5 | Cu Hỏi -1.4,.7 | Bác Gạo 1.2,.4 | Thầy Đồ 2.2,.8 | Râu Cong -2.6,.3
+do Mâm cơm .2,1.4 *1.2 #mam | Bát đũa 1.5,1.5 #bat | Nồi cơm -1.1,1.7 *.9
+"^" máy rộng .0,2.0,7.4 ; Tèo:ngồi ; Cu Hỏi:ngồi ; Bác Gạo:ngồi ; Thầy Đồ:ngồi ; Râu Cong:ngồi ; Tèo:mặt cuoi ; Bác Gạo:mặt cuoi ; kho Hơi nước @.2,.6,1.4 *.7 ~8
+"Ai cũng tới ăn" máy trung Bác Gạo,Thầy Đồ goc=-10 ; Bác Gạo:ăn~2 ; Thầy Đồ:ăn~2
+"Cả bọn thi nhau" Bác Gạo:chỉ ; Bác Gạo:nhìn lên ; Râu Cong:cười~2 ; máy rộng .0,1.9,7
+"mỗi người kể cao" Râu Cong:chỉ ; Râu Cong:nhìn lên ; Râu Cong:mặt kieu ; máy trung Râu Cong,Cu Hỏi goc=12 ; kho Cười lăn @.2,1.4,.3 *1.0 ~2
+"Anh Tèo đánh đâu" máy can Cu Hỏi goc=10 ; Cu Hỏi:mặt ngo ; Cu Hỏi:nhìn Tèo
+"Vì sao anh bỏ" máy can Cu Hỏi goc=14
+"Tèo gắp cho nó" Tèo:ném~1.4 ; máy toan Cu Hỏi,Tèo,Thầy Đồ goc=0
+"mà rơi sang" Thầy Đồ:giật mình~.9 ; Thầy Đồ:mặt cuoi ; máy trung Thầy Đồ goc=-10 ; sao @2.0,1.0,1.4 *.4
+"Trúng hết thì" Thầy Đồ:ngồi ; Tèo:ngồi ; máy can Tèo goc=8 ; Tèo:mặt vui
+"Mà giỏi một mình" máy day Tèo goc=-6 ; Tèo:nhìn Cu Hỏi
+"Cái mình làm dở" máy rộng .1,1.9,6.8 ; Bác Gạo:cười ; Cu Hỏi:cười ; Tèo:cười ; Cu Hỏi:mặt cuoi
+"Đôi khi nó quý" máy lui Tèo,Bác Gạo goc=4 ; Bác Gạo:mặt nham
+
+[27]
+bối cảnh Am sư phụ | khuya
+vai Râu Cong .3,.8 | Tèo -2.7,.1
+do -Sách bí kíp | +Bí kíp trơn Râu Cong.tayP *1.0 #sach | Đèn dầu 1.4,1.3
+"^" máy trung Râu Cong goc=-10 ; Râu Cong:cầm đồ ; Tèo:cúi
+"Trang cuối bật" kho Trang sách tự lật @.5,1.1,1.3 *.7 ~2 ; Râu Cong:giật mình~.8 ; Râu Cong:mặt ngo
+"giờ mực hiện" kho Chữ phát sáng @.4,1.7,1.0 *.8 ~4 ; máy can Râu Cong,#sach goc=6
+"Ông đeo kính" Râu Cong:nhìn #sach ; Râu Cong:mặt ngu ; máy can Râu Cong goc=-12
+"học xong nhớ" Râu Cong:mặt ngut ; Râu Cong:gật đầu~1.2
+"Ơ dưới còn" Râu Cong:mặt ngo ; máy day Râu Cong goc=-8
+"Muốn học chiêu" Tèo:giật mình ; Tèo:mặt het ; máy toan Râu Cong,Tèo goc=10 ; Râu Cong:nhìn Tèo
+"Thằng Tèo chạy" Tèo:chạy -8,1.0~1.6 ; máy lia Tèo goc=6 ; kho Vệt tốc độ @-3.0,.8,.6 *1.2 ~1.6
+"rơi cả dép" máy trung Râu Cong goc=-6 ; Râu Cong:vẫy ; Râu Cong:mặt ngo
+"Bạn có muốn" máy can Râu Cong goc=-10 ; Râu Cong:mặt ranh
+"Đăng ký kênh" máy rộng .2,1.9,6.5 ; Râu Cong:vẫy ; Râu Cong:mặt cuoi
+"tôi rình thầy" Râu Cong:ngủ ; Râu Cong:mặt nham ; kho Chữ Z ngủ @Râu Cong *.9 ~3
+
+[bìa]
+cảnh Sân đình | sáng
+vai Tèo -.9,1.3 | Bác Gạo 2.0,.4,.9 @-20
+do Cọc gỗ tập .9,-.6 *.9
+"^" Tèo:đẩy chưởng hai tay ; Tèo:mặt het ; Bác Gạo:bị chưởng đánh bay ; Bác Gạo:mặt het ; hào quang Tèo.tayP màu=#ff9a3a,#ffd27a,#fff0c8 *1.4 ~4
+"^"+.2 kho Chưởng cam lệch @.5,1.2,.9 *1.7 ~3 ; nổ @2.0,1.9,.3 *1.1 màu=#ff9a3a,#ffd27a,#fff6c8 ; máy đặt .2,1.3,5.3 .4,1.55,.3 f=46
+giây .8
+đặt trên
+chữ NHẮM CỌC|TRÚNG NGƯỜI!
+
+[seo]
+tiêu đề: Tèo học được chiêu thứ hai: đánh đâu trúng đó mà mất bạn | Hoạt hình hài Làng Chưởng
+từ khóa chính: phim hoạt hình hài
+mô tả: Mười năm nay Tèo chỉ có một chiêu, mà nhắm cái cọc thì trúng Bác Gạo. Một hôm thầy Râu Cong đưa cho quyển bí kíp: chiêu thứ hai, đánh đâu trúng đó. Tèo thành người hùng, có áo choàng đỏ, có cúp nắp nồi, và có cả một hàng người đứng chờ nhờ vả từ sáng tới khuya.
+mô tả: Rồi Tèo nhận ra chẳng còn ai cười với mình nữa. Khi con đập làng bên sắp bị phá, chỉ có một chiêu cứu được: cái chiêu mà chính người đánh cũng không biết nó bay đi đâu.
+từ khóa: phim hoạt hình hài, hoạt hình hài việt nam, làng chưởng, võ lâm luận kiếm, tèo một chiêu, chưởng lệch tâm, kiếm hiệp hài, bí kíp võ công, truyện cười, phim hoạt hình 3d, tình bạn, hoạt hình cho cả nhà

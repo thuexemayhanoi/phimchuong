@@ -1,0 +1,131 @@
+# nhóm|tên|nghề|võ công|tật gây cười|điểm nhận diện
+C|Tèo|Tèo Một Chiêu, phụ hồ|Chưởng Lệch Tâm|Luôn trúng người đứng gần nhất|Khăn đỏ, áo nâu vá, bàn tay phải to
+C|Râu Cong|Sư phụ, cao thủ ẩn dật|Kiếm Khí Ghi Sổ|Đang trốn nợ 14 nơi|Ria trắng xoắn hai vòng, áo ghim giấy nợ
+C|Bà Bán Cá|Bán cá bến sông|Dao Thớt Liên Hoàn|Không biết mình mạnh nhất làng|Nón lá, tạp dề xanh, ủng vàng, cá to
+C|Minh chủ|Minh chủ Tự Phong, tự bầu mình|Đóng ấn đâu, thành luật đó|Luật chỉ áp dụng cho chính ông|Mũ rèm lệch, băng "Tự bầu", ấn ngọc
+C|Gà|Gà Nội Công, gà trống của làng|60 năm công lực|Sợ diều hâu|Mày trắng dài, đai "60 năm công lực"
+C|Kiếm Lười|Kiếm thần|Tự bay đi chém|Hay xin nghỉ phép|Mũ ngủ sọc, gối ôm, bảng xin nghỉ
+C|Cô Bảy|Đọc loa làng|Âm Ba Thông Báo|Lần nào cũng đọc sai một chữ|Áo tứ thân, hai cái loa, hoa cài tóc
+C|Thầy Đồ|Thầy Đồ Mực Bay, dạy chữ|Chữ viết ra thành ám khí|Lỗi chính tả bay ngược lại|Khăn đóng, kính tròn, bút lông cao bằng người
+C|Thầy Lang|Thầy Lang Bắt Mạch Ngược|Kim Bay Tự Về|Kê toa kiêng đủ thứ vô lý|Kim cắm đầy đầu, kính một mắt, gùi thuốc
+C|Bá Hộ|Lão Bá Hộ Thu Mua, phản diện|Kim Tiền Chưởng|Tiếc tiền, không dám ném|Bụng tròn, túi tiền, bảng "Thu mua võ cũ"
+C|Cu Hỏi|Học trò nhỏ|Hỏi "vì sao" phá mọi bí kíp|Hỏi xong ai cũng quên chiêu|Chỏm tóc hình dấu hỏi, bảng "Vì sao?"
+C|Trâu Đồng|Trâu của làng|Thiết Đầu Húc|Sợ độ cao|Da đồng, khuyên mũi, đứng ghế 22 cm
+H|Anh Xe Ôm|Xe ôm bay|Khinh công chở khách|Ngại khách nói nhiều|Nón bảo hiểm buộc khăn, yên xe đeo lưng
+H|Chị Giao Bánh|Bán bánh rong|Giao trước khi khách đặt|Giao nhầm người|Mẹt bánh trên đầu, giày rách gót
+H|Ông Cầm Đồ|Chủ tiệm cầm đồ|Nhận cầm chiêu thức|Có trăm chiêu mà không biết dùng|Kính lúp, chùm chìa khóa
+H|Thợ Rèn|Rèn kiếm|Kiếm cứng mềm theo tâm trạng|Mau buồn|Tạp dề da, búa, khăn lau nước mắt
+H|Chủ Quán|Chủ quán trọ|Ném bát bách phát bách trúng|Xót của|Khăn vắt vai, bàn tính
+H|Bưu Tá|Đưa thư|Chạy xuyên làng|Hay lạc địa chỉ|Túi thư, mũ nồi, đôi dép cháy gót
+H|Mèo Mướp|Mèo được bí kíp chọn|Nằm lên ai người đó thắng|Ngủ 16 tiếng một ngày|Mèo vàng, đai chưởng môn
+H|Ông Một Mình|Chưởng môn kiêm phản đồ|Một mình đóng ba vai|Tự cãi nhau với mình|Áo ba màu, ba cái mũ
+H|Anh Ba|Anh Ba Phân Thân, nông dân|Tách ra 10 người|Mười người mười tính|Áo số thay được
+H|Bà Cân Điêu|Bán thịt|Đánh trúng là nhẹ đi 100 gram|Mất cân là mất võ|Cân treo to bằng khiên
+H|Ông Quạt|Thợ quạt|Quạt ra lốc|Mùa đông thất nghiệp|Quạt nan khổng lồ
+H|Cô Ngại|Thợ may|Tàng hình khi xấu hổ|Được khen là hiện ra|Má đỏ, khăn che nửa mặt
+H|Chú Hóng|Thợ hồ, hàng xóm|Nghe xa một dặm|Kể lại sai một chữ|Tai to, ống nghe tre
+H|Ông Ve Chai|Đồng nát|Biến đồ cũ thành binh khí|Hay đem binh khí đi bán|Xe ba gác, nồi méo đội đầu
+H|Bà Thầy Bói|Thầy bói|Đoán trước chiêu|Chỉ đúng một nửa|Miếng che một mắt, mai rùa
+H|Ông Thợ Cạo|Thợ cạo|Dao nhanh như gió|Chỉ cạo được râu|Ghế cạo đeo lưng, dao cạo
+H|Cụ Trầu|Cụ 100 tuổi|Nội lực ẩn mạnh ngầm|Chỉ đi theo người có trầu|Răng đen, cối giã trầu
+H|Ông Quét Sân|Trông sân đình|Chổi tre vô địch|Chỉ thích quét|Chổi tre, áo bạc màu
+H|Cướp Râu Xanh|Cướp|Đao cùn|Cận thị nặng|Râu xanh, đao mẻ, không kính
+H|Hắc Y Nhân|Kẻ bí ẩn|Ẩn thân trong đêm|Mặc đồ đen giữa trưa|Đồ đen kín, mắt chớp chớp
+H|Bộ Đầu Chậm|Lính huyện|Phá án|Luôn đến muộn|Mũ quan lệch, còng tay kêu leng keng
+H|Ông Bế Quan|Ẩn tu|Bế quan bất động|Toàn chọn sai chỗ|Râu quét đất, chiếu cuộn
+H|Đệ Tử Cả|Học trò giỏi|Nhìn một lần là thuộc|Trung thành quá mức|Băng "Đệ tử của năm"
+H|Cô Dâu|Con nhà Nồi Đồng|Chưởng nồi|Nóng tính|Áo cưới đỏ, găng bếp
+H|Chú Rể|Con nhà Xe Ôm|Bay lượn|Sợ mẹ vợ|Áo gấm, khăn đóng, bó hoa
+H|Ông Đô Vật|Đô vật|Vật Ngửa|Không nhịn võ được|Khố đỏ, bụng tròn
+H|Cô Hai Rau Răm|Bán rau|Roi rau|Hay bán chịu|Gánh rau, cây roi rau muống
+H|Ông Trưởng Ca|Gác đêm|Điểm huyệt giờ hành chính|Buồn ngủ|Mõ canh, đồng hồ đeo cổ
+H|Hai Ông Ngõ|Hàng xóm thù nhau|Đấu chưởng mỗi sáng|Ngày nào cũng mượn mắm|Hai áo ba lỗ, một chai mắm
+H|Cụ Đếm|Kế toán|Bay theo nhịp đếm|Đếm sai|Bàn tính đeo cổ
+H|Anh Thợ Ngói|Lợp mái|Đi trên mái như đi đất|Sợ mưa|Thang, chồng ngói trên lưng
+H|Bà Mối|Mai mối|Chỉ hồng xuyên tường|Se nhầm|Cuộn chỉ đỏ, nốt ruồi
+H|Ông Lý Cũ|Cựu chức sắc|Ấn cũ|Không ai nghe|Áo the sờn, ấn mẻ góc
+H|Cô Giáo Làng Bên|Cô giáo|Thước Kẻ Pháp|Chấm điểm mọi thứ|Thước dài, bút đỏ cài tóc
+H|Thằng Cuội Nhỏ|Chăn trâu|Ná cao su|Nói dối giỏi|Nón rách, ná đeo cổ
+H|Ông Thủ Từ|Trông đình|Trống đình|Lẫn giờ|Chùm chìa khóa, dùi trống
+H|Bà Chè|Bán chè|Muôi Thần|Cho quá nhiều đá|Muôi dài, gánh chè
+H|Lính Đầu Nón|Lính lệ|Gậy tuần|Nhát gan|Nón chóp, gậy dài
+L|Cô Bún|Quán, bán bún|Đũa cả bay|Rơi bún|Đũa cả to
+L|Ông Mắm|Chợ, bán mắm|Chum gió|Đổ vỡ|Chum đeo lưng
+L|Bà Xôi|Chợ, bán xôi|Xôi ám khí|Dính tay|Chõ xôi
+L|Anh Đậu|Chợ, bán đậu phụ|Đậu phụ thiết giáp|Dễ vỡ|Khuôn đậu làm giáp
+L|Chị Tép|Chợ, bán tép|Quăng chài|Vướng chính mình|Chài quấn người
+L|Ông Nón|Chợ, bán nón|Nón xoay|Nón bay mất|Mười nón chồng đầu
+L|Cô Vải|Chợ, bán vải|Vải trói người|Rối|Cuộn vải dài
+L|Bác Gạo|Chợ, bán gạo|Bao gạo trăm cân|Mỏi lưng|Bao gạo trên vai
+L|Chú Muối|Chợ, bán muối|Muối mù mắt|Tự hắt hơi|Rổ muối
+L|Bà Trứng|Chợ, bán trứng|Trứng đá|Vỡ|Vỉ trứng
+L|Tiểu Nhị|Quán, chạy bàn|Mâm bay|Đổ canh|Khăn vai, năm mâm
+L|Khách Số 7|Quán, khách quen|Ngồi im là mạnh|Ngứa|Áo tơi, số 7
+L|Đầu Bếp Ớt|Quán, đầu bếp|Tay cay|Tự sặc|Vòng ớt
+L|Ông Trà|Quán, pha trà|Trà chưởng|Nguội nhanh|Ấm dài vòi
+L|Cô Ghế|Quán, xếp ghế|Ghế đỡ đòn|Mỏi tay|Ghế đẩu hai tay
+L|Chú Cày|Ruộng, đi cày|Bừa ngang|Chỉ đi thẳng|Cái bừa
+L|Bé Diều|Ruộng, trẻ thả diều|Diều do thám|Đứt dây|Diều cá
+L|Ông Bù Nhìn|Ruộng, đuổi chim|Đứng im bất động|Chim đậu đầy|Áo rơm
+L|Bà Vịt|Ruộng, nuôi vịt|Vịt trận|Vịt chạy mất|Gậy vịt
+L|Anh Mạ|Ruộng, cấy lúa|Cấy như phóng kim|Đau lưng|Bó mạ
+L|Ông Tát Nước|Ruộng, tát nước|Gàu sóng|Tự ướt|Gàu sòng
+L|Cô Cỏ|Ruộng, cắt cỏ|Liềm gió|Sợ rắn|Liềm, gùi cỏ
+L|Chú Phân Bón|Ruộng, bón phân|Mùi đuổi địch|Mất bạn|Kẹp mũi, xe cút kít
+L|Lão Đò|Bến sông, lái đò|Sào khinh công|Say sóng|Sào dài
+L|Chị Lưới|Bến sông, vá lưới|Lưới bắt chưởng|Thủng|Lưới vá
+L|Ông Câu|Bến sông, câu cá|Câu kéo người|Câu nhầm|Cần câu, nón câu
+L|Bé Nòng Nọc|Bến sông, trẻ bơi|Lặn giỏi|Quên thở ra|Kính lặn, phao chuối
+L|Bà Giặt|Bến sông, giặt đồ|Chày giặt|Mỏi tay|Chày, chậu đồng
+L|Ông Mõ|Đình, rao mõ|Mõ âm ba|Khản cổ|Cái mõ cá
+L|Bà Hương|Đình, thắp hương|Khói mù trận|Tự sặc|Lư hương
+L|Cụ Chuông|Đình, thỉnh chuông|Chuông hộ thể|Ù tai|Chuông úp vai
+L|Chú Cờ|Đình, múa cờ|Múa cờ|Vướng gió|Cờ phướn
+L|Ông Kiệu|Đình, khiêng kiệu|Khiêng bằng nội công|Lạc đường|Đòn kiệu
+L|Thợ Mộc|Thợ, làm mộc|Đục xuyên tường|Đục nhầm|Đục, bút chì tai
+L|Thợ Nề|Thợ, xây trát|Trát chưởng|Khô cứng luôn tay|Bay, xô vữa
+L|Thợ May Kim|Thợ, may vá|Kim điểm huyệt|Cận thị|Thước dây, gối kim
+L|Thợ Gốm|Thợ, làm gốm|Bàn xoay lốc|Chóng mặt|Bàn xoay
+L|Thợ Đan Rổ|Thợ, đan lát|Rổ khiên|Rổ thủng|Rổ to
+L|Thợ Hàn Nồi|Thợ, hàn nồi|Lửa tay|Cháy áo|Mặt nạ hàn
+L|Thợ Giày|Thợ, đóng giày|Đế bay|Cụt dây|Chùm giày
+L|Trò Mực|Trường, học trò|Mực mù|Bẩn áo|Lọ mực
+L|Trò Thước|Trường, học trò|Thước kiếm|Thước gãy|Thước dài
+L|Trò Phấn|Trường, học trò|Phấn ám khí|Ho|Hộp phấn
+L|Cô Văn|Trường, dạy văn|Thơ trói người|Quên vần|Quyển thơ
+L|Thầy Toán|Trường, thầy toán làng bên|Tính đường chưởng|Sai dấu|Bảng con, com-pa
+L|Bà Đắp Lá|Nhà lang, đắp thuốc|Lá dán chưởng|Ngứa|Lá thuốc
+L|Cậu Sắc Thuốc|Nhà lang, sắc thuốc|Khói thuốc|Đắng quá|Siêu thuốc
+L|Ông Giác Hơi|Nhà lang, giác hơi|Giác hút người|Dính chặt|Ống giác khắp lưng
+L|Cô Xoa Bóp|Nhà lang, xoa bóp|Bóp vỡ đá|Làm đau khách|Tay to
+L|Ông Gác Loa|Đồi, gác loa|Dây loa trói người|Chập điện|Cuộn dây, tua vít
+L|Chú Hái Chè|Đồi, hái chè|Tay nhanh|Hái nhầm|Gùi chè
+L|Bà Nuôi Ong|Đồi, nuôi ong|Ong trận|Bị chích|Mũ lưới
+L|Sư Chú|Đồi, quét lá am|Chổi lá|Gió ngược|Chổi lá, đầu trọc
+L|Ông Sáo Diều|Đồi, thả diều sáo|Sáo âm ba|Lạc tông|Diều sáo
+L|Bà Hàng Nước|Xóm, bán nước chè|Ấm bay|Nóng|Chõng tre, ấm tích
+L|Ông Cờ Tướng|Xóm, đánh cờ|Đánh như đi cờ|Nghĩ lâu|Bàn cờ treo cổ
+L|Cô Gội Đầu|Xóm, gội đầu|Bọt trơn|Tự té|Chậu bọt
+L|Chú Sửa Xe|Xóm, sửa xe thồ|Cờ lê|Lắp ngược|Cờ lê to
+L|Bà Ru Cháu|Xóm, ru cháu|Võng gió|Buồn ngủ theo|Võng, quạt nan
+L|Anh Gác Kho|Xóm, gác kho|Đứng gác bất động|Ngủ đứng|Chùm khóa, gậy
+L|Cô Cắm Hoa|Xóm, bán hoa|Hoa ám khí|Tiếc hoa|Giỏ hoa
+L|Ông Nuôi Chim|Xóm, nuôi chim|Chim đưa tin|Chim nói láo|Lồng chim
+L|Ông Vé Số|Xóm, bán vé số|Đoán vận|Toàn trượt|Xấp vé số
+L|Chú Đánh Giày|Xóm, đánh giày|Xi mù trận|Bẩn tay|Hộp xi
+L|Anh Bán Kem|Xóm, bán kem|Kem đóng băng|Tan chảy|Thùng kem đeo
+L|Ông Tưới Cây|Xóm, tưới cây|Vòi rồng|Tự ướt|Bình tưới to
+L|Cô Bóng Bay|Xóm, bán bóng|Bay theo bóng|Không xuống được|Chùm bóng
+L|Chú Thợ Điện|Xóm, thợ điện|Điện chưởng|Chập|Ủng cao su, dây điện
+L|Bà Hàng Xén|Xóm, tạp hóa|Đổi chiêu lấy kim|Mặc cả lâu|Hòm hàng xén
+L|Ông Gánh Nước|Xóm, gánh nước|Đòn gánh côn|Mất thăng bằng|Đòn gánh, hai thùng
+L|Bé Út Khóc|Xóm, trẻ con|Khóc âm ba|Không nín được|Khăn sữa
+L|Anh Hớt Tóc|Xóm, hớt tóc dạo|Kéo gió|Cắt lệch|Kéo to, gương tay
+K|Quan Huyện|Quan về thăm làng|Cao thủ giấu nghề|Sợ mất ghế|Áo quan xanh, mũ cánh chuồn
+K|Trưởng Làng Bên|Trưởng làng bên|Đấu khẩu|Hay so sánh|Áo the tím, quạt giấy
+K|Cháu Bà Bán Cá|Cao thủ làng bên|Dao Thớt đời hai|Sợ bà|Nón lá nhỏ, ủng vàng nhỏ
+K|Người Lạ|Khách rơi xuống ruộng|Không có võ gì|Chỉ muốn về nhà|Áo phông, ba lô
+K|Khách Năm 3000|Người tương lai|Máy đo võ|Tin máy hơn người|Áo bạc, kính sáng
+K|Bà Mẹ Vợ|Mẹ cô dâu|Ánh mắt đóng băng|Thách cưới quá tay|Khăn nhung, vòng vàng
+K|Quản Gia|Quản gia nhà Bá Hộ|Ghi sổ thần tốc|Tính nhầm cho chủ|Sổ dài, bút sau tai
+K|Tổ Sư|Tổ sư báo mộng|Hiện hồn qua khói|Đòi đồ ăn vặt|Bóng mờ xanh, gậy đầu rồng

@@ -6,7 +6,7 @@ Nhân vật|Bà Cụ Làng Bên|@L48|Bà cụ lưng còng chống gậy, hạ Ô
 Nhân vật|Hai Anh Em Bát Mắm|@L48|Hai anh em một trăm năm trước, áo nâu cũ, dùng cho cảnh hồi tưởng
 Nhân vật|Khách đĩa bay|@S056|Ba người da xanh mắt to ngồi trong đĩa bay tròn
 Con vật|Chó làng|con chó|chó sủa|chó nhà|chó dữ
-Con vật|Lợn biết đi, biết bay|con lợn|đàn lợn|lợn bay
+Con vật|Lợn biết đi và biết bay|con lợn|đàn lợn|lợn bay
 Con vật|Vịt và vịt con|con vịt|đàn vịt|vịt con
 Con vật|Chim sẻ|con chim|đàn chim|chim sẻ|chim bay
 Con vật|Chuột|con chuột|chuột
@@ -39,7 +39,7 @@ Con vật|Rồng mực|@S038
 Đồ vật|Thúng|(?<!\w)thúng(?!\w)
 Đồ vật|Quả trứng rời|quả trứng|trứng lăn
 Đồ vật|Trứng nứt phát sáng|@S002,S141
-Đồ vật|Kẹo que, kẹo bột|(?<!\w)kẹo(?!\w)
+Đồ vật|Kẹo que và kẹo bột|(?<!\w)kẹo(?!\w)
 Đồ vật|Quả mít|quả mít|múi mít|cây mít|vỏ mít
 Đồ vật|Rương vàng|(?<!\w)rương
 Đồ vật|Cánh cửa rời|cánh cửa
@@ -80,14 +80,14 @@ Con vật|Rồng mực|@S038
 Đồ vật|Quả dừa ống hút và kính đen|@S148
 Đồ vật|Lọng che|@S126
 Đồ vật|Xe áo giáp|@S084
-Đồ vật|Bát sành vỡ, ghép liền bông hoa|@L48
+Đồ vật|Bát sành ghép liền bông hoa|@L48
 Bối cảnh|Ao sen|ao sen|bờ ao|xuống ao|cái ao
 Bối cảnh|Đỉnh núi và vực|đỉnh núi|(?<!\w)vực(?!\w)|xuống núi|trên núi|chân núi
 Bối cảnh|Bếp nhà Bà Xôi|nhà bà xôi|bếp bà xôi
-Bối cảnh|Vườn rau, giàn mướp|(?<!\w)vườn(?!\w)
+Bối cảnh|Vườn rau và giàn mướp|(?<!\w)vườn(?!\w)
 Bối cảnh|Mặt trăng nhìn gần|@L31,S058
 Bối cảnh|Hang đá|(?<!\w)hang(?!\w)
-Bối cảnh|Trong chuồng gà, chuồng trâu|trong chuồng
+Bối cảnh|Trong chuồng gà và chuồng trâu|trong chuồng
 Bối cảnh|Đền cổ|(?<!\w)chùa(?!\w)|cái đền|ngôi đền|(?<!\w)miếu
 Hiệu ứng|Tường nước dựng đứng|@L50|Cả con sông dựng trên đầu làng, trong như kính, cá bơi bên trong
 Hiệu ứng|Mảnh gương bay theo người|@L44|Ba trăm mảnh gương, mỗi mảnh lơ lửng trước mặt một người

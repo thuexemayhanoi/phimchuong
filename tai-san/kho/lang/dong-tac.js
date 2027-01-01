@@ -31,6 +31,7 @@ export const LC={
 'Khoanh tay lườm':(J,t)=>{d(J,{vaiP:[-.75,0,.10],vaiT:[-.75,0,-.10],khuyuP:[-.75,0,1.25],khuyuT:[-.95,0,-1.25],than:[-.05,.04*S(t*1.5),0],dau:[.08,.30*S(t*1.1),0],chanP:[0,0,-.1],chanT:[0,0,.1]});return{m:'liec'};},
 'Chạy tại chỗ trên không':(J,t)=>{const o=BI['chạy'](J,t*1.5);const a=k01((t%2)/1.5);return{y:.75+(a>.95?-.4:0)+.02*S(t*30),m:a>.7?'so':'het'};},
 'Trượt lùi vì nội công':(J,t)=>{const a=em((t%1.8)/1.3);d(J,{...tan(.9),than:[.35,0,0],co:[-.2,0,0],vaiP:[-1.5,0,.35],vaiT:[-1.5,0,-.35],khuyuP:[-.9,0,.6],khuyuT:[-.9,0,-.6]});return{z:-1.1*a,y:-.08,m:'so'};},
+'Đỡ nước bằng hai tay':(J,t)=>{const k=em(t/.45),r=(S(t*41)*.022+S(t*27+1)*.016)*k,n=S(t*1.9);d(J,{chanP:[-.42*k,0,-.34*k],chanT:[-.30*k,0,.38*k],goiP:[.62*k,0,0],goiT:[.52*k,0,0],than:[-.10*k+r,0,.05*n*k],co:[-.10*k,0,0],dau:[-.22*k,.05*n,-.15*k+r],vaiP:[-2.45*k+r,0,-.98*k],vaiT:[-2.45*k-r,0,.98*k],khuyuP:[-.10*k-r*2,0,.34*k],khuyuT:[-.10*k+r*2,0,-.34*k],banP:[-.95*k,0,.30*k],banT:[-.95*k,0,-.30*k]});return{y:-.10*k+.012*n*k,x:r*.5,z:-.05*k*(.5+.5*n),rx:-.05*k,m:{mieng:'meo',ng:.55,may:.35,to:1.04}};},
 };
 export const DT={...LC,...BI};
 // áp một động tác lên nhân vật p (từ NV) ở giây t

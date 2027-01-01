@@ -10,6 +10,11 @@ from openpyxl.styles import Font,PatternFill,Alignment,Border,Side
 from openpyxl.utils import get_column_letter as CL
 from openpyxl.formatting.rule import CellIsRule,FormulaRule
 from openpyxl.worksheet.datavalidation import DataValidation
+import subprocess,re
+for c in('soat-kich-ban','bo-sung'): subprocess.run([sys.executable,f'{GOC}/cong-cu/{c}.py'],stdout=subprocess.DEVNULL,check=True)
+BS=json.load(open(GOC+'/kich-ban/can-bo-sung.json'));THEM=collections.defaultdict(list)
+for r in BS:
+    if r['trang_thai']=='QA_PASS': [THEM[v].append((r['nhom'],r['ma'])) for v in r['video']]
 DM=json.load(open(GOC+'/tai-san/danh-muc.json'));AMV=json.load(open(GOC+'/tai-san/am-theo-video.json'));RA=sys.argv[1]
 T={(d['nhom'],d['ten']):d for d in DM};MA={d['ma']:d for d in DM}
 F='Arial';DO_='8A1F22';VG='FFF4D6';XAM='F3EEE4';mong=Side(style='thin',color='DDD3C2');VIEN=Border(top=mong,bottom=mong,left=mong,right=mong)
@@ -35,7 +40,7 @@ LO={i:n//15+1 for n,i in enumerate(SS)}|{i:n//5+1 for n,i in enumerate(LL)};TT={
 tk=tr('Tổng kết');cd=tr('200 chủ đề');kb=tr('Kịch bản');bs=tr('Cần bổ sung','C46A1A');ts=tr('Tài sản','3A6AB5');tv=tr('Tài sản theo video','3A6AB5');nv=tr('Nhân vật','3A6AB5');gd=tr('Giọng đọc','4F8A3A');lo=tr('Thứ tự làm','4F8A3A');gc=tr('Ghi chú','777777')
 # ---- Tài sản theo video
 LOAI=[('nv','Nhân vật',('Nhân vật','Con vật','Đám đông')),('bt','Biến thể',('Biến thể nhân vật',)),('bc','Bối cảnh',('Bối cảnh',)),('do','Đồ vật',('Đồ vật, binh khí','Con vật')),('hu','Hiệu ứng',('Hiệu ứng hình',))]
-td(tv,'Tài sản theo từng video','Mỗi dòng là một món của một video, dùng để lọc theo mã video khi dựng. Điểm QA lấy từ trang Tài sản.',5)
+td(tv,'Tài sản theo từng video','Mỗi dòng là một món của một video, dùng để lọc theo mã video khi dựng. Điểm QA lấy từ trang Tài sản. Món ở trang Cần bổ sung được ghép theo chữ trong lời kịch bản.',5)
 dau(tv,4,['ID video','Nhóm','Mã tài sản','Tên tài sản','QA'],[10,16,13,40,8]);R=5;thieu=[]
 nD=len(DM)+4
 for v in gom.V:
@@ -45,6 +50,7 @@ for v in gom.V:
             d=next((T[(g,x)] for g in ng if (g,x) in T),None)
             if d is None: thieu.append((v['id'],k,x));continue
             Q.append((n,d))
+    co={d['ma'] for _,d in Q};Q+=[(n,MA[m]) for n,m in THEM[v['id']] if m not in co]
     Q+=[('Nhạc' if MA[m]['nhom']=='Nhạc' else 'Âm thanh',MA[m]) for m in AMV['theo_video'][v['id']]]
     for n,d in Q:
         for c,x in enumerate((v['id'],n,d['ma'],d['ten']),1): o(tv,R,c,x,goi=False)
@@ -108,6 +114,11 @@ for n in gom.DD:
     d=T[('Đám đông',n[0])]
     for c,x in enumerate((d['ma'],n[0],'Đám đông',' / '.join(n[1:]),None,None,None),1): o(nv,i,c,x,dam=c==2)
     i+=1
+CO={nv.cell(h,1).value for h in range(5,i)}
+for d in DM:
+    if d['ma'][:2] in('NV','DD') and d['ma'] not in CO:
+        for c,x in enumerate((d['ma'],d['ten'],'Đám đông' if d['ma'][:2]=='DD' else d['con'],d.get('mo'),None,None,None),1): o(nv,i,c,x,dam=c==2)
+        i+=1
 for h in range(5,i):
     o(nv,h,8,f"=INDEX({A('F')},MATCH(A{h},{A('A')},0))",giua=True,mau='008000',so='0;-0;-');o(nv,h,9,f"=INDEX({A('H')},MATCH(A{h},{A('A')},0))",giua=True,mau='008000',so='0.0')
 nv.freeze_panes='C5';nv.auto_filter.ref=f'A4:I{i-1}'
@@ -133,9 +144,6 @@ for k in range(1,11):
             o(lo,h,5,f"=INDEX('200 chủ đề'!$D$5:$D${n2},MATCH(C{h},'200 chủ đề'!$A$5:$A${n2},0))",mau='008000');o(lo,h,6,f"=INDEX('200 chủ đề'!$Y$5:$Y${n2},MATCH(C{h},'200 chủ đề'!$A$5:$A${n2},0))",giua=True,mau='008000');h+=1
 lo.freeze_panes='A5';lo.auto_filter.ref=f'A4:F{h-1}'
 # ---- Kịch bản và tài sản cần bổ sung
-import subprocess,re
-subprocess.run([sys.executable,GOC+'/cong-cu/soat-kich-ban.py'],stdout=subprocess.DEVNULL,check=True)
-subprocess.run([sys.executable,GOC+'/cong-cu/bo-sung.py'],stdout=subprocess.DEVNULL,check=True)
 ra=subprocess.run([sys.executable,GOC+'/cong-cu/soat-kich-ban.py']+[v['id'] for v in gom.V],capture_output=True,text=True).stdout
 KB=re.findall(r'^([SL]\d+) (\d+)s kể (\d+) thoại (\d+) cảnh (\d+) \| thiếu: [^|\n]*(?:\| LỖI: (.*))?$',ra,re.M)
 td(kb,'200 kịch bản','Mỗi dòng một kịch bản, lời đầy đủ nằm trong tệp ở thư mục kich-ban. Giây là máy ước tính từ số tiếng và tốc độ đọc của MC Bi, chưa phải giọng thật.',8)
@@ -147,18 +155,17 @@ for h,(i,g,a,b,c,l) in enumerate(KB,5):
 e=5+len(KB);o(kb,e,1,'TỔNG',dam=True,nen=VG);o(kb,e,2,None,nen=VG);o(kb,e,3,None,nen=VG);o(kb,e,9,None,nen=VG)
 for k in (4,5,6,7,8): o(kb,e,k,f'=SUM({CL(k)}5:{CL(k)}{e-1})',dam=True,giua=True,nen=VG,so='#,##0')
 kb.freeze_panes='D5';kb.auto_filter.ref=f'A4:I{e-1}'
-BS=json.load(open(GOC+'/kich-ban/can-bo-sung.json'))
-td(bs,'Tài sản cần bổ sung cho 200 kịch bản','Đợt 1 là món có từ 8 kịch bản nhắc tới, hoặc cảnh đã ghi tên mà kho chưa có. Đợt 2 từ 3 đến 7. Đợt 3 chỉ 1 hoặc 2. Máy đếm theo chữ trong lời, nên có chỗ chỉ nhắc miệng, không cần hiện hình.',7)
-dau(bs,4,['STT','Đợt','Nhóm','Tên tài sản','Số kịch bản','Kịch bản','Tả hình','Trạng thái'],[7,8,13,34,12,60,56,14])
+td(bs,'Tài sản bổ sung cho 200 kịch bản','Trạng thái QA_PASS là đã dựng và đạt từ 7,5/10. Đợt 1 là món có từ 8 kịch bản nhắc tới, hoặc cảnh đã ghi tên mà kho chưa có. Đợt 2 từ 3 đến 7. Đợt 3 chỉ 1 hoặc 2. Máy đếm theo chữ trong lời, nên có chỗ chỉ nhắc miệng, không cần hiện hình.',10)
+dau(bs,4,['STT','Đợt','Nhóm','Tên tài sản','Số kịch bản','Kịch bản','Tả hình','Trạng thái','Mã','Điểm QA'],[7,8,13,34,12,60,56,14,10,10])
 for h,r in enumerate(BS,5):
-    v=r['video'];o(bs,h,1,h-4,giua=True);o(bs,h,2,r['dot'],giua=True,nen=VG if r['dot']==1 else None);o(bs,h,3,r['nhom']);o(bs,h,4,r['ten'],dam=True);o(bs,h,5,r['so'],giua=True);o(bs,h,6,', '.join(v));o(bs,h,7,r['ta'] or None);o(bs,h,8,'TODO',giua=True)
+    v=r['video'];o(bs,h,1,h-4,giua=True);o(bs,h,2,r['dot'],giua=True,nen=VG if r['dot']==1 else None);o(bs,h,3,r['nhom']);o(bs,h,4,r['ten'],dam=True);o(bs,h,5,r['so'],giua=True);o(bs,h,6,', '.join(v));o(bs,h,7,(MA[r['ma']].get('mo') if r['ma'] else None) or r['ta'] or None);o(bs,h,8,r['trang_thai'],giua=True);o(bs,h,9,r['ma'] or None,giua=True);o(bs,h,10,f"=IFERROR(INDEX({A('H')},MATCH(I{h},{A('A')},0)),\"\")" if r['ma'] else None,giua=True,so='0.0',mau='008000')
 e=4+len(BS);d=DataValidation(type='list',formula1='"TODO,IN_PROGRESS,QA_PASS,BO_QUA"',allow_blank=False);bs.add_data_validation(d);d.add(f'H5:H{e}')
 for k,t in enumerate(('Đợt 1','Đợt 2','Đợt 3'),1): o(bs,e+1+k,4,t,dam=True,nen=XAM);o(bs,e+1+k,5,f'=COUNTIF($B$5:$B${e},{k})',dam=True,giua=True,nen=XAM)
 o(bs,e+5,4,'TỔNG',dam=True,nen=VG);o(bs,e+5,5,f'=SUM(E{e+2}:E{e+4})',dam=True,giua=True,nen=VG)
-bs.freeze_panes='E5';bs.auto_filter.ref=f'A4:H{e}'
+bs.freeze_panes='E5';bs.auto_filter.ref=f'A4:J{e}';o(bs,e+6,4,'Đã đạt QA',dam=True,nen=XAM);o(bs,e+6,5,f'=COUNTIF($H$5:$H${e},"QA_PASS")',dam=True,giua=True,nen=XAM)
 # ---- Ghi chú
 td(gc,'Ghi chú và giới hạn','Đọc trước khi dùng số liệu.',2);dau(gc,4,['Mục','Nội dung'],[30,120])
-for h,(a,b) in enumerate([('Điểm hình','Máy kiểm tra dựng không lỗi, không số hỏng, ảnh không trống. Sau đó Claude chấm bằng mắt trên ảnh tĩnh có mã. Đây chưa phải điểm khi đã vào phim.'),('Điểm tiếng mới (AL)','5 điểm đo kỹ thuật (độ lớn, đỉnh, khoảng lặng đầu, cân hai tai) và 5 điểm do mô hình nghe CED-tiny chấm xem có nhận ra đúng loại. Chưa có người nghe.'),('Điểm tiếng, nhạc dùng lại (AT, NH)','Lấy nguyên điểm QA của kho Bi. Hai tiếng của Bi dưới 7,5 (AT003, AT044) đã bỏ, thay bằng AT042 và AT336.'),('Nguồn hình','Toàn bộ dựng bằng mã three.js, không dùng ảnh hay mô hình của bên khác. 58 đồ vật và 40 động tác dùng lại từ kho Bi; 9 món hiện đại của Bi được dựng lại theo kiểu làng.'),('Âm thanh và nhạc theo video','Ghép tự động theo bối cảnh, hiệu ứng, con vật và nhóm chủ đề. Khi dựng từng phim cần chọn lại cho khớp cảnh.'),('Dàn 300 minh chủ','Mẫu dựng một nhóm, khi vào phim được nhân bản cho đủ số đông.'),('Chủ đề S139','Đã đổi sang chuyện viết thư khất nợ, vì ý cũ đùa về thư tuyệt mệnh, dễ bị hạn chế và không hợp khán giả nhỏ tuổi.'),('Chính sách YouTube','Mỗi chủ đề có cơ chế gây cười riêng để tránh bị coi là nội dung lặp khuôn. Khi viết kịch bản vẫn phải kiểm tra trùng.'),('Trạng thái sản xuất','Đã viết đủ 200 kịch bản (trang Kịch bản). Chưa dựng và chưa đăng video nào của bộ này. Cột Trạng thái đang là TODO.'),('Tài sản theo video','Trang này lập từ bảng chủ đề, trước khi viết kịch bản. Khi dựng thì lấy danh sách ở dòng đầu mỗi cảnh trong tệp kịch bản.')],5):
+for h,(a,b) in enumerate([('Điểm hình','Máy kiểm tra dựng không lỗi, không số hỏng, ảnh không trống. Sau đó Claude chấm bằng mắt trên ảnh tĩnh có mã. Đây chưa phải điểm khi đã vào phim.'),('Điểm tiếng mới (AL)','5 điểm đo kỹ thuật (độ lớn, đỉnh, khoảng lặng đầu, cân hai tai) và 5 điểm do mô hình nghe CED-tiny chấm xem có nhận ra đúng loại. Chưa có người nghe.'),('Điểm tiếng, nhạc dùng lại (AT, NH)','Lấy nguyên điểm QA của kho Bi. Hai tiếng của Bi dưới 7,5 (AT003, AT044) đã bỏ, thay bằng AT042 và AT336.'),('Nguồn hình','Toàn bộ dựng bằng mã three.js, không dùng ảnh hay mô hình của bên khác. 58 đồ vật và 40 động tác dùng lại từ kho Bi; 9 món hiện đại của Bi được dựng lại theo kiểu làng.'),('Âm thanh và nhạc theo video','Ghép tự động theo bối cảnh, hiệu ứng, con vật và nhóm chủ đề. Khi dựng từng phim cần chọn lại cho khớp cảnh.'),('Dàn 300 minh chủ','Mẫu dựng một nhóm, khi vào phim được nhân bản cho đủ số đông.'),('Chủ đề S139','Đã đổi sang chuyện viết thư khất nợ, vì ý cũ đùa về thư tuyệt mệnh, dễ bị hạn chế và không hợp khán giả nhỏ tuổi.'),('Chính sách YouTube','Mỗi chủ đề có cơ chế gây cười riêng để tránh bị coi là nội dung lặp khuôn. Khi viết kịch bản vẫn phải kiểm tra trùng.'),('Trạng thái sản xuất','Đã viết đủ 200 kịch bản (trang Kịch bản). Chưa dựng và chưa đăng video nào của bộ này. Cột Trạng thái đang là TODO.'),('Tài sản theo video','Trang này lập từ bảng chủ đề, cộng 94 món bổ sung ghép theo chữ trong lời kịch bản. Khi dựng thì lấy danh sách ở dòng đầu mỗi cảnh trong tệp kịch bản.')],5):
     o(gc,h,1,a,dam=True);o(gc,h,2,b)
 for s in W:
     s.page_setup.orientation='landscape';s.page_setup.fitToWidth=1;s.page_setup.fitToHeight=0;s.sheet_properties.pageSetUpPr.fitToPage=True

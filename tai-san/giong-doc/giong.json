@@ -1,0 +1,777 @@
+{
+ "nguon": "thuexemayhanoi/xalo2097, nhánh main, commit 0565d39 (31/12/2026)",
+ "giay_phep": "VieNeu-TTS v3 Turbo và giọng dựng sẵn: Apache-2.0, Phạm Nguyễn Ngọc Bảo. Không nhân bản giọng người thật.",
+ "cam_xuc": [
+  "bình tĩnh",
+  "căng thẳng",
+  "quyết đoán",
+  "mệt mỏi",
+  "buồn",
+  "ấm áp",
+  "vui",
+  "lạnh lùng",
+  "đe dọa",
+  "giận dữ",
+  "sợ hãi",
+  "lo lắng",
+  "mỉa mai",
+  "bí ẩn",
+  "tò mò",
+  "yếu ớt",
+  "nhiễu lệnh"
+ ],
+ "giong_vai": [
+  {
+   "ma": "001",
+   "ten_cu": "Khải",
+   "giong_goc": "Thiện Minh",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "mệt mỏi",
+    "ấm áp"
+   ],
+   "diem_qa": 8.3,
+   "mau": "mau/GIONG-001",
+   "thong_so": {
+    "nhip": 0.98,
+    "ban_am": -0.2,
+    "co_thanh_quan": 1.0,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "002",
+   "ten_cu": "An",
+   "giong_goc": "Ngọc Huyền",
+   "gioi": "nữ",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "buồn",
+    "ấm áp"
+   ],
+   "diem_qa": 7.9,
+   "mau": "mau/GIONG-002",
+   "thong_so": {
+    "nhip": 1.05,
+    "ban_am": 0.2,
+    "co_thanh_quan": 1.01,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "003",
+   "ten_cu": "Ông Bảy",
+   "giong_goc": "Thiền Tâm Đức",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "vui",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán"
+   ],
+   "diem_qa": 8.3,
+   "mau": "mau/GIONG-003",
+   "thong_so": {
+    "nhip": 0.92,
+    "ban_am": -0.6,
+    "co_thanh_quan": 0.97,
+    "hoi": 0.03,
+    "khan": 0.2,
+    "rung": 0.04
+   }
+  },
+  {
+   "ma": "004",
+   "ten_cu": "Linh",
+   "giong_goc": "Ngọc Linh",
+   "gioi": "nữ",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "sợ hãi",
+    "căng thẳng",
+    "buồn",
+    "ấm áp"
+   ],
+   "diem_qa": 8.1,
+   "mau": "mau/GIONG-004",
+   "thong_so": {
+    "nhip": 0.97,
+    "ban_am": 0.2,
+    "co_thanh_quan": 1.01,
+    "hoi": 0.14,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "005",
+   "ten_cu": "Trâu Sắt",
+   "giong_goc": "Xuân Vĩnh",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "trầm nặng, có tiếng máy rung nền",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "mệt mỏi",
+    "ấm áp"
+   ],
+   "diem_qa": 7.3,
+   "mau": "mau/GIONG-005",
+   "thong_so": {
+    "nhip": 0.92,
+    "ban_am": -2.4,
+    "co_thanh_quan": 0.87,
+    "hoi": 0,
+    "khan": 0.03,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "006",
+   "ten_cu": "Điều Phối",
+   "giong_goc": "Minh Đức",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "cao độ ép phẳng, vang kim loại nhẹ",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "lạnh lùng",
+    "đe dọa",
+    "ấm áp",
+    "nhiễu lệnh"
+   ],
+   "diem_qa": 8.8,
+   "mau": "mau/GIONG-006",
+   "thong_so": {
+    "nhip": 1.0,
+    "ban_am": -0.2,
+    "co_thanh_quan": 1.0,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "007",
+   "ten_cu": "Thầy Lâm",
+   "giong_goc": "Đức Trí",
+   "gioi": "nam",
+   "mien": "Nam",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "buồn",
+    "sợ hãi",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "diem_qa": 8.3,
+   "mau": "mau/GIONG-007",
+   "thong_so": {
+    "nhip": 0.88,
+    "ban_am": -0.5,
+    "co_thanh_quan": 0.97,
+    "hoi": 0.05,
+    "khan": 0.08,
+    "rung": 0.14
+   }
+  },
+  {
+   "ma": "008",
+   "ten_cu": "Người gác đèo",
+   "giong_goc": "Quang Sơn",
+   "gioi": "nam",
+   "mien": "Trung",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "diem_qa": 7.5,
+   "mau": "mau/GIONG-008",
+   "thong_so": {
+    "nhip": 0.95,
+    "ban_am": -0.9,
+    "co_thanh_quan": 0.96,
+    "hoi": 0.02,
+    "khan": 0.12,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "009",
+   "ten_cu": "Kỹ sư ngủ đông",
+   "giong_goc": "Thục Đoan",
+   "gioi": "nữ",
+   "mien": "Nam",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "yếu ớt",
+    "sợ hãi",
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán"
+   ],
+   "diem_qa": 8.1,
+   "mau": "mau/GIONG-009",
+   "thong_so": {
+    "nhip": 0.96,
+    "ban_am": -0.2,
+    "co_thanh_quan": 1.0,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "010",
+   "ten_cu": "Cha của Khải",
+   "giong_goc": "Thiện Minh",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "qua bộ đàm",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "diem_qa": 8.3,
+   "mau": "mau/GIONG-010",
+   "thong_so": {
+    "nhip": 0.98,
+    "ban_am": 0.5,
+    "co_thanh_quan": 1.03,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "011",
+   "ten_cu": "Vị khách bí ẩn",
+   "giong_goc": "Thanh Bình",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "bí ẩn",
+    "ấm áp",
+    "buồn",
+    "căng thẳng"
+   ],
+   "diem_qa": 8.0,
+   "mau": "mau/GIONG-011",
+   "thong_so": {
+    "nhip": 0.94,
+    "ban_am": 0.2,
+    "co_thanh_quan": 0.99,
+    "hoi": 0.08,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "012",
+   "ten_cu": "Trưởng băng thu phí",
+   "giong_goc": "Minh Triết",
+   "gioi": "nam",
+   "mien": "Nam",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "mỉa mai",
+    "bình tĩnh",
+    "giận dữ",
+    "sợ hãi",
+    "quyết đoán"
+   ],
+   "diem_qa": 7.6,
+   "mau": "mau/GIONG-012",
+   "thong_so": {
+    "nhip": 0.97,
+    "ban_am": -1.0,
+    "co_thanh_quan": 0.95,
+    "hoi": 0,
+    "khan": 0.05,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "013",
+   "ten_cu": "Trưởng làng",
+   "giong_goc": "Kim Thanh",
+   "gioi": "nữ",
+   "mien": "Nam",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "quyết đoán",
+    "căng thẳng",
+    "buồn",
+    "ấm áp"
+   ],
+   "diem_qa": 8.1,
+   "mau": "mau/GIONG-013",
+   "thong_so": {
+    "nhip": 0.95,
+    "ban_am": -1.4,
+    "co_thanh_quan": 0.95,
+    "hoi": 0,
+    "khan": 0.12,
+    "rung": 0.02
+   }
+  },
+  {
+   "ma": "014",
+   "ten_cu": "Bác sĩ đoàn",
+   "giong_goc": "Mai Anh",
+   "gioi": "nữ",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "căng thẳng",
+    "quyết đoán",
+    "buồn",
+    "ấm áp"
+   ],
+   "diem_qa": 8.3,
+   "mau": "mau/GIONG-014",
+   "thong_so": {
+    "nhip": 0.98,
+    "ban_am": 0,
+    "co_thanh_quan": 1.0,
+    "hoi": 0.02,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "015",
+   "ten_cu": "Nữ tài xế xe số 7",
+   "giong_goc": "Đoan Trang",
+   "gioi": "nữ",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "mỉa mai",
+    "căng thẳng",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "diem_qa": 7.7,
+   "mau": "mau/GIONG-015",
+   "thong_so": {
+    "nhip": 1.06,
+    "ban_am": -1.6,
+    "co_thanh_quan": 0.97,
+    "hoi": 0,
+    "khan": 0.06,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "016",
+   "ten_cu": "Tài xế xe số 9",
+   "giong_goc": "Hải Đăng",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "lo lắng",
+    "căng thẳng",
+    "bình tĩnh",
+    "quyết đoán",
+    "vui"
+   ],
+   "diem_qa": 8.3,
+   "mau": "mau/GIONG-016",
+   "thong_so": {
+    "nhip": 1.06,
+    "ban_am": 1.1,
+    "co_thanh_quan": 1.05,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "017",
+   "ten_cu": "Con gái Robot Số 0",
+   "giong_goc": "Trúc Ly",
+   "gioi": "nữ",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "buồn",
+    "ấm áp",
+    "sợ hãi",
+    "quyết đoán"
+   ],
+   "diem_qa": 8.1,
+   "mau": "mau/GIONG-017",
+   "thong_so": {
+    "nhip": 0.95,
+    "ban_am": 0.1,
+    "co_thanh_quan": 1.02,
+    "hoi": 0.06,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "018",
+   "ten_cu": "Thị trưởng thị trấn",
+   "giong_goc": "Thái Sơn",
+   "gioi": "nam",
+   "mien": "Nam",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "mệt mỏi",
+    "bình tĩnh",
+    "căng thẳng",
+    "buồn",
+    "quyết đoán"
+   ],
+   "diem_qa": 8.2,
+   "mau": "mau/GIONG-018",
+   "thong_so": {
+    "nhip": 0.93,
+    "ban_am": -0.8,
+    "co_thanh_quan": 0.97,
+    "hoi": 0.07,
+    "khan": 0.06,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "019",
+   "ten_cu": "Robot Số 0",
+   "giong_goc": "Quốc Tuấn",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "vang vỏ kim loại",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "buồn",
+    "ấm áp",
+    "căng thẳng",
+    "quyết đoán"
+   ],
+   "diem_qa": 8.4,
+   "mau": "mau/GIONG-019",
+   "thong_so": {
+    "nhip": 0.92,
+    "ban_am": -1.2,
+    "co_thanh_quan": 0.94,
+    "hoi": 0,
+    "khan": 0.05,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "020",
+   "ten_cu": "Thống chế Drovik",
+   "giong_goc": "Adam",
+   "gioi": "nam",
+   "mien": "Nam",
+   "hieu_ung": "rất trầm, hơi máy thở, vang dày",
+   "cam_xuc_co_mau": [
+    "lạnh lùng",
+    "đe dọa",
+    "giận dữ",
+    "bình tĩnh",
+    "buồn"
+   ],
+   "diem_qa": 7.5,
+   "mau": "mau/GIONG-020",
+   "thong_so": {
+    "nhip": 0.86,
+    "ban_am": -3.2,
+    "co_thanh_quan": 0.85,
+    "hoi": 0,
+    "khan": 0.1,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "021",
+   "ten_cu": "Thủ lĩnh Mặt Trăng",
+   "giong_goc": "Thùy Dung",
+   "gioi": "nữ",
+   "mien": "Nam",
+   "hieu_ung": "qua bộ đàm trong, có tiếng bấm",
+   "cam_xuc_co_mau": [
+    "bình tĩnh",
+    "lạnh lùng",
+    "căng thẳng",
+    "quyết đoán",
+    "ấm áp"
+   ],
+   "diem_qa": 7.5,
+   "mau": "mau/GIONG-021",
+   "thong_so": {
+    "nhip": 0.96,
+    "ban_am": -1.6,
+    "co_thanh_quan": 0.94,
+    "hoi": 0,
+    "khan": 0.12,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "022",
+   "ten_cu": "Robot trẻ em",
+   "giong_goc": "Quỳnh Anh",
+   "gioi": "nữ",
+   "mien": "Bắc",
+   "hieu_ung": "giọng máy trẻ em, cao độ theo bậc",
+   "cam_xuc_co_mau": [
+    "tò mò",
+    "vui",
+    "sợ hãi",
+    "buồn",
+    "bình tĩnh"
+   ],
+   "diem_qa": 7.9,
+   "mau": "mau/GIONG-022",
+   "thong_so": {
+    "nhip": 0.97,
+    "ban_am": 0,
+    "co_thanh_quan": 1.0,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "023",
+   "ten_cu": "Người hàng xóm",
+   "giong_goc": "Hải Đăng",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "vui",
+    "mỉa mai",
+    "bình tĩnh",
+    "buồn",
+    "mệt mỏi"
+   ],
+   "diem_qa": 7.8,
+   "mau": "mau/GIONG-023",
+   "thong_so": {
+    "nhip": 1.03,
+    "ban_am": -0.8,
+    "co_thanh_quan": 0.975,
+    "hoi": 0,
+    "khan": 0,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "024",
+   "ten_cu": "Người đòi đuổi bớt người",
+   "giong_goc": "Xuân Vĩnh",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "lạnh lùng",
+    "căng thẳng",
+    "giận dữ",
+    "sợ hãi",
+    "quyết đoán"
+   ],
+   "diem_qa": 7.9,
+   "mau": "mau/GIONG-024",
+   "thong_so": {
+    "nhip": 1.05,
+    "ban_am": 0.4,
+    "co_thanh_quan": 1.01,
+    "hoi": 0,
+    "khan": 0.02,
+    "rung": 0
+   }
+  },
+  {
+   "ma": "025",
+   "ten_cu": "Chỉ huy Đội Đất",
+   "giong_goc": "Quốc Tuấn",
+   "gioi": "nam",
+   "mien": "Bắc",
+   "hieu_ung": "",
+   "cam_xuc_co_mau": [
+    "quyết đoán",
+    "giận dữ",
+    "lạnh lùng",
+    "căng thẳng",
+    "ấm áp"
+   ],
+   "diem_qa": 7.6,
+   "mau": "mau/GIONG-025",
+   "thong_so": {
+    "nhip": 0.95,
+    "ban_am": -1.5,
+    "co_thanh_quan": 0.945,
+    "hoi": 0,
+    "khan": 0.1,
+    "rung": 0
+   }
+  }
+ ],
+ "giong_goc": [
+  {
+   "ten": "Thiện Minh",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Ngọc Huyền",
+   "gioi": "nữ",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Thiền Tâm Đức",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Ngọc Linh",
+   "gioi": "nữ",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Xuân Vĩnh",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Minh Đức",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Đức Trí",
+   "gioi": "nam",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Quang Sơn",
+   "gioi": "nam",
+   "mien": "Trung"
+  },
+  {
+   "ten": "Thục Đoan",
+   "gioi": "nữ",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Thanh Bình",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Minh Triết",
+   "gioi": "nam",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Kim Thanh",
+   "gioi": "nữ",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Mai Anh",
+   "gioi": "nữ",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Đoan Trang",
+   "gioi": "nữ",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Hải Đăng",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Trúc Ly",
+   "gioi": "nữ",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Thái Sơn",
+   "gioi": "nam",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Quốc Tuấn",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Adam",
+   "gioi": "nam",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Thùy Dung",
+   "gioi": "nữ",
+   "mien": "Nam"
+  },
+  {
+   "ten": "Quỳnh Anh",
+   "gioi": "nữ",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Adam bựa",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Phạm Tuyên",
+   "gioi": "nam",
+   "mien": "Bắc"
+  },
+  {
+   "ten": "Ngọc Trân",
+   "gioi": "nữ",
+   "mien": "Trung"
+  },
+  {
+   "ten": "Mỹ Duyên",
+   "gioi": "nữ",
+   "mien": "Nam"
+  }
+ ]
+}

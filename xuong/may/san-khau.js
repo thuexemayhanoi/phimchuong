@@ -1,5 +1,6 @@
 // Sân khấu: nhận phim.json đã chốt giờ, dựng cảnh một lần, rồi diễn lại đúng mọi thứ của giây t bất kỳ (người, đồ, cờ, hiệu ứng, máy quay).
 import {THREE,V,sin,cos,PI,min,max,kep,em,khoa} from './nen.js';
+import {bienChu} from './bien-the.js';
 import {canhQuay} from '../../tai-san/kho/canh-quay.js';
 import {vat,xep} from '../../tai-san/kho/boi-canh.js';
 import {giam} from './giam-luoi.js';
@@ -9,21 +10,21 @@ import {DienVien} from './dien-vien.js';
 import {mayTai} from './may-quay.js';
 import {HieuUng} from './hieu-ung.js';
 // giờ ghi trong kịch bản → bầu trời và ánh sáng; cảnh trong nhà giữ đèn riêng của nó
-export const gioTroi=g=>{g=(g||'').toLowerCase();if(/khuya|đêm|tối|gần sáng/.test(g)&&!/chiều tối/.test(g))return{troi:'đêm đầy sao',den:'đêm đèn đường'};if(/hoàng hôn|chiều/.test(g))return{troi:'nắng chiều'};return{};};
+export const gioTroi=g=>{g=(g||'').toLowerCase();if(/khuya|đêm|tối|gần sáng/.test(g)&&!/chiều tối/.test(g))return{troi:'đêm đầy sao',den:'đêm đèn đường'};if(/mưa/.test(g))return{troi:'mưa làng'};if(/hoàng hôn|chiều/.test(g))return{troi:'nắng chiều'};return{};};
 export class SanKhau{
  constructor(P){this.P=P;this.i=-1;}
  canhTai(t){const C=this.P.canh;let i=0;while(i+1<C.length&&t>=C[i+1].t)i++;return i;}
- async dung(i){if(i===this.i)return;this.bo();const c=this.P.canh[i];if(!CANH[c.boi_canh])throw Error('không có bối cảnh: '+c.boi_canh);const goc=CANH[c.boi_canh]();const Q=canhQuay(goc,c.bien||(goc.troi==='nắng trưa'?gioTroi(c.gio):{}));this.Q=Q;this.c=c;this.i=i;
+ async dung(i){if(i===this.i)return;this.bo();const c=this.P.canh[i];if(!CANH[c.boi_canh])throw Error('không có bối cảnh: '+c.boi_canh);const goc=CANH[c.boi_canh]();const Q=canhQuay(goc,c.bien||(goc.troi==='nắng trưa'?gioTroi(c.gio):goc.troi==='nắng chiều'?(/sáng|trưa/.test((c.gio||'').toLowerCase())&&!/gần sáng/.test(c.gio.toLowerCase())?{troi:'nắng trưa'}:gioTroi(c.gio)):{}));this.Q=Q;this.c=c;this.i=i;
   // bày thêm cho góc máy quay ngược lại phía không có sẵn cảnh: xep = đồ vật, nui/nha/rom/cay = nền làng
   for(const a of c.them||[]){const G=new THREE.Group();G.name=a.ten||'';if(a.cho)G.position.set(...a.cho);G.rotation.y=(a.huong||0)*PI/180;if(a.xep)xep(G,a.xep);if(a.nui)KL.nui(G,{sd:a.nui});for(const h of a.nha||[])KL.N(G,...h);for(const h of a.rom||[])KL.R(G,...h);if(a.cay)KL.cayT(G,a.cay);if(a.tuong)for(const w of a.tuong)KL.tuong(G,...w);if(a.cong){const g=KL.cong();g.scale.setScalar(a.cong);G.add(g);}Q.c.g.add(G);}
   if(c.net!==1)this.luoi=giam(Q.c.g,c.net||.035,1500);
   for(const n of c.cat||[])Q.c.g.traverse(m=>{if(m.name===n)m.visible=false;});Q.c.g.updateMatrixWorld(true);Q.c.g.traverse(m=>{m.matrixAutoUpdate=false;});
   this.V=new Map();for(const v of c.vai||[]){const d=new DienVien(v);this.V.set(v.id,d);Q.sc.add(d.g);}
-  this.Do=new Map();for(const d of c.do||[]){const g=new THREE.Group();g.add(vat(d.ten));g.scale.setScalar(d.co||1);if(d.tu_dat!=null&&!d.cho){const b=new THREE.Box3().setFromObject(g),w=b.getSize(V()),r=max(w.x,w.z)/2,t=d.tu_dat%2?1:-1,to=w.y>1.5||r>.8,i=d.tu_dat>>1;d.cho=[t*((to?1.7:1.05)+r*.8+i*.9),-b.min.y,to?-1.5-r*.5:-.15-.5*i];d.huong??=-t*.35;}this.Do.set(d.id||d.ten,{d,g});Q.sc.add(g);}
+  this.Do=new Map();for(const d of c.do||[]){const g=new THREE.Group();g.add(d.chu?bienChu(d.chu):vat(d.ten));g.scale.setScalar(d.co||1);if(d.tu_dat!=null&&!d.cho){const b=new THREE.Box3().setFromObject(g),w=b.getSize(V()),r=max(w.x,w.z)/2,t=d.tu_dat%2?1:-1,to=w.y>1.5||r>.8,i=d.tu_dat>>1;d.cho=[t*((to?1.7:1.05)+r*.8+i*.9),-b.min.y,to?-1.5-r*.5:-.15-.5*i];d.huong??=-t*.35;}const hw=new THREE.Box3().setFromObject(g).getSize(V());this.Do.set(d.id||d.ten,{d,g,hop:{r:max(hw.x,hw.z)/2,cao:hw.y}});Q.sc.add(g);}
   this.coTen=new Set((c.them||[]).map(a=>a.ten).filter(Boolean));this.co=null;if(c.co){const{CoNguoi}=await import('./co-nguoi.js');this.co=new CoNguoi(c.co);Q.sc.add(this.co.g);}
-  this.hu=new HieuUng(Q.sc);this.may={...Q.may,...(Q.c.may||{}),...(c.sang||{})};const s=this;this.ctx={rung:c.rung||[],loiCua:(id,t)=>s.P.loi.find(l=>l.ai===id&&t>=l.t-.15&&t<l.t+l.giay+.3),man:(x,y,d=3)=>s.man(x,y,d),than:(i,t)=>s.than(i,t),dau:i=>s.dau(i),diem:(r,t)=>s.diem(r,t)};}
+  this.hu=new HieuUng(Q.sc);this.may={...Q.may,...(Q.c.may||{}),...(c.sang||{})};const s=this;this.ctx={rung:c.rung||[],loiCua:(id,t)=>s.P.loi.find(l=>l.ai===id&&t>=l.t-.15&&t<l.t+l.giay+.3),man:(x,y,d=3)=>s.man(x,y,d),than:(i,t)=>s.than(i,t),nguoi:t=>[...s.V.values()].filter(d=>!/^Đám|^Dân làng bên|^Lính huyện|^Toán|^Đệ tử|^Dàn|^14|^Trẻ con|^Du khách|^Cao thủ|^Mười bốn|^Cả làng/.test(d.c.ten)&&!(d.c.an||[]).some(([a,b])=>t>=a&&t<b)).map(d=>d.id),dau:i=>s.dau(i),diem:(r,t)=>s.diem(r,t)};}
  bo(){if(!this.Q)return;this.Q.sc.traverse(m=>{if(m.isMesh&&m.geometry)m.geometry.dispose();});this.Q=null;}
- than(i,t){if(i.includes(':')){const p=this.diem(i,t);return{x:p[0],y:p[1]-.15,z:p[2],r:.32,cao:.4};}const d=this.V.get(i);if(!d)throw Error('máy quay tìm người lạ: '+i);const q=d.duong(t),k=d.c.khoa;return{x:q.x+khoa(k,t,a=>a.x,0),y:(d.c.cho?.[1]||0)+khoa(k,t,a=>a.y,0),z:q.z+khoa(k,t,a=>a.z,0),r:min(.9,max(.34,d.rong*.5)),cao:d.cao};}
+ than(i,t){if(i.startsWith('do:')){const q=this.Do.get(i.slice(3));if(!q)throw Error('máy quay tìm đồ lạ: '+i);const p=q.d.gan?q.g.getWorldPosition(V()).toArray():[0,1,2].map(j=>(q.d.cho||[0,0,0])[j]+khoa(q.d.khoa,t,a=>a['xyz'[j]],0));return{x:p[0],y:p[1],z:p[2],r:max(.2,q.hop.r),cao:max(.3,q.hop.cao)};}if(i.includes(':')){const p=this.diem(i,t);return{x:p[0],y:p[1]-.15,z:p[2],r:.32,cao:.4};}const d=this.V.get(i);if(!d)throw Error('máy quay tìm người lạ: '+i);const q=d.duong(t),k=d.c.khoa;return{x:q.x+khoa(k,t,a=>a.x,0),y:(d.c.cho?.[1]||0)+khoa(k,t,a=>a.y,0),z:q.z+khoa(k,t,a=>a.z,0),r:min(.9,max(.34,d.rong*.5))*khoa(k,t,a=>a.sx??1,1),cao:d.cao*khoa(k,t,a=>a.sy??1,1)};}
  dau(i){if(i.includes(':'))return this.diem(i,this.t);const q=this.than(i,this.t);return[q.x,q.y+q.cao*.8,q.z];}
  diem(r,t){if(Array.isArray(r))return r;if(/^(quan|o):/.test(r))return this.co.diem(r,t);if(r.startsWith('do:')){const p=this.Do.get(r.slice(3)).g.position;return p.toArray();}const[id,phan='nguc']=r.split('.'),d=this.V.get(id);if(!d)throw Error('điểm lạ: '+r);const J=d.p.J||{},v=V();d.g.updateMatrixWorld(true);if(phan==='chan'){d.g.getWorldPosition(v);return v.toArray();}
   if(phan==='tay'&&J.banP){const w=V();J.banP.localToWorld(v.set(0,-.14,.10));J.banT.localToWorld(w.set(0,-.14,.10));return v.add(w).multiplyScalar(.5).toArray();}if((phan==='tayP'||phan==='tayT')&&J.banP){J[phan==='tayP'?'banP':'banT'].localToWorld(v.set(0,-.14,.10));return v.toArray();}

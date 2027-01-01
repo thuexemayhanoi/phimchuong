@@ -25,15 +25,16 @@ def tim(cau):
 def dich(ma):
     f = G / f'kich-ban/{ma}.txt'; ma, ten, ch, C = KB.doc(str(f)); dai = ma[0] == 'L'; kho = [1920, 1080] if dai else [1080, 1920]; am = AM['theo_video'].get(ma, []); K = dict(id=ma, ten=ten, nhap=True, kho=kho, fps=30, loi=[], moc={}, canh=[], tieng=[], nhac=[], can_dao_dien=[]); truoc = None; n = 0; tong = 0; bu = [k for k in am if k[:2] == 'NH'] or ['NH005']
     for ci, c in enumerate(C):
-        ten_canh = f'c{ci + 1}'; nv = list(dict.fromkeys(x for x in c['nv'] if x in KB.NG)); don = [x for x in nv if x not in DAM]; dam = [x for x in nv if x in DAM]; cho = {}; V = []
+        ten_canh = f'c{ci + 1}'; nv = list(dict.fromkeys(x for x in c['nv'] if x in KB.NG)); hinh = {next((g for g in ('Tèo', 'Râu Cong', 'Minh chủ', 'Bá Hộ', 'Gà', 'Mèo Mướp', 'Kiếm Lười', 'Trâu Đồng', 'Cu Hỏi', 'Cô Ngại', 'Anh Ba') if x.startswith(g + ' ') and g not in nv), x): x for x in nv}; nv = list(hinh); don = [x for x in nv if x not in DAM]; dam = [x for x in nv if x in DAM]; cho = {}; V = []
         # hàng trước tối đa 4 người, còn lại lùi ra sau; khung dọc đứng sát hơn khung ngang
         hang = don[:3 if not dai else 4]; sau = don[len(hang):]; d = .98 if not dai else 1.35
         for i, x in enumerate(hang): cho[x] = ((i - (len(hang) - 1) / 2) * d, .55 - .18 * (i % 2))
         for i, x in enumerate(sau): cho[x] = ((-1) ** i * (1.0 + .8 * (i // 2)), -1.15 - .25 * (i % 2))
         for i, x in enumerate(dam): cho[x] = ((-1) ** i * (2.6 if not dai else 3.4), -2.3)
         bt = {x: f'{ten_canh}v{i}' for i, x in enumerate(nv)}
-        for x in nv: V.append(dict(id=bt[x], ten=x, cho=[round(cho[x][0], 2), 0, round(cho[x][1], 2)], huong=round(-cho[x][0] * (.32 if x not in dam else .22), 2), lam=[dict(t=0, dt='đứng thở')], mat=[], nhin=[], **({'soiNoi': .25} if x in dam else {})))
-        Vt = {v['ten']: v for v in V}; canh = dict(id=ten_canh, t=0, boi_canh=c['bc'], gio=c['gio'], vai=V, do=[dict(id=f'd{i}', ten=x, tu_dat=i) for i, x in enumerate(c['do']) if NHOM.get(x) == 'Đồ vật, binh khí'], hu=[], rung=[], goc=[]); dau = None; neo = None; G_ = []; cho_dien = []; cuoi_ai = None
+        for x in nv: V.append(dict(id=bt[x], ten=hinh[x], goi=x, cho=[round(cho[x][0], 2), 0, round(cho[x][1], 2)], huong=round(-cho[x][0] * (.32 if x not in dam else .22), 2), lam=[dict(t=0, dt='đứng thở')], mat=[], nhin=[], nhinToi=.62, **({'soiNoi': .25} if x in dam else {})))
+        Vt = {v['goi']: v for v in V}; canh = dict(id=ten_canh, t=0, boi_canh=c['bc'], gio=c['gio'], vai=V, do=[dict(id=f'd{i}', ten=x, tu_dat=i) for i, x in enumerate(c['do']) if NHOM.get(x) == 'Đồ vật, binh khí'], hu=[], rung=[], goc=[]); dau = None; neo = None; G_ = []; cho_dien = []; cuoi_ai = None
+        phia = lambda x: (-1) ** n if abs(cho.get(x, (0, 0))[0]) < .3 else (1 if cho[x][0] < 0 else -1)
         def ai_trong(s):
             return [x for x in nv if re.search(r'(?<![\wÀ-ỹ])' + re.escape(x) + r'(?![\wÀ-ỹ])', s) or (len(x.split()) > 2 and re.search(re.escape(' '.join(x.split()[:2])), s))]
         for loai, ai, cam, s in c['dong']:
@@ -52,7 +53,7 @@ def dich(ma):
                         v = Vt[ai]; v['mat'].append(dict(t=f'@{i}-.1', nm=nm)); dt and v['lam'].append(dict(t=f'@{i}-.05', dt=dt)); v['lam'].append(dict(t=f'@{i}.het+.15', dt='đứng thở'))
                         for x in nv:
                             if x != ai: Vt[x]['nhin'].append(dict(t=f'@{i}', ai=bt[ai]))
-                        G_.append(dict(t=f'@{i}-.12', kieu=['trung', 'can', 'trung', 'dacta'][n % 4], ai=[bt[ai]], goc=(-1) ** n * 16)); cuoi_ai = ai
+                        hai = [x for x in hang if x != ai and abs(cho[x][0] - cho[ai][0]) < 1.6][:1]; kieu = ['trung', 'can', 'hai', 'can'][n % 4]; G_.append(dict(t=f'@{i}-.12', kieu='trung', tranh=1, ai=[bt[ai], bt[hai[0]]], goc=phia(ai) * 10, le=.95) if kieu == 'hai' and hai else dict(t=f'@{i}-.12', kieu='can' if kieu == 'hai' else kieu, tranh=1, ai=[bt[ai]], goc=phia(ai) * [14, 20][n % 2], le=1.1)); cuoi_ai = ai
                     else: K['can_dao_dien'].append(f'{ten_canh}: "{ai}" nói mà không đứng trong cảnh, đang để ngoài hình'); G_.append(dict(t=f'@{i}-.12', kieu='toan', ai=[bt[x] for x in hang[:2] or nv[:1]]))
                 else:
                     ca = [f'@{i}-.12']; k = 0
@@ -61,8 +62,9 @@ def dich(ma):
                         if w and not lan: ca.append(f'@{i}:{w[0]}-.06')
                     ca = ca[:3]
                     for j, t in enumerate(ca):
-                        y = cau[min(j, len(cau) - 1)]; A = ai_trong(y) or ([cuoi_ai] if cuoi_ai in nv else []) or hang[:2] or nv[:1]; kieu = 'toan' if j == 0 and i == dau else ['trung', 'day', 'hat', 'lia', 'vong', 'tren'][(n + j) % 6]; G_.append(dict(t=t, kieu=kieu, ai=[bt[x] for x in A[:3]], goc=(-1) ** (n + j) * [8, 18, 26][(n + j) % 3])); r = tim(y)
-                        if r and A and A[0] not in DAM: Vt[A[0]]['lam'] += [dict(t=t, dt=r[0], **({'giu': True} if r[0] in ('Tung chưởng một tay', 'Đẩy chưởng hai tay', 'Bị chưởng đánh bay', 'Ngất lăn quay', 'Rút kiếm bên hông', 'Thu công hạ tay') else {})), dict(t=f'@{i}.het', dt='đứng thở')]; cuoi_ai = A[0]
+                        y = cau[min(j, len(cau) - 1)]; A = ai_trong(y) or ([cuoi_ai] if cuoi_ai in nv else []) or hang[:2] or nv[:1]; kieu = 'toan' if j == 0 and i == dau else ['trung', 'day', 'hat', 'lia', 'vong', 'tren'][(n + j) % 6]; G_.append(dict(t=t, kieu=kieu, tranh=1, ai=[bt[x] for x in A[:3]], goc=phia(A[0] if A else '') * [8, 16, 24][(n + j) % 3], le=1.08, **({'ngua': 20} if kieu == 'tren' else {'ngua': -6} if kieu == 'hat' else {}))); r = tim(y)
+                        if r and A and A[0] not in DAM: Vt[A[0]]['lam'] += [dict(t=t, dt=r[0], _tu=1, **({'giu': True} if r[0] in ('Tung chưởng một tay', 'Đẩy chưởng hai tay', 'Bị chưởng đánh bay', 'Ngất lăn quay', 'Rút kiếm bên hông', 'Thu công hạ tay') else {})), dict(t=f'@{i}.het', dt='đứng thở')]; cuoi_ai = A[0]
+                        elif A and A[0] not in DAM and len(tieng(y)) > 5: Vt[A[0]]['lam'] += [dict(t=t + '+.3' if not re.search(r'[+-]\.?\d+$', t) else t, dt=['nhìn quanh', 'gật và lắc đầu', 'Gãi đầu ngơ ngác'][(n + j) % 3]), dict(t=f'@{i}.het', dt='đứng thở')]
                     for t_, a_ in zip(ca, cau):
                         for x in dam: Vt[x].setdefault('soi', [dict(t=0, k=.25)]).append(dict(t=t_, k=.7 if '!' in a_ else .3))
             elif loai == 'dien':
@@ -78,7 +80,7 @@ def dich(ma):
         giua = K['loi'][-1]['id']
         for hi, h in enumerate(c['hu']):
             if h in DT: a = (hang or nv)[:1]; a and Vt[a[0]]['lam'].append(dict(t=f'@{giua}', dt=h, giu=True))
-            elif h in HU: a = (hang or nv)[:1]; canh['hu'].append(dict(loai='kho:' + h, t=f'@{giua}' if hi == 0 else f'@{giua}+{.8 * hi:.1f}', dai=2.4, o=[0, 0, -.35], co=.9)); [K['tieng'].append(dict(ma=k, t=f'@{giua}', db=-6, dai=2.5, ra=.5)) for k in AM['am_hieu_ung'].get(h, [])[:1]]
+            elif h in HU: a = (hang or nv)[:1]; canh['hu'].append(dict(loai='kho:' + h, t=f'@{giua}' if hi == 0 else f'@{giua}+{.8 * hi:.1f}', dai=2.4, o=[0, 0, -.35], co=.9, _tu=ten_canh)); [K['tieng'].append(dict(ma=k, t=f'@{giua}', db=-6, dai=2.5, ra=.5, _tu=ten_canh)) for k in AM['am_hieu_ung'].get(h, [])[:1]]
         # hàng khóa của từng người phải đúng thứ tự trong phim; lap.mjs xếp lại theo giây thật
         canh['goc'] = [dict(G_[0], t='+0')] + G_[1:] if ci else [dict(G_[0], t=0)] + G_[1:]; nen = AM['nen'].get(c['bc'])
         if nen: K['tieng'].append(dict(ma=nen, t=canh['t'], dai=f'@{giua}.het+.3', db=-15, lap=True, vao=.4, ra=.5))

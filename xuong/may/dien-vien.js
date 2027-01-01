@@ -4,7 +4,7 @@
 //   loi  nhép miệng theo khẩu hình đo từ tiếng thật, đầu gật theo tiếng, tay minh họa khi đang đứng không
 import {THREE,V,sin,cos,PI,min,max,abs,hypot,atan2,kep,tron,doan,em,EM,khoa,gocNgan,ngau,nhieu,bamChu} from './nen.js';
 import {DT} from '../../tai-san/kho/lang/dong-tac.js';
-import {NV} from '../../tai-san/kho/lang/tong.js';
+import {NV} from './bien-the.js';
 import {NM,the as gopThe} from '../../tai-san/kho/lang/khung.js';
 import {Mat,khauTai} from './mieng.js';
 import {dienKhac,dsChan} from './khung-khac.js';
@@ -42,7 +42,7 @@ export class DienVien{
  hoa(a,b,k){if(k<=0)return a;if(k>=1)return b;const o={};for(const q in a.o)o[q]=a.o[q].clone().slerp(b.o[q],k);const r={};for(const q in a.r)r[q]=tron(a.r[q],b.r[q],k);return{o,r,m:k>.5?b.m:a.m};}
  dat(t,ctx){const c=this.c,p=this.p,J=p.J||{},D=this.duong(t),L=(c.lam||[{t:-9,dt:'đứng thở'}]),co=c.co||1;const noi=ctx.loiCua(this.id,t),K=noi?khauTai(noi.khau,t-noi.t):null,to=K?K[0]:0;let m;
   p.g.position.copy(this.v0);p.g.rotation.copy(this.q0);p.g.scale.copy(this.k0);p.g.rotation.order='YXZ';let R={x:0,y:0,z:0,rx:0,ry:0,rz:0},dung=1;
-  if(this.coKhop){let i=0;const mo=l=>l.trung!=null&&CHAM[l.dt]?min(l.t??1e9,l.trung-CHAM[l.dt]/(l.nhip||1)):l.t;while(i+1<L.length&&t>=mo(L[i+1]))i++;const l=L[i];let a=this.viec({...l,t:mo(l)},t);const tr=l.tron??.24;if(i>0&&t<mo(l)+tr){const l0=L[i-1];a=this.hoa(this.viec({...l0,t:mo(l0)},t),a,em((t-mo(l))/tr));}
+  if(this.coKhop){let i=0;const mo=l=>l.trung!=null&&CHAM[l.dt]?min(l.t??1e9,l.trung-CHAM[l.dt]/(l.nhip||1)):l.t;while(i+1<L.length&&t>=mo(L[i+1]))i++;const l=L[i];let a=this.viec({...l,t:mo(l)},t);{const nq=x=>x?.dt==='nhìn quanh'?1:0;this._nq=tron(nq(L[i-1]),nq(l),em((t-mo(l))/(l.tron??.24)));}const tr=l.tron??.24;if(i>0&&t<mo(l)+tr){const l0=L[i-1];a=this.hoa(this.viec({...l0,t:mo(l0)},t),a,em((t-mo(l))/tr));}
    const ranh=l.dt==='đứng thở'||l.dt==='nhìn quanh'||!l.dt;if(noi&&ranh&&c.tayNoi!==false){const k=.85*em((t-noi.t+.12)/.25)*(1-em((t-noi.t-noi.giay)/.3));if(k>0)a=this.hoa(a,this.tuThe('nói chuyện',t+this.seed),k);}
    if(D.v>.02){const v0=(BUOC[D.kieu]||.865)*co,w=kep(D.v/(v0*.35)),ph=D.s/v0*(D.lui?-1:1)+40,b=this.tuThe(DT[D.kieu]?D.kieu:'đi',ph);for(const q of ['vaiP','vaiT','khuyuP','khuyuT','banP','banT','than','dau','co'])if(l.giuTay&&b.o[q])b.o[q]=a.o[q];a=this.hoa(a,b,w);dung=1-w;}
    for(const k in a.o)J[k].quaternion.copy(a.o[k]);J.than.scale.y=1;R={...a.r};m=a.m;
@@ -54,7 +54,7 @@ export class DienVien{
    J.dau.scale.copy(this.dau0);if(noi){J.dau.scale.y*=1+.045*to;J.dau.scale.x*=1-.018*to;J.dau.rotation.x+=-.085*to+.03*sin(t*7+this.seed);J.dau.rotation.z+=.035*nhieu(t*2.4,this.seed);J.than.rotation.x-=.022*to;}}
   else{for(const k in this.J0)J[k].quaternion.copy(this.J0[k]);/* con vật: trả mọi khớp về gốc trước khi diễn, kẻo thân xoay dồn từ khung này sang khung khác */R=dienKhac(this,t,{v:D.v,s:D.s,to,soi:kep(khoa(c.soi,t,q=>q.k,c.soiNoi||0)),seed:this.seed,co,bay:c.bay||0});p.g.scale.copy(this.k0);p.g.scale.y*=1+.03*to;for(const l of c.lam||[])if(l.dt&&t>=l.t&&t<l.t+(l.trong||1.2)){const u=(t-l.t)/(l.trong||1.2);R.y+=.35*sin(u*PI);R.rz+=.25*sin(u*PI*4)*(1-u);}}
   // nhìn theo ai
-  if(c.nhin?.length&&J.dau?.rotation){let gy=0,gx=0;const h=D.h+R.ry;const gocT=n=>{if(!n||n.ai==null&&!n.diem)return[0,0];const q=n.diem||ctx.dau(n.ai);if(!q)return[0,0];const dx=q[0]-D.x,dz=q[2]-D.z,dy=q[1]-this.cao*.8;return[kep(gocNgan(h,atan2(dx,dz)),-1.15,1.15),kep(-atan2(dy,hypot(dx,dz)),-.5,.5)];};let i=-1;while(i+1<c.nhin.length&&t>=c.nhin[i+1].t)i++;const a=gocT(c.nhin[i]),b=i>0?gocT(c.nhin[i-1]):[0,0],k=em((t-(c.nhin[i]?.t??0))/.35);gy=tron(b[0],a[0],k);gx=tron(b[1],a[1],k);J.dau.rotation.y+=gy*.66;J.dau.rotation.x+=gx*.7;if(J.co)J.co.rotation.y+=gy*.2;if(J.than)J.than.rotation.y+=gy*.14;}
+  if(c.nhin?.length&&J.dau?.rotation){let gy=0,gx=0;const h=D.h+R.ry;const gocT=n=>{if(!n||n.ai==null&&!n.diem)return[0,0];const q=n.diem||ctx.dau(n.ai);if(!q)return[0,0];const dx=q[0]-D.x,dz=q[2]-D.z,dy=q[1]-this.cao*.8;const M=c.nhinToi,hh=gocNgan(0,h),g=gocNgan(h,atan2(dx,dz));return[M&&abs(hh)<.9?kep(g,-M-hh,M-hh):kep(g,-1.15,1.15),kep(-atan2(dy,hypot(dx,dz)),-.5,.5)];};let i=-1;while(i+1<c.nhin.length&&t>=c.nhin[i+1].t)i++;const a=gocT(c.nhin[i]),b=i>0?gocT(c.nhin[i-1]):[0,0],k=em((t-(c.nhin[i]?.t??0))/.35);gy=tron(b[0],a[0],k);gx=tron(b[1],a[1],k);if(c.nhinToi)gy*=1-.8*(this._nq||0);J.dau.rotation.y+=gy*.66;J.dau.rotation.x+=gx*.7;if(J.co)J.co.rotation.y+=gy*.2;if(J.than)J.than.rotation.y+=gy*.14;}
   // xê dịch tay của đạo diễn
   const k=c.khoa,f=(n,mac=0)=>khoa(k,t,q=>q[n],mac),x=f('x'),y=f('y'),z=f('z'),sx=f('sx',1),sy=f('sy',1);this.g.rotation.order='YXZ';this.g.position.set(D.x+x,(c.cho?.[1]||0)+y,D.z+z);this.g.rotation.set(0,D.h+f('ry'),0);this.g.scale.setScalar(co);
   this.trong.rotation.order='YXZ';const tx=f('tam',0);this.trong.position.set(0,tx,0);this.trong.rotation.set(f('rx'),0,f('rz'));p.g.position.x+=R.x;p.g.position.y+=R.y-tx;p.g.position.z+=R.z;p.g.rotation.x+=R.rx;p.g.rotation.y+=R.ry;p.g.rotation.z+=R.rz;this.trong.scale.set(sx,sy,sx);

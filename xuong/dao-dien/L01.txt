@@ -9,8 +9,8 @@ do -Nón lá
 "Bà Bán Cá thì" máy can Bà Bán Cá goc=-14
 "Mà thật ra bây giờ" Bà Bán Cá:cười~1.8 ; Bà Bán Cá:mặt vui
 "Ở đây" máy lia Vịt và vịt con,Bà Bán Cá goc=6 xa=.9 ; Vịt và vịt con:đi .6,2.2~3
-"mất một con vịt" Vịt và vịt con:chạy 5.8,2.0~1.6 ; Bà Bán Cá:giật mình~1.4 ; Bà Bán Cá:mặt ngo
-"Mà con vịt đó" Vịt và vịt con:đi .8,2.2~3.4 ; máy trung Vịt và vịt con,Bà Bán Cá goc=-8 ; Bà Bán Cá:nhìn Vịt và vịt con
+"mất một con vịt" máy toan Bà Bán Cá goc=6 xa=1.55 ; Vịt và vịt con:chạy 5.8,2.0~1.6 ; Bà Bán Cá:giật mình~1.4 ; Bà Bán Cá:mặt ngo
+"Mà con vịt đó" Vịt và vịt con:đi .8,2.2~3.4 ; máy toan Bà Bán Cá goc=-8 xa=1.1 ; Bà Bán Cá:nhìn Vịt và vịt con
 "dắt theo vợ" Bà Bán Cá:cười~1.5 ; Bà Bán Cá:mặt cuoi
 "Người ta dậy" máy toan Bác Gạo,Trâu Đồng goc=-10 ; Bác Gạo:chào~1.5 ; Bác Gạo:mặt vui
 "Ai giận ai" máy can Bác Gạo,Bà Bán Cá goc=4 ; Bác Gạo:khoanh tay~1.4 ; Bác Gạo:mặt gian ; Bà Bán Cá:khoanh tay~1.4
@@ -291,7 +291,7 @@ vai Tèo=Tèo chưa có võ -.7,.8 | Cu Hỏi .9,.6 | -Đám dân làng | +Ông 
 do Cốc nước .1,1.5 *.6
 "^" máy trung Tèo,Cu Hỏi goc=8 ; Tèo:ngồi ; Cu Hỏi:ngồi ; Tèo:mặt buon ; Cu Hỏi:mặt buon ; Ông Quạt:mặt buon ; Cô Bảy:mặt buon
 "Hết nước thì" Tèo:nhìn xuống ; kho Công lực tắt @Tèo.nguc *1.0 ~2
-"Nghĩ vậy rồi tự" máy can Tèo goc=10 ; Tèo:cúi
+"Nghĩ vậy rồi tự" máy can Tèo goc=10 ; Tèo:lắc đầu~1.6 ; Tèo:nhìn máy
 "Ông Quạt cầm quạt" máy trung Ông Quạt goc=14 ; Ông Quạt:cầm đồ ; Ông Quạt:mặt lo
 "Cô Bảy nói gì" máy trung Cô Bảy goc=-14 ; Cô Bảy:rón rén~2 ; Cô Bảy:mặt so
 "Trâu Đồng đi vòng" máy toan Tèo,Cu Hỏi goc=-6 ; Tèo:ngồi

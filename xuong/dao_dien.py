@@ -1,6 +1,6 @@
 """Bản đạo diễn: lời chỉ đạo ngắn trong xuong/dao-dien/<mã>.txt phủ lên bản dàn cảnh máy dịch, ra production/<mã>/kich.json để quay.
 
-  python3 xuong/dao_dien.py L01 --ra production/L01
+  python3 xuong/dao_dien.py L01 [--ra production/L01] [--chot] [--bia]     --chot: đã xem thử hết phim, bỏ dấu nháp để quay bản đầy đủ; --bia: cảnh ảnh bìa
 
 Cách viết (mỗi dòng một việc, các lệnh cách nhau bằng dấu ;):
   [6]                                   cảnh thứ sáu của kịch bản
@@ -24,7 +24,7 @@ import sys, re, json, math
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import dich as D
 G = D.G; TAT = {'đánh bay': 'Bị chưởng đánh bay', 'ngất': 'Ngất lăn quay', 'gồng': 'Vận công gồng mình', 'cười': 'cười ôm bụng', 'cười to': 'Chống nạnh cười ha hả', 'gãi đầu': 'Gãi đầu ngơ ngác', 'khoanh tay': 'Khoanh tay lườm', 'giật mình': 'ngạc nhiên lùi lại', 'giậm chân': 'Giậm chân ăn vạ', 'chào': 'Ôm quyền chào', 'thiền': 'Ngồi thiền tụ khí', 'xoa bụng': 'Xoa bụng đói', 'né': 'Ngửa người né chưởng', 'đá': 'Xoay người đá', 'múa kiếm': 'Múa kiếm vòng', 'rút kiếm': 'Rút kiếm bên hông', 'lắc đầu': 'gật và lắc đầu', 'gật đầu': 'gật và lắc đầu', 'chỉ': 'chỉ tay', 'run': 'run sợ', 'nhìn quanh': 'nhìn quanh', 'ném': 'ném và bắt', 'kéo': 'đẩy và kéo', 'đẩy': 'đẩy và kéo', 'đứng': 'đứng thở', 'vẫy': 'vẫy tay', 'hát': 'múa hát', 'nói': 'nói chuyện', 'phất tay': 'Phất tay áo quay đi', 'tấn': 'Đứng tấn trung bình', 'lùi': 'Trượt lùi vì nội công', 'điểm huyệt': 'Điểm huyệt liên hoàn', 'truyền công': 'Truyền công áp tay', 'bái sư': 'Bái sư dập đầu', 'quét': 'quét nhà', 'bế': 'bế em bé', 'thu công': 'Thu công hạ tay', 'trống': 'đánh trống', 'ru': 'bế em bé', 'cúi': 'cúi chào', 'gõ': 'gõ cửa', 'đếm': 'đếm tay', 'lơ lửng': 'lơ lửng'}
-GIU = {'Tung chưởng một tay', 'Đẩy chưởng hai tay', 'Bị chưởng đánh bay', 'Ngất lăn quay', 'Rút kiếm bên hông', 'Thu công hạ tay', 'ngã', 'Xoay người đá'}
+GIU = {'Tung chưởng một tay', 'Đẩy chưởng hai tay', 'Bị chưởng đánh bay', 'Ngất lăn quay', 'Rút kiếm bên hông', 'Thu công hạ tay', 'ngã', 'Xoay người đá', 'Trượt lùi vì nội công'}
 NM = {'vui', 'cuoi', 'buon', 'gian', 'gan', 'ngo', 'ngu', 'nham', 'ngut', 'ranh', 'so', 'het', 'liec', 'lac', 'lo', 'kieu', 'hoe', 'ngap'}
 RIENG = set(re.findall(r"^ '([^']+)':", (Path(__file__).parent / 'may/bien-the.js').read_text('utf8'), re.M))
 MUA = 'AT014'
@@ -312,7 +312,8 @@ def lam(ma):
                 cu = c['chuong']; K['chuong'].append(dict(t=S.c['t'], ten=ch[cu - 1] if cu else ten)); S.c['hu'].append(dict(loai='chu', t=(S.dau + .25).w(), dai=2.6, chu=ch[cu - 1], o='man:0,-.66', rong=min(.62, .030 * len(ch[cu - 1]) + .08), vien='#3a1f12', long='#fff3cf', dap=0))
     if loi: raise SystemExit('\n'.join(loi))
     for h in [*K['tieng'], *(h for c in K['canh'] for h in c['hu'])]: h.pop('_tu', None)
-    K['nhap'] = True; K['dao_dien'] = f.exists(); return K, tong
+    K['nhap'] = '--chot' not in sys.argv; K['dao_dien'] = f.exists()   # --chot: đã xem thử cả phim, cho quay bản đầy đủ
+    return K, tong
 def muc(ma, ten):
     """Các dòng của một mục chữ ([bìa], [seo]) trong bản đạo diễn."""
     R = []; o = False

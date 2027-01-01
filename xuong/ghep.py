@@ -3,9 +3,9 @@
   python3 xuong/ghep.py --doan <phim.json> <thư mục khung> <ra.mp4>     máy quay hộ: nén phần khung mình quay thành một đoạn câm"""
 import sys, json, subprocess
 from pathlib import Path
-def hinh(F, mbps=10):
-    W, H = F['kho']
-    return ['-vf', f'scale={W}:{H}:flags=lanczos:in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', 'faster', '-b:v', f'{mbps}M', '-maxrate', f'{mbps * 1.6:.1f}M', '-bufsize', f'{mbps * 2.5:.1f}M', '-g', str(F['fps'] * 2), '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709']
+def hinh(F, mbps=None):
+    W, H = F['kho']; dai = F['dai'] > 300; mbps = mbps or (4 if dai else 10)   # phim dài 10 phút giữ dưới 375 MB để tải lên YouTube bằng điện thoại và vidIQ được
+    return ['-vf', f'scale={W}:{H}:flags=lanczos:in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium' if dai else 'faster', '-b:v', f'{mbps}M', '-maxrate', f'{mbps * 1.6:.1f}M', '-bufsize', f'{mbps * 2.5:.1f}M', '-g', str(F['fps'] * 2), '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709']
 def so_khung(f): return int(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', str(f)], text=True).strip().strip(','))
 def doan(pj, khung, ra):
     F = json.loads(Path(pj).read_text('utf8')); K = sorted(Path(khung).glob('[0-9]*.jpg')); a = int(K[0].stem)

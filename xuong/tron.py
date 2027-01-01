@@ -46,6 +46,12 @@ def main(phim):
     V = B['mc'] + B['vai']; co = np.zeros(n); 
     for l in F['loi']: co[max(0, int((l['t'] - .12) * SR)):int((l['t'] + l['giay'] + .10) * SR)] = 1
     k = np.hanning(int(.22 * SR)); k /= k.sum(); co = np.convolve(co, k, 'same'); B['nhac'] *= db(-7.5 * co)[:, None]; B['dong'] *= db(-8 * co)[:, None]
+    # câu nào đọc nhỏ (thì thầm, thở dài) hoặc gặp đoạn nhạc to thì hạ thêm riêng cho câu đó: lời hơn nhạc ≥ 14 dB, hơn cả nền ≥ 9 dB
+    w = lambda x, a, b: float((x[int(a * SR):int(b * SR)] ** 2).mean() + 1e-10); hn, hd = np.zeros(n), np.zeros(n)
+    for l in F['loi']:
+        a, b = l['t'], l['t'] + l['giay']; v = w(V, a + .05, b - .05); o = slice(max(0, int((a - .12) * SR)), int((b + .10) * SR)); tn = max(0., 14 - 10 * np.log10(v / w(B['nhac'], a, b))); hn[o] = np.maximum(hn[o], min(14, tn)); nh = w(B['nhac'], a, b) * db(-min(14, tn)) ** 2
+        con = v / db(9) ** 2 - nh; hd[o] = np.maximum(hd[o], min(14, max(0., 10 * np.log10(w(B['dong'], a, b) / max(con, 1e-9)))))
+    B['nhac'] *= db(-np.convolve(hn, k, 'same'))[:, None]; B['dong'] *= db(-np.convolve(hd, k, 'same'))[:, None]
     mix = V + B['dong'] + B['nhac']; e = int(.30 * SR); mix[-e:] *= (np.linspace(1, 0, e) ** .7)[:, None]; (R / 'bus').mkdir(exist_ok=True)
     for a, b in [('voice', V), ('sfx', B['dong']), ('music', B['nhac'])]: sf.write(R / 'bus' / f'{a}.flac', np.clip(b, -1, 1), SR, subtype='PCM_24')
     tho = R / 'bus/tho.wav'; sf.write(tho, mix, SR, subtype='FLOAT'); I, TP, _ = do_to(tho); them = min(9., -14 - I); ra = R / 'tieng.wav'

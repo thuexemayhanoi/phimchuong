@@ -47,7 +47,7 @@ def soat(f):
                 if loai=='ke': k+=n
                 else:
                     t+=n
-                    if not any(ai in x for x in c['nv']) and ai not in('Tiếng vọng','Loa'): loi.append(f'{ai} nói mà không có trong cảnh {c["bc"]}')
+                    if not any(ai in x for x in c['nv']+c['do']+c['hu']) and ai not in('Tiếng vọng','Loa'): loi.append(f'{ai} nói mà không có trong cảnh {c["bc"]}')
                     if cam not in CX: loi.append(f'cảm xúc lạ: {cam}')
                 if n>62: loi.append(f'đoạn dài {n} tiếng: {s[:40]}…')
     giay=k/4.82+t/4.0+.3*dao+.8*chu;   # tốc độ đo từ 100 Shorts của Bi; chữ tiếng động thêm 0,8 giây

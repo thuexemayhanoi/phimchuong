@@ -33,10 +33,19 @@ def o(s,h,c,v,dam=False,giua=False,nen=None,mau='000000',so=None,goi=True,co=10)
 def td(s,t,p,c=8):
     x=s.cell(1,1,t);x.font=Font(name=F,bold=True,size=15,color=DO_);y=s.cell(2,1,p);y.font=Font(name=F,size=10,color='555555');y.alignment=Alignment(wrap_text=True,vertical='top');s.merge_cells(start_row=2,start_column=1,end_row=2,end_column=c);s.row_dimensions[2].height=44
 CC={'A':'Phóng đại dây chuyền','B':'Hiểu nhầm, sai chữ','C':'Đảo vai','D':'Đồ vật có tính người','E':'Con vật thắng người','F':'Mặc cả, kinh tế','G':'Luật tự chống luật','H':'Quan liêu, giấy tờ','I':'Sự thật quá tầm thường','J':'Thời gian lệch','K':'Cơ thể biến dạng','L':'Cả làng bắt chước'}
-# thứ tự làm: 10 lô, mỗi lô 15 Shorts + 5 phim dài
+# thứ tự làm
 US='S002 S005 S006 S013 S014 S016 S031 S033 S036 S038 S049 S053 S066 S076 S081 S094 S111 S122 S138 S150'.split();UL='L01 L21 L09 L31 L46'.split()
 SS=US+[v['id'] for v in gom.V if v['id'][0]=='S' and v['id'] not in US];LL=UL+[v['id'] for v in gom.V if v['id'][0]=='L' and v['id'] not in UL]
-LO={i:n//15+1 for n,i in enumerate(SS)}|{i:n//5+1 for n,i in enumerate(LL)};TT={i:n+1 for n,i in enumerate(SS)}|{i:n+1 for n,i in enumerate(LL)}
+# Chủ kênh chốt 23:00 ngày 01/01/2027: làm hết phim dài trước, từng lô 10 phim, theo số thứ tự; riêng L31 (Tết) đẩy lên đầu lô 2 cho kịp Tết. Rồi mới tới Shorts, mỗi lô 15.
+LL=[f'L{i:02d}' for i in range(1,11)]+['L31']+[f'L{i:02d}' for i in range(11,51) if i!=31]
+LO={i:n//10+1 for n,i in enumerate(LL)}|{i:n//15+6 for n,i in enumerate(SS)};TT={i:n+1 for n,i in enumerate(LL)}|{i:n+51 for n,i in enumerate(SS)}
+# Trạng thái lấy từ thành phẩm trong production/, không gõ tay: đủ SRT, JPG, JSON và báo cáo QA thì đọc qa_status của nó
+def _sp(i):
+    from pathlib import Path as Q_
+    D=Q_(GOC)/'production'/i
+    if not (D/f'{i}-qa.json').exists(): return None
+    j=json.loads((D/f'{i}.json').read_text('utf8'));q=json.loads((D/f'{i}-qa.json').read_text('utf8'));return dict(j,q=q,srt=(D/f'{i}.srt').exists(),jpg=(D/f'{i}.jpg').exists())
+SP={i:x for i in LL+SS if (x:=_sp(i))}
 tk=tr('Tổng kết');cd=tr('200 chủ đề');kb=tr('Kịch bản');bs=tr('Cần bổ sung','C46A1A');ts=tr('Tài sản','3A6AB5');tv=tr('Tài sản theo video','3A6AB5');nv=tr('Nhân vật','3A6AB5');gd=tr('Giọng đọc','4F8A3A');lo=tr('Thứ tự làm','4F8A3A');nt=tr('Nghiệm thu','C46A1A');hm=tr('20 hạng mục','C46A1A');gc=tr('Ghi chú','777777')
 # ---- Tài sản theo video
 LOAI=[('nv','Nhân vật',('Nhân vật','Con vật','Đám đông')),('bt','Biến thể',('Biến thể nhân vật',)),('bc','Bối cảnh',('Bối cảnh',)),('do','Đồ vật',('Đồ vật, binh khí','Con vật')),('hu','Hiệu ứng',('Hiệu ứng hình',))]
@@ -75,7 +84,7 @@ for i,d in enumerate(DM,5):
 ts.freeze_panes='E5';ts.auto_filter.ref=f'A4:M{nD}'
 ts.conditional_formatting.add(f'I5:I{nD}',CellIsRule(operator='equal',formula=['"ĐẠT"'],fill=PatternFill('solid',bgColor='D9EAD3')));ts.conditional_formatting.add(f'I5:I{nD}',CellIsRule(operator='equal',formula=['"LÀM LẠI"'],fill=PatternFill('solid',bgColor='F4CCCC')))
 # ---- 200 chủ đề
-td(cd,'200 chủ đề: 150 Shorts và 50 phim dài','Mỗi chủ đề có luật riêng, leo thang, cú lật và câu chốt riêng. Trạng thái để TODO tới khi có lệnh sản xuất; đổi bằng danh sách chọn ở cột cuối.',12)
+td(cd,'200 chủ đề: 150 Shorts và 50 phim dài','Mỗi chủ đề có luật riêng, leo thang, cú lật và câu chốt riêng. Trạng thái lấy từ thành phẩm trong repo: OWNER_REVIEW là phim đã xong, chờ chủ kênh xem và đăng; TODO là chưa làm.',12)
 H=['ID','Loại','Nhóm','Tiêu đề','Số ký tự','Luật (Shorts) hoặc tiền đề (phim dài)','Leo thang','Cú lật','Câu chốt hoặc cái giá','Kiểu hài','Nhân vật','Bối cảnh','Đồ vật','Hiệu ứng','Biến thể','Âm thanh và nhạc (mã)','Giây từ','Giây đến','Số tiếng từ','Số tiếng đến','Số món','Món đạt QA','Đủ tài sản?','Lô','Trạng thái']
 dau(cd,4,H,[7,8,20,38,8,34,44,34,34,18,26,18,30,30,18,30,8,8,9,9,8,8,10,6,13],46)
 ds=sorted(gom.V,key=lambda v:(v['id'][0]!='S',v['id']));n2=len(ds)+4
@@ -86,7 +95,7 @@ for i,v in enumerate(ds,5):
     o(cd,i,17,f"={g}$B${a}",giua=True,mau='008000');o(cd,i,18,f"={g}$B${b}",giua=True,mau='008000');sp=f"{g}$B${9 if s else 10}"
     o(cd,i,19,f"=ROUND(Q{i}*{sp}/60,0)",giua=True,so='#,##0');o(cd,i,20,f"=ROUND(R{i}*{sp}/60,0)",giua=True,so='#,##0')
     o(cd,i,21,f"=COUNTIF('Tài sản theo video'!$A$5:$A${nT},A{i})",giua=True);o(cd,i,22,f"=COUNTIFS('Tài sản theo video'!$A$5:$A${nT},A{i},'Tài sản theo video'!$E$5:$E${nT},\">=\"&'Tổng kết'!$C$5)",giua=True)
-    o(cd,i,23,f'=IF(V{i}=U{i},"ĐỦ","THIẾU")',giua=True);o(cd,i,24,LO[v['id']],giua=True,mau='0000FF');o(cd,i,25,'TODO',giua=True,mau='0000FF')
+    o(cd,i,23,f'=IF(V{i}=U{i},"ĐỦ","THIẾU")',giua=True);o(cd,i,24,LO[v['id']],giua=True,mau='0000FF');o(cd,i,25,SP[v['id']]['qa_status'] if v['id'] in SP else 'TODO',giua=True,mau='0000FF')
 cd.freeze_panes='E5';cd.auto_filter.ref=f'A4:Y{n2}';dv=DataValidation(type='list',formula1='"TODO,IN_PROGRESS,QA_PASS,PUBLISHED,MONITORING,BLOCKED,OWNER_REVIEW"');cd.add_data_validation(dv);dv.add(f'Y5:Y{n2}')
 cd.conditional_formatting.add(f'W5:W{n2}',CellIsRule(operator='equal',formula=['"ĐỦ"'],fill=PatternFill('solid',bgColor='D9EAD3')));cd.conditional_formatting.add(f'W5:W{n2}',CellIsRule(operator='equal',formula=['"THIẾU"'],fill=PatternFill('solid',bgColor='F4CCCC')))
 # ---- Tổng kết
@@ -136,17 +145,20 @@ for h,(a,c) in enumerate([('Người kể','Một giọng duy nhất: giọng MC
 dau(gd,19,['Nhân vật','Giọng','Cách đọc'],[36,18,92])
 GV=json.load(open(GOC+'/tai-san/giong-doc/vai.json'))['vai'];GB={q['ma']:q for q in json.load(open(GOC+'/tai-san/giong-doc/giong.json'))['giong_vai']}
 for h,(a,v) in enumerate(GV.items(),20):
-    g=GB.get(v['giong']);o(gd,h,1,a,dam=True);o(gd,h,2,f"{v['giong']} · {g['giong_goc']}" if g else v['giong']);o(gd,h,3,f"{v['cam'].capitalize()}. Câu thử: {v['cau']}")
+    g=GB.get(v['giong']);o(gd,h,1,a,dam=True);o(gd,h,2,f"{v['giong']} · {g['giong_goc']}" if g else v['giong']);o(gd,h,3,f"{v['cam'].capitalize()}. Câu thử: {v['cau']}" if 'cam' in v else 'Thêm khi làm phim dài')
 # ---- Thứ tự làm
-td(lo,'Thứ tự làm: 10 lô, mỗi lô 15 Shorts và 5 phim dài','Lô 1 và phần đầu lô 2 là 20 Shorts và 5 phim dài được chọn từ nghiên cứu: dễ hiểu ngay ở câu đầu, ít món phải dựng thêm.',6)
-dau(lo,4,['Lô','Thứ tự','ID','Loại','Tiêu đề','Trạng thái'],[7,9,9,12,70,16]);h=5
-for k in range(1,11):
-    for D in (SS,LL):
-        for i in D:
-            if LO[i]!=k: continue
-            o(lo,h,1,k,giua=True,nen=VG if k%2 else None);o(lo,h,2,TT[i],giua=True);o(lo,h,3,i,giua=True,dam=True);o(lo,h,4,'Short' if i[0]=='S' else 'Phim dài')
-            o(lo,h,5,f"=INDEX('200 chủ đề'!$D$5:$D${n2},MATCH(C{h},'200 chủ đề'!$A$5:$A${n2},0))",mau='008000');o(lo,h,6,f"=INDEX('200 chủ đề'!$Y$5:$Y${n2},MATCH(C{h},'200 chủ đề'!$A$5:$A${n2},0))",giua=True,mau='008000');h+=1
-lo.freeze_panes='A5';lo.auto_filter.ref=f'A4:F{h-1}'
+td(lo,'Thứ tự làm: 50 phim dài trước (5 lô, mỗi lô 10 phim), rồi 150 Shorts (10 lô, mỗi lô 15)','Dòng nền xanh là phim đã làm xong và đã gửi chủ kênh. SRT, JPG, JSON nằm ở thư mục production trong repo; MP4 gửi trong chat vì nặng. OWNER_REVIEW: máy đo đạt, chờ chủ kênh xem và tải lên.',13)
+dau(lo,4,['Lô','Thứ tự','ID','Loại','Tên truyện','Trạng thái','Độ dài (phút)','MP4 (MB)','SRT','Ảnh bìa','JSON SEO','Máy đo đạt','Tiêu đề đăng YouTube','Ngày xong'],[7,9,9,12,44,16,11,10,8,9,10,11,78,13]);h=5
+for i in LL+SS:
+    k=LO[i];x=SP.get(i);o(lo,h,1,k,giua=True,nen=VG if k%2 else None);o(lo,h,2,TT[i],giua=True);o(lo,h,3,i,giua=True,dam=True);o(lo,h,4,'Short' if i[0]=='S' else 'Phim dài')
+    o(lo,h,5,f"=INDEX('200 chủ đề'!$D$5:$D${n2},MATCH(C{h},'200 chủ đề'!$A$5:$A${n2},0))",mau='008000');o(lo,h,6,f"=INDEX('200 chủ đề'!$Y$5:$Y${n2},MATCH(C{h},'200 chủ đề'!$A$5:$A${n2},0))",giua=True,mau='008000')
+    if x:
+        o(lo,h,7,round(x['duration_seconds']/60,2),giua=True,so='0.0');o(lo,h,8,round(x['video_bytes']/1e6),giua=True,so='#,##0')
+        for c,y in ((9,x['srt']),(10,x['jpg']),(11,True)): o(lo,h,c,'CÓ' if y else 'THIẾU',giua=True)
+        o(lo,h,12,x['q']['dat_may'],giua=True);o(lo,h,13,x['title']);o(lo,h,14,x['q']['ngay'],giua=True)
+        for c in range(1,15): lo.cell(h,c).fill=PatternFill('solid',fgColor='D9EAD3')
+    h+=1
+lo.freeze_panes='F5';lo.auto_filter.ref=f'A4:N{h-1}'
 # ---- Kịch bản và tài sản cần bổ sung
 ra=subprocess.run([sys.executable,GOC+'/cong-cu/soat-kich-ban.py']+[v['id'] for v in gom.V],capture_output=True,text=True).stdout
 KB=re.findall(r'^([SL]\d+) (\d+)s kể (\d+) thoại (\d+) cảnh (\d+) \| thiếu: [^|\n]*(?:\| LỖI: (.*))?$',ra,re.M)

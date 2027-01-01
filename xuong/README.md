@@ -14,14 +14,18 @@ Khâu nào xong rồi thì bỏ qua, ngắt giữa chừng chạy lại là nố
 | Khâu | Lệnh | Ra |
 |---|---|---|
 | Dịch kịch bản thành bản dàn cảnh nháp | `python3 xuong/dich.py S006 --ra production/S006` | `kich.json` có dấu `nhap` |
-| Giọng thật và khẩu hình từng tiếng | `giong.py` | `ra/giong/*.wav`, `ra/giong.json` |
+| Đạo diễn: chỗ đứng, động tác, góc máy, đồ vật theo từng câu | `python3 xuong/dao_dien.py L01 [--chot]`, lời chỉ đạo ở `xuong/dao-dien/L01.txt` | `kich.json`; `--chot` bỏ dấu `nhap` sau khi đã xem thử hết phim |
+| Giọng thật và khẩu hình từng tiếng | `giong.py`; câu chưa đạt thì `giong.py <phim> --lam-lai 6` | `ra/giong/*.wav`, `ra/giong.json` |
+| Thu giọng cả lô trên máy GitHub | `may_chu.py giong <phim…>`, `may_chu.py lay-giong` | như trên |
 | Thời gian biểu bám theo tiếng nói, phụ đề rời | `lap.mjs` | `ra/phim.json`, `ra/phim.srt` |
 | Soát chuyển động trước khi quay | `soat.mjs` | `ra/soat.json` |
 | Trộn giọng, tiếng động, nhạc | `tron.py` | `ra/tieng.wav`, `ra/bus/`, `ra/am.json` |
 | Quay bằng CPU, nối tiếp được, chia máy được | `quay.mjs` (`--phan 0/4`) | `ra/khung/` |
 | Nhờ máy GitHub quay hộ | `may_chu.py gui`, `may_chu.py lay` | `ra/doan/` |
-| Ghép | `ghep.py` | MP4, không chèn phụ đề |
+| Ghép | `ghep.py` | MP4, không chèn phụ đề; phim dài khoảng 300 MB |
 | QA bản đã ghép | `qa.py` | `ra/qa.json` |
+| Ảnh bìa | `node xuong/bia.mjs L01`, cảnh bìa ở mục `[bìa]` | `L01.jpg` |
+| Đóng gói giao: SRT, JSON SEO, kịch bản cuối, báo cáo QA | `python3 xuong/giao.py production/L01`, lời SEO ở mục `[seo]` | `L01.srt`, `L01.json`, `L01-script.md`, `L01-qa.json` |
 | Đo chuyển động thật, tự kiểm máy đo | `do_dong.py --tu-kiem` | |
 | Đo cử động của cả kho tài sản | `do-tai-san.mjs` | `tai-san/do-chuyen-dong.json` |
 

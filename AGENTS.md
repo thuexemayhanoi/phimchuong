@@ -2,7 +2,8 @@
 
 > **Trạng thái 01/01/2027:** Matrix 720 đã bỏ, không sản xuất hay đăng ID VL-0001 đến VL-0720 (bản cũ nằm ở commit `adf5d0b`).
 > Hướng hiện tại: 150 Shorts và 50 phim dài về Làng Chưởng, truyện võ công hài hư cấu, làm theo cách của repo `bi-video`.
-> Chủ kênh đã duyệt kiểu nhân vật khối và yêu cầu dựng đủ tài sản. **Chưa có lệnh sản xuất hoặc đăng video.** Có lệnh mới làm.
+> Chủ kênh đã duyệt kiểu nhân vật khối và đủ tài sản.
+> **Lệnh sản xuất 23:00 ngày 01/01/2027:** làm hết 50 phim dài trước, từng lô 10 phim, lô đầu là L01–L10. Phim MP4 gửi chủ kênh trong chat; SRT, JPG, JSON SEO đưa lên repo. Chủ kênh tự tải phim lên YouTube. **Chưa có lệnh đăng**, không tự đăng. Xong mỗi lô thì đánh dấu việc đã làm trong Excel và giữ đúng thứ tự.
 
 ## 1. Phạm vi và nguồn công việc
 
@@ -10,7 +11,7 @@
 - Phim cờ không thuộc repo này. Clip cờ người 30 giây (`xuong/thu/co-nguoi-30s`) là phim thử engine, không tính vào 200 ID, không đăng lên Võ Lâm Luận Kiếm. Muốn đem sang kênh cờ thì phải thay lời và chữ mời đăng ký trước.
 - Các repo khác (`hoathinh`, `youtube-phimtruong`, `bi-video`) chỉ mượn cách làm, không sửa. Giữ kiểu nhân vật khối và 30 khung hình mỗi giây của Làng Chưởng.
 - Nguồn chủ đề và tài sản: `matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx`. ID Shorts là S001 đến S150, phim dài là L01 đến L50. Dữ liệu gốc ở `matrix/du-lieu/`.
-- Thứ tự làm ở trang "Thứ tự làm": 10 lô, mỗi lô 15 Shorts và 5 phim dài. Nối từ checkpoint mới nhất, không làm lại ID đã PASS.
+- Thứ tự làm ở trang "Thứ tự làm": 50 phim dài trước (5 lô, mỗi lô 10 phim), rồi 150 Shorts (10 lô, mỗi lô 15). Nối từ checkpoint mới nhất, không làm lại ID đã xong.
 - Kho tài sản ở `tai-san/`, danh mục `tai-san/danh-muc.json`, cách dùng ở `tai-san/README.md`. Chỉ dùng món có QA từ 7,5. Món mới phải chấm QA trước khi đưa vào repo.
 - Người kể mặc định bắt buộc là giọng MC của Bi cho cả Shorts và phim dài, theo mục 7.1.
 - Mỗi video phải giữ luật, leo thang, cú lật và câu chốt riêng trong Excel. Không thay tên nhân vật rồi dùng lại một truyện: YouTube không cho kiếm tiền với nội dung lặp khuôn.
@@ -156,7 +157,7 @@ Mọi Short và video dài của Võ Lâm Luận Kiếm phải có thiết kế 
 
 ## 8. Vận hành
 
-1. Chỉ bắt đầu sản xuất khi chủ kênh ra lệnh. Chỉ đăng khi chủ kênh ra lệnh đăng. Lệnh "đăng ngay từng ID" của Matrix 720 không áp dụng cho bộ này.
+1. Phim dài đã có lệnh sản xuất ngày 01/01/2027. Shorts chờ làm sau phim dài. Chỉ đăng khi chủ kênh ra lệnh đăng. Lệnh "đăng ngay từng ID" của Matrix 720 không áp dụng cho bộ này.
 2. Khi sản xuất: làm theo lô, mỗi ID đủ bộ sản phẩm ở mục 2, qua hết các cổng QA ở mục 3 đến 7.2. Ghi checkpoint sau từng ID.
 3. Trạng thái dùng: TODO, IN_PROGRESS, QA_PASS, PUBLISHED, MONITORING, BLOCKED, OWNER_REVIEW. Chỉ ghi PUBLISHED khi đã kiểm tra video công khai đúng kênh.
 4. Không ghi token hay thông tin đăng nhập vào repo, không tự phát sinh chi phí.

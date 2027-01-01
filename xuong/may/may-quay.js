@@ -1,0 +1,14 @@
+// Máy quay thật trong không gian: mỗi góc máy là các khóa vị trí, điểm nhìn, góc mở; đường đi cong mượt, bám người, rung có chủ đích, không chui đất.
+// Hai cách khai: tự đặt khoa:[{t,o:[x,y,z],n:[x,y,z],f}] hoặc gọi kiểu có sẵn {kieu:'trung',ai:['teo']}.
+import {V,VA,sin,cos,PI,max,min,hypot,atan2,kep,tron,em,EM,muotQua,nhieu,exp} from './nen.js';
+const D=PI/180;
+// khoảng cách để cả nhóm người lọt khung, tính cho cả khung dọc lẫn khung ngang
+export function vuaKhung(P,asp,f,le=1.15){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9,z=0;for(const p of P){x0=min(x0,p.x-p.r);x1=max(x1,p.x+p.r);y0=min(y0,p.y0);y1=max(y1,p.y1);z+=p.z/P.length;}const c=[(x0+x1)/2,(y0+y1)/2,z],tv=Math.tan(f*D/2),d=max((y1-y0)/2/tv,(x1-x0)/2/(tv*asp))*le;return{c,d,cao:y1-y0};}
+//            góc  ngửa  f   lề   phần thân   đổi góc, đổi cự ly từ đầu tới cuối
+export const KIEU={toan:[8,12,46,1.12,[0,1],6,-.10],trung:[-12,4,36,1.22,[.30,1.12],8,-.10],can:[14,1,32,1.22,[.50,1.10],-6,-.08],dacta:[6,0,26,1.12,[.60,1.04],4,-.10],hat:[-20,-14,44,1.15,[0,1.05],10,-.12],tren:[10,42,42,1.15,[0,1],12,-.08],vong:[-38,8,42,1.18,[0,1.02],76,0],day:[0,6,42,1.25,[.1,1.05],0,-.38],lui:[6,8,42,.95,[.3,1.05],0,.45],cau:[0,38,46,1.3,[0,1],0,-.22],lia:[0,6,42,1.2,[.1,1.05],0,0],quavai:[24,10,40,1.0,[.4,1.05],-4,-.06]};
+function theoKieu(s,t,t1,ctx,asp){const k=KIEU[s.kieu];if(!k)throw Error('kiểu máy lạ: '+s.kieu);const[g,ng,f,le,[a,b],dg,dd]=k,u=kep((t-s.t)/max(.2,t1-s.t)),w=EM.em(u)*.55+u*.45,tb=s.bam===false?s.t:t;const P=s.ai.map(i=>{let x=0,z=0,y=0,r,c;for(let j=0;j<5;j++){const q=ctx.than(i,max(s.t-.3,tb-j*.07));x+=q.x/5;z+=q.z/5;y+=q.y/5;r=q.r;c=q.cao;}return{x,z,y0:y*.6+c*a,y1:y*.6+c*b,r:r*(b-a>.8?1:.8)};});
+ const K=vuaKhung(P,asp,s.f||f,(s.le||1)*le),goc=((s.goc??g)+(s.quanh||0)+dg*(s.dao||1)*(w-.5))*D,ngua=((s.ngua??ng)-(s.kieu==='cau'?26*w:0))*D,d=K.d*(1+dd*w)*(s.xa||1),n=[K.c[0]+(s.lia||(s.kieu==='lia'?1.2:0))*(w-.5),K.c[1]+(s.nang||0),K.c[2]];return{o:[n[0]+sin(goc)*cos(ngua)*d,n[1]+sin(ngua)*d,n[2]+cos(goc)*cos(ngua)*d],n,f:s.f||f,ng:s.nghieng||0};}
+export function mayTai(s,t,t1,ctx,asp){let r;if(s.khoa){const K=s.khoa,g=k=>[...(typeof k.o==='string'?ctx.diem(k.o,k.t):k.o),...(typeof k.n==='string'?ctx.diem(k.n,k.t):k.n),k.f||44,k.nghieng||0],q=muotQua(K,t,g);r={o:q.slice(0,3),n:q.slice(3,6),f:q[6],ng:q[7]};if(s.bam){const a=ctx.diem(s.bam,t),b=ctx.diem(s.bam,K[0].t),m=s.bamK??1;for(let i=0;i<3;i++){r.o[i]+=(a[i]-b[i])*m*(s.bamO??1);r.n[i]+=(a[i]-b[i])*m;}}}else r=theoKieu(s,t,t1,ctx,asp);
+ const tay=s.tay??.010,xa=hypot(r.o[0]-r.n[0],r.o[1]-r.n[1],r.o[2]-r.n[2]);for(let i=0;i<3;i++){r.o[i]+=tay*min(2,xa*.35)*nhieu(t*.75,i+11);r.n[i]+=tay*min(1.6,xa*.28)*nhieu(t*1.05,i+21);}
+ for(const g of[...(s.rung||[]),...(ctx.rung||[])]){const q=t-g.t;if(q<0||q>(g.d||.6))continue;const k=(g.k||.05)*exp(-q*(g.tat||5));r.o[0]+=k*sin(q*71);r.o[1]+=k*cos(q*83);r.n[0]+=k*.6*sin(q*71);r.n[1]+=k*.7*cos(q*83);r.ng+=k*.25*sin(q*59);}
+ r.o[1]=max(.14,r.o[1]);return r;}

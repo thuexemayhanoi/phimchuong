@@ -77,14 +77,14 @@
   {
    "ten": "Nhạc, tiếng động, trộn",
    "trang_thai": "XONG",
-   "bang_chung": "Ba bus riêng, nhạc tự né lời. Clip: -14,0 LUFS, đỉnh -1,5 dBTP, lời hơn nhạc từ 12,8 dB. Máy nghe lại bản trộn cuối sai 9,2% chữ.",
+   "bang_chung": "Ba bus riêng, nhạc tự né lời. Clip: -14,0 LUFS, đỉnh -1,5 dBTP, lời hơn nhạc từ 12,8 dB. Máy nghe lại bản trộn cuối sai 9,2% chữ; nhờ bước này mà ba câu khó nghe đã được viết lại.",
    "con_thieu": "Chưa có người nghe chấm. 255 tiếng và nhạc của kho cũng chưa có người nghe."
   },
   {
    "ten": "Quay bằng CPU",
    "trang_thai": "XONG",
    "bang_chung": "Không card đồ họa, không API. Nối tiếp được, chia máy được (--phan), quay lại riêng một đoạn (--lai), Chrome chết thì tự mở lại.",
-   "con_thieu": "Chậm: đo thật 2,6 giây một khung 1080×1920 trên máy 2 nhân. Xem mục xung đột số 1."
+   "con_thieu": "Chậm: đo thật 2,5 giây một khung 1080×1920 trên máy 2 nhân. Xem mục xung đột số 1."
   },
   {
    "ten": "Ghép MP4, phụ đề rời",
@@ -126,7 +126,7 @@
  "xung_dot": [
   {
    "viec": "Khối lượng so với CPU",
-   "hien_tai": "Đo thật: 2,6 giây một khung ở 1080×1920. Một Short 168 giây là 5.040 khung, khoảng 3 giờ 40 phút trên máy 2 nhân. 150 Shorts khoảng 23 ngày chạy liên tục. 50 phim dài (10 phút trở lên, 18.000 khung) khoảng 27 ngày.",
+   "hien_tai": "Đo thật: 2,5 giây một khung ở 1080×1920 (900 khung hết 37 phút, máy 2 nhân). Một Short 168 giây là 5.040 khung, khoảng 3 giờ rưỡi. 150 Shorts khoảng 22 ngày chạy liên tục. 50 phim dài từ 10 phút, mỗi phim 18.000 khung, khoảng 26 ngày.",
    "v1": "\"CPU-first, không bắt buộc GPU\" cho cả 200 tập",
    "de_xuat": "Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác."
   },

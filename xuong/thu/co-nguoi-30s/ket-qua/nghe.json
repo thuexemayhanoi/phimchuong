@@ -1,0 +1,65 @@
+{
+ "sai_trung_binh": 0.092,
+ "cau": [
+  {
+   "id": "m1",
+   "chu": "Làng Chưởng đánh cờ, không ai dùng tay.",
+   "may_nghe": "Làm trưởng bánh cơ, không ai dùng tay",
+   "sai_chu": 0.2
+  },
+  {
+   "id": "m2",
+   "chu": "Râu Cong còn gấp đôi quân. Một nước nữa là Tèo thua.",
+   "may_nghe": "Râu cong gấp đôi quân, một nước nữa là tèo thua.",
+   "sai_chu": 0.08
+  },
+  {
+   "id": "r1",
+   "chu": "Ha ha! Nhóc con, nhận thua đi!",
+   "may_nghe": "Ha ha, nhóc con, dẫn thú đi",
+   "sai_chu": 0.24
+  },
+  {
+   "id": "t1",
+   "chu": "Con mời sư phụ ăn Xe!",
+   "may_nghe": "Con mời sư phụ ăn xe",
+   "sai_chu": 0.0
+  },
+  {
+   "id": "r2",
+   "chu": "Con Xe này, ta ăn!",
+   "may_nghe": "Còn xe này ta ăn",
+   "sai_chu": 0.08
+  },
+  {
+   "id": "m3",
+   "chu": "Tướng buộc phải ăn. Và thế là dính bẫy!",
+   "may_nghe": "Tướng buộc phải ăn, và thế là dính bẫy.",
+   "sai_chu": 0.0
+  },
+  {
+   "id": "t2",
+   "chu": "Pháo, ra sau lưng Mã!",
+   "may_nghe": "Pháo, ra sau lưng va",
+   "sai_chu": 0.13
+  },
+  {
+   "id": "m4",
+   "chu": "Con Mã chặn ngang, con Pháo bắn thẳng. Thế là chiếu hết!",
+   "may_nghe": "Con mả chặn ngang, con phào bản thằng, kể là chiều hết.",
+   "sai_chu": 0.19
+  },
+  {
+   "id": "r3",
+   "chu": "Ơ, ta còn chưa kịp nhai!",
+   "may_nghe": "Ơ, ta còn chưa kịp nhai",
+   "sai_chu": 0.0
+  },
+  {
+   "id": "m5",
+   "chu": "Đăng ký kênh Võ Lâm Luận Kiếm, mai sư phụ đòi gỡ!",
+   "may_nghe": "Đăng ký kênh võ lâm luận kiếm, mai sư phụ đòi gỡ.",
+   "sai_chu": 0.0
+  }
+ ]
+}

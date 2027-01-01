@@ -1,8 +1,8 @@
 {
  "mo_ta": "Checkpoint của kho phim Làng Chưởng. Do cong-cu/checkpoint.py ghi từ trạng thái thật.",
- "cap_nhat": "2027-01-01T19:17:20+07:00",
- "nhanh": "xuong-phim-v1",
- "commit_truoc": "b19dfb3cadf7fa831402cea7a4a91832388ca720",
+ "cap_nhat": "2027-01-01T19:57:32+07:00",
+ "nhanh": "clip-co-nguoi",
+ "commit_truoc": "15094952f5e175f25c34b592a24abc98ce2a3e3d",
  "moc_ban_giao": "b19dfb3cadf7fa831402cea7a4a91832388ca720",
  "da_xong": {
   "kich_ban": {
@@ -19,7 +19,7 @@
   "giong_mc": "MC Bi, đã khóa",
   "matrix": {
    "tep": "matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx",
-   "sha256": "af057e22d43ced7fc2abf4b904235018eee0a3ebfa438754fee0da5ecea0f1e2"
+   "sha256": "ee747d6c6cd29e1781cf6ce649a34b20b0fae2e6b3780fa368b356cf7aff44df"
   },
   "cu_dong_do_duoc": {
    "Nhân vật": {
@@ -64,7 +64,19 @@
   "MỘT PHẦN": 3,
   "CHƯA": 1
  },
- "phim": [],
+ "phim": [
+  {
+   "id": "THU-CO-TUONG-30S",
+   "thu_muc": "xuong/thu/co-nguoi-30s",
+   "loai": "phim thử",
+   "tep": "THU-CO-TUONG-30S.mp4",
+   "sha256": "709bddb1320f8024a83bf29a9ff1395b7495895d3d78e1d0c9a6b9faf0643168",
+   "byte": 34210612,
+   "may_do": "27/27",
+   "nguoi_xem": "CHỜ CHỦ KÊNH XEM",
+   "dang": "CHƯA ĐĂNG"
+  }
+ ],
  "san_xuat_200_tap": {
   "TODO": 200,
   "ghi_chu": "Chưa có lệnh sản xuất. 200 tập vẫn TODO."

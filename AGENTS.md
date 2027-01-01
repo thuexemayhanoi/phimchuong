@@ -6,7 +6,9 @@
 
 ## 1. Phạm vi và nguồn công việc
 
-- Repository: `thuexemayhanoi/phimchuong`. Kênh: **Võ Lâm Luận Kiếm**.
+- Repository: `thuexemayhanoi/phimchuong`. Kênh: **Võ Lâm Luận Kiếm**. Chủ kênh chốt ngày 01/01/2027: repo này chỉ làm cho kênh đó.
+- Phim cờ không thuộc repo này. Clip cờ người 30 giây (`xuong/thu/co-nguoi-30s`) là phim thử engine, không tính vào 200 ID, không đăng lên Võ Lâm Luận Kiếm. Muốn đem sang kênh cờ thì phải thay lời và chữ mời đăng ký trước.
+- Các repo khác (`hoathinh`, `youtube-phimtruong`, `bi-video`) chỉ mượn cách làm, không sửa. Giữ kiểu nhân vật khối và 30 khung hình mỗi giây của Làng Chưởng.
 - Nguồn chủ đề và tài sản: `matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx`. ID Shorts là S001 đến S150, phim dài là L01 đến L50. Dữ liệu gốc ở `matrix/du-lieu/`.
 - Thứ tự làm ở trang "Thứ tự làm": 10 lô, mỗi lô 15 Shorts và 5 phim dài. Nối từ checkpoint mới nhất, không làm lại ID đã PASS.
 - Kho tài sản ở `tai-san/`, danh mục `tai-san/danh-muc.json`, cách dùng ở `tai-san/README.md`. Chỉ dùng món có QA từ 7,5. Món mới phải chấm QA trước khi đưa vào repo.
@@ -106,8 +108,8 @@ JSON phải parse được bằng trình đọc JSON chuẩn, UTF-8, không có 
 
 - Kiểm tra MP4 bằng ffprobe: giải mã được, đúng tỷ lệ, khung hình, thời lượng, có video và audio.
 - Âm thanh giọng đọc rõ, không mất câu, không clipping; mục tiêu -14 LUFS và true peak tối đa -1 dBTP. Nhạc/SFX không lấn giọng.
-- Kiểm tra khung hình đen, đứng hình bất thường, lỗi cắt chữ, lỗi hình ảnh, nội dung lặp, giọng đọc và CTA. Minh họa tĩnh có chủ ý kèm nhịp dựng phù hợp không phải lỗi đứng hình.
-- Truyện dễ hiểu, buồn cười và đúng luật của chủ đề là ưu tiên. Mục tiêu kịch bản 9/10, chất lượng tổng thể ít nhất 7,5/10. Điểm phải dựa trên bằng chứng xem/nghe và tiêu chí đã công bố, không tự bịa.
+- Kiểm tra khung hình đen, đứng hình bất thường, lỗi cắt chữ, lỗi hình ảnh, nội dung lặp, giọng đọc và CTA. **Cấm** video một ảnh, ảnh tĩnh phóng hay lia giả chuyển động, đồ giữ chỗ. Phim phải qua `xuong/do_dong.py`; không qua thì FAILED, không được giao.
+- Truyện dễ hiểu, buồn cười và đúng luật của chủ đề là ưu tiên. Mục tiêu kịch bản 9/10, chất lượng tổng thể ít nhất 7,5/10. Điểm phải dựa trên bằng chứng xem/nghe và tiêu chí đã công bố, không tự bịa. Điểm chính thức của từng tập chỉ lấy từ chủ kênh hoặc người được chủ kênh giao xem, nghe. Máy và AI chỉ ghi số đo được; điểm cũ của kho tài sản do AI chấm, giữ lại để tham khảo và phải ghi rõ ai chấm.
 - Báo cáo QA riêng cho MP4, SRT, JPG, JSON, CTA, nội dung, quyền sử dụng và trùng lặp; ghi rõ check nào tự động, check nào cần đánh giá trực tiếp.
 - Gate bắt buộc: **chỉ PASS khi đủ MP4 + SRT + JPG + JSON, CTA đăng ký kênh đầy đủ, gate TTS MC Bi mục 7.1 và gate nhạc/SFX mục 7.2 đạt PASS, cùng từng mục QA bắt buộc**. Nếu thiếu tệp, giả dữ liệu, sai phụ đề, thumbnail hỏng, SEO thiếu hoặc CTA thiếu, đặt HOLD/FAILED, sửa rồi chạy QA lại.
 - Không đếm video chỉ có tên, prompt, JSON rỗng, thumbnail placeholder hoặc MP4 chưa render.
@@ -158,6 +160,7 @@ Mọi Short và video dài của Võ Lâm Luận Kiếm phải có thiết kế 
 2. Khi sản xuất: làm theo lô, mỗi ID đủ bộ sản phẩm ở mục 2, qua hết các cổng QA ở mục 3 đến 7.2. Ghi checkpoint sau từng ID.
 3. Trạng thái dùng: TODO, IN_PROGRESS, QA_PASS, PUBLISHED, MONITORING, BLOCKED, OWNER_REVIEW. Chỉ ghi PUBLISHED khi đã kiểm tra video công khai đúng kênh.
 4. Không ghi token hay thông tin đăng nhập vào repo, không tự phát sinh chi phí.
+5. Quay bằng CPU, không cần card đồ họa, không API trả phí. Cách quay mặc định và số đo nằm ở `xuong/README.md`. Cần nhanh hơn thì chia cho vài máy GitHub bằng `xuong/may_chu.py`: mỗi lần một phim, tối đa 8 máy, không chạy liên tục suốt ngày. GitHub chỉ cho dùng máy vào việc của dự án phần mềm trong repo và cấm gây tải quá mức, nên bị nhắc là dừng, quay trên máy riêng.
 
 5. Xưởng phim ở `xuong/`, cách dùng ở `xuong/README.md`. Vào việc thì đọc `CHECKPOINT.json` trước; xong một lô thì chạy `sh cong-cu/chot-lo.sh` rồi mới commit.
 6. Bản dàn cảnh do máy dịch còn dấu `"nhap": true` thì không quay bản đầy đủ.

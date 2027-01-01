@@ -1,0 +1,68 @@
+# Quay một phim bằng nhiều máy GitHub cùng lúc. Chỉ chạy khi có người đẩy nhánh quay/<mã phim> bằng xuong/may_chu.py; không hẹn giờ, không tự đăng.
+# Máy chuẩn cho repo công khai: miễn phí. Giữ số máy nhỏ, mỗi lần một phim (xem xuong/README.md, mục "Quay bằng nhiều máy").
+name: Quay phim
+on:
+  push:
+    branches: ['quay/**']
+permissions:
+  contents: read
+concurrency:
+  group: quay-phim
+  cancel-in-progress: false
+jobs:
+  chia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      may: ${{ steps.c.outputs.may }}
+      so: ${{ steps.c.outputs.so }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: xuong/may-chu }
+      - id: c
+        run: |
+          so=$(jq -r '.may' xuong/may-chu/yeu-cau.json)
+          case "$so" in ''|*[!0-9]*) echo "số máy không hợp lệ"; exit 1;; esac
+          [ "$so" -ge 1 ] && [ "$so" -le 8 ] || { echo "chỉ cho 1 tới 8 máy"; exit 1; }
+          echo "so=$so" >> "$GITHUB_OUTPUT"
+          echo "may=$(jq -nc --argjson n "$so" '[range($n)]')" >> "$GITHUB_OUTPUT"
+  quay:
+    needs: chia
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        i: ${{ fromJSON(needs.chia.outputs.may) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            xuong
+            tai-san/kho
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cài
+        run: |
+          (cd tai-san/kho && npm ci --no-audit --no-fund)
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw" && npm init -y >/dev/null && npm i playwright-core@1 --no-audit --no-fund
+          # Chrome trên máy GitHub vẽ bằng SwiftShader, chậm; trỏ nó sang lavapipe của Mesa
+          sudo apt-get update -qq && sudo apt-get install -y -qq mesa-vulkan-drivers ffmpeg >/dev/null
+          C=$(dirname "$(readlink -f /usr/bin/google-chrome)"); L=$(ls /usr/lib/x86_64-linux-gnu/libvulkan_lvp.so)
+          jq -n --arg l "$L" '{file_format_version:"1.0.0",ICD:{library_path:$l,api_version:"1.3.0"}}' | sudo tee "$C/vk_swiftshader_icd.json"
+          google-chrome --version; nproc; free -g | head -2; ffmpeg -version | head -1
+      - name: Quay
+        env:
+          I: ${{ matrix.i }}
+          SO: ${{ needs.chia.outputs.so }}
+        run: |
+          export PLAYWRIGHT="$RUNNER_TEMP/pw/node_modules/playwright-core/index.mjs"
+          node xuong/quay.mjs xuong/may-chu/phim.json khung --phan "$I/$SO"
+          python3 xuong/ghep.py --doan xuong/may-chu/phim.json khung "doan-$(printf %02d "$I").mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doan-${{ matrix.i }}
+          path: doan-*.mp4
+          retention-days: 3
+          compression-level: 0
+          if-no-files-found: error

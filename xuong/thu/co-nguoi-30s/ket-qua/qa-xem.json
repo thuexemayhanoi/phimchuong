@@ -1,11 +1,12 @@
 {
  "id": "THU-CO-TUONG-30S",
  "trang_thai": "CHỜ CHỦ KÊNH XEM",
- "ai_da_xem": "Claude xem 60 khung cách đều nửa giây của bản MP4 cuối, xem kỹ các khung ở 12 nhát cắt, đoạn mở đầu, đoạn ăn Xe, đoạn chiếu hết. Không nghe được bằng tai; phần tiếng chỉ dựa vào số đo và máy nghe lại.",
+ "ai_da_xem": "Claude xem 60 khung cách đều nửa giây của bản MP4 cuối (bản quay nhanh), và so từng mảng phóng to với bản cũ ở 8 thời điểm. Không nghe được bằng tai; phần tiếng chỉ dựa vào số đo và máy nghe lại.",
  "thay_tot": [
   "Mở đầu có quân cờ bay thẳng vào ống kính.",
   "Góc nhìn từ trên giải thích được vì sao chiếu hết.",
-  "12 nhát cắt sạch, không chồng hình."
+  "12 nhát cắt sạch, không chồng hình.",
+  "Bản quay nhanh giống bản cũ về màu, ánh sáng, bóng; mất lớp hạt lưới trên da mặt ở chỗ bóng đổ."
  ],
  "con_gon": [
   "Ria che miệng Râu Cong, nhép miệng chủ yếu thấy qua đầu và ria rung.",

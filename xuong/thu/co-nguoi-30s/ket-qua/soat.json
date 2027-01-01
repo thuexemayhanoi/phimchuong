@@ -7,7 +7,7 @@
    "t": 0,
    "dai": 2.73,
    "may_moi_giay": 0.493,
-   "khop_moi_giay": 1.362,
+   "khop_moi_giay": 1.369,
    "vat_moi_giay": 1.92,
    "mieng": 0
   },
@@ -15,7 +15,7 @@
    "t": 2.73,
    "dai": 2.77,
    "may_moi_giay": 1.234,
-   "khop_moi_giay": 1.437,
+   "khop_moi_giay": 1.441,
    "vat_moi_giay": 0,
    "mieng": 0
   },
@@ -23,7 +23,7 @@
    "t": 5.5,
    "dai": 2.57,
    "may_moi_giay": 0.294,
-   "khop_moi_giay": 1.316,
+   "khop_moi_giay": 1.319,
    "vat_moi_giay": 0,
    "mieng": 5.8
   },
@@ -31,7 +31,7 @@
    "t": 8.07,
    "dai": 1.93,
    "may_moi_giay": 0.276,
-   "khop_moi_giay": 1.911,
+   "khop_moi_giay": 1.917,
    "vat_moi_giay": 0.059,
    "mieng": 3.94
   },
@@ -39,7 +39,7 @@
    "t": 10,
    "dai": 1.3,
    "may_moi_giay": 0.546,
-   "khop_moi_giay": 1.64,
+   "khop_moi_giay": 1.652,
    "vat_moi_giay": 0.873,
    "mieng": 0
   },
@@ -47,7 +47,7 @@
    "t": 11.3,
    "dai": 1.83,
    "may_moi_giay": 0.384,
-   "khop_moi_giay": 1.11,
+   "khop_moi_giay": 1.112,
    "vat_moi_giay": 0.146,
    "mieng": 5.35
   },
@@ -55,7 +55,7 @@
    "t": 13.13,
    "dai": 2.53,
    "may_moi_giay": 1.364,
-   "khop_moi_giay": 0.979,
+   "khop_moi_giay": 0.985,
    "vat_moi_giay": 2.269,
    "mieng": 0
   },
@@ -63,7 +63,7 @@
    "t": 15.67,
    "dai": 2.43,
    "may_moi_giay": 0.311,
-   "khop_moi_giay": 1.764,
+   "khop_moi_giay": 1.765,
    "vat_moi_giay": 0,
    "mieng": 5.73
   },
@@ -71,7 +71,7 @@
    "t": 18.1,
    "dai": 0.7,
    "may_moi_giay": 4.584,
-   "khop_moi_giay": 1.188,
+   "khop_moi_giay": 1.19,
    "vat_moi_giay": 3.511,
    "mieng": 0
   },
@@ -79,7 +79,7 @@
    "t": 18.8,
    "dai": 2.13,
    "may_moi_giay": 0.377,
-   "khop_moi_giay": 2.31,
+   "khop_moi_giay": 2.294,
    "vat_moi_giay": 0.468,
    "mieng": 0
   },
@@ -87,7 +87,7 @@
    "t": 20.93,
    "dai": 2.37,
    "may_moi_giay": 1.179,
-   "khop_moi_giay": 4.093,
+   "khop_moi_giay": 4.099,
    "vat_moi_giay": 4.377,
    "mieng": 0
   },
@@ -95,7 +95,7 @@
    "t": 23.3,
    "dai": 2.97,
    "may_moi_giay": 0.351,
-   "khop_moi_giay": 1.266,
+   "khop_moi_giay": 1.272,
    "vat_moi_giay": 2.269,
    "mieng": 6.72
   },
@@ -103,7 +103,7 @@
    "t": 26.27,
    "dai": 3.73,
    "may_moi_giay": 0.218,
-   "khop_moi_giay": 1.273,
+   "khop_moi_giay": 1.294,
    "vat_moi_giay": 0,
    "mieng": 0
   }

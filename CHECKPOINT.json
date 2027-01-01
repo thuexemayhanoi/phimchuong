@@ -1,8 +1,8 @@
 {
  "mo_ta": "Checkpoint của kho phim Làng Chưởng. Do cong-cu/checkpoint.py ghi từ trạng thái thật.",
- "cap_nhat": "2027-01-01T19:57:32+07:00",
- "nhanh": "clip-co-nguoi",
- "commit_truoc": "15094952f5e175f25c34b592a24abc98ce2a3e3d",
+ "cap_nhat": "2027-01-01T22:36:19+07:00",
+ "nhanh": "quay-nhanh",
+ "commit_truoc": "77cf0165cf47e90249eb481cf057cfbaaba09b09",
  "moc_ban_giao": "b19dfb3cadf7fa831402cea7a4a91832388ca720",
  "da_xong": {
   "kich_ban": {
@@ -19,7 +19,7 @@
   "giong_mc": "MC Bi, đã khóa",
   "matrix": {
    "tep": "matrix/Lang-Chuong-200-chu-de-va-tai-san.xlsx",
-   "sha256": "ee747d6c6cd29e1781cf6ce649a34b20b0fae2e6b3780fa368b356cf7aff44df"
+   "sha256": "2c59461294b240d05fb487ece5e65114c6f6711fd2d9d67b2e27c3f29130471d"
   },
   "cu_dong_do_duoc": {
    "Nhân vật": {
@@ -70,8 +70,8 @@
    "thu_muc": "xuong/thu/co-nguoi-30s",
    "loai": "phim thử",
    "tep": "THU-CO-TUONG-30S.mp4",
-   "sha256": "709bddb1320f8024a83bf29a9ff1395b7495895d3d78e1d0c9a6b9faf0643168",
-   "byte": 34210612,
+   "sha256": "c971dfc8f1a2f14ab897a1a67bd5308e0f0fa2cafd38a3c98bd0adbb178a8b55",
+   "byte": 37553507,
    "may_do": "27/27",
    "nguoi_xem": "CHỜ CHỦ KÊNH XEM",
    "dang": "CHƯA ĐĂNG"
@@ -81,42 +81,44 @@
   "TODO": 200,
   "ghi_chu": "Chưa có lệnh sản xuất. 200 tập vẫn TODO."
  },
- "cho_chu_kenh_quyet": [
-  {
-   "so": 1,
-   "viec": "Khối lượng so với CPU",
-   "de_xuat": "Giữ chất lượng này cho Shorts và chia nhiều máy bằng --phan. Phim dài quay 1280×720 rồi phóng lên, hoặc chủ kênh chọn mức khác."
-  },
-  {
-   "so": 2,
-   "viec": "Minh họa tĩnh",
-   "de_xuat": "Theo V1: bỏ câu cho phép ảnh tĩnh trong AGENTS.md."
-  },
-  {
-   "so": 3,
-   "viec": "Điểm QA của kho",
-   "de_xuat": "Giữ điểm cũ nhưng ghi rõ ai chấm (đã làm ở trang Nghiệm thu). Điểm chính thức của từng tập chỉ lấy từ chủ kênh xem, nghe."
-  },
-  {
-   "so": 4,
-   "viec": "Clip cờ tướng nằm ngoài Matrix",
-   "de_xuat": "Coi là phim thử engine, không tính vào 200 tập. Muốn làm tiếp cờ người thì mở mã riêng, ví dụ C01."
-  },
-  {
-   "so": 5,
-   "viec": "Kênh đăng clip cờ tướng",
-   "de_xuat": "Đăng ở Võ Lâm Luận Kiếm. Muốn đăng kênh cờ thì chỉ cần thay câu CTA và quay lại 4 giây cuối."
-  },
-  {
-   "so": 6,
-   "viec": "Chuẩn của kho mượn",
-   "de_xuat": "Chỉ mượn cách làm, giữ kiểu hình và 30 fps của Làng Chưởng."
-  }
- ],
+ "chu_kenh_da_quyet": {
+  "ngay": "2027-01-01",
+  "muc": [
+   {
+    "so": 1,
+    "viec": "Khối lượng so với CPU",
+    "ket_qua": "ĐÃ SỬA. Quay nhanh hơn 3,5 lần (0,71 giây một khung, 30 giây phim hết 10 phút 41 giây trên máy 2 nhân), hình gần bản chuẩn 15 mẫu hơn bản cũ. Chia được cho nhiều máy bằng xuong/may_chu.py. Không cần hạ phim dài xuống 720p."
+   },
+   {
+    "so": 2,
+    "viec": "Minh họa tĩnh",
+    "ket_qua": "ĐÃ SỬA. AGENTS.md mục 7 cấm ảnh tĩnh giả chuyển động; phim không qua do_dong.py là FAILED."
+   },
+   {
+    "so": 3,
+    "viec": "Điểm QA của kho",
+    "ket_qua": "ĐÃ SỬA. AGENTS.md mục 7: điểm chính thức chỉ lấy từ chủ kênh hoặc người được giao; điểm AI cũ giữ để tham khảo, ghi rõ ai chấm."
+   },
+   {
+    "so": 4,
+    "viec": "Clip cờ tướng nằm ngoài Matrix",
+    "ket_qua": "ĐÃ SỬA. Clip cờ là phim thử engine, không tính vào 200 ID. Repo này chỉ làm cho Võ Lâm Luận Kiếm nên không mở mã cờ."
+   },
+   {
+    "so": 5,
+    "viec": "Kênh đăng clip cờ tướng",
+    "ket_qua": "ĐÃ SỬA. Không đăng clip cờ lên Võ Lâm Luận Kiếm. Đem sang kênh cờ thì phải thay lời và chữ mời đăng ký."
+   },
+   {
+    "so": 6,
+    "viec": "Chuẩn của kho mượn",
+    "ket_qua": "ĐÃ SỬA. AGENTS.md mục 1: chỉ mượn cách làm, giữ nhân vật khối và 30 khung hình mỗi giây."
+   }
+  ]
+ },
  "viec_ke_tiep": [
   "Chủ kênh gửi bản gốc ULTRA STUDIO V1 (nếu có) để đối chiếu lại 20 hạng mục.",
   "Chủ kênh xem clip cờ người, chấm vào qa-xem.json hoặc nhắn điểm.",
-  "Chủ kênh quyết 6 chỗ xung đột.",
   "Khi có lệnh sản xuất: làm trọn S002 trước làm mẫu, rồi mới tới lô 1.",
   "Làm công cụ ảnh bìa và JSON SEO trước khi giao tập đầu tiên.",
   "Làm lại HU082, HU199; nghe chấm 255 tiếng và nhạc."

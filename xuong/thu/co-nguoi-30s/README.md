@@ -1,6 +1,6 @@
 # Phim thử: cờ người sân đình, 30 giây
 
-Chủ kênh đặt ngày 01/01/2027 để thử xưởng phim. Không thuộc 200 tập, chưa đăng.
+Chủ kênh đặt ngày 01/01/2027 để thử xưởng phim. Không thuộc 200 tập, chưa đăng. Phim cờ không đăng ở Võ Lâm Luận Kiếm; đem sang kênh cờ thì phải thay lời và chữ mời đăng ký ở 4 giây cuối.
 
 | Tệp | Là gì |
 |---|---|
@@ -10,7 +10,7 @@ Chủ kênh đặt ngày 01/01/2027 để thử xưởng phim. Không thuộc 20
 | `ket-qua/qa-xem.json` | Nhận xét khi xem, chỗ chủ kênh chấm |
 | `ket-qua/the-co.json` | Thế cờ và từng nước đã kiểm luật |
 
-Làm lại: `sh xuong/lam.sh xuong/thu/co-nguoi-30s`, khoảng 40 phút quay trên máy 2 nhân.
+Làm lại: `sh xuong/lam.sh xuong/thu/co-nguoi-30s`, khoảng 11 phút quay trên máy 2 nhân.
 
 ## Ván cờ
 

@@ -48,7 +48,7 @@ do Biển cấm võ -3.5,.5 *1.0 #bien | +Bàn học tre -1.9,1.5 *.7 | +Ấn ng
 [4]
 vai Chú Cày -.9,.9 | Anh Mạ 2.2,.6 | Tèo -2.9,-.2 | -Đám dân làng
 do Cái bừa -3.9,.6 | Bó lúa .3,1.5 *.9
-"^" máy rộng -1.0,3.0,10.5 ; kho Nắng gắt @1.5,1.4,-3.5 *1.6 ~5
+"^" máy rộng -1.0,3.0,10.5 ; kho Nắng gắt @1.5,1.4,-3.5 *1.6 ~5 ; Tèo:vẫy~.8 ; Anh Mạ:vẫy~.8
 "Mọi năm Chú Cày" máy trung Chú Cày goc=10 ; Chú Cày:múa kiếm ; Chú Cày:mặt gan ; kho Lá chém gió @.5,.6,.4 *1.3 ~2.4
 "lúa ngả xuống" gió @.8,.6,.2 *2.0 ; Chú Cày:cười to
 "Năm nay chú cầm" Chú Cày:cúi ; Chú Cày:mặt ngu ; máy toan Chú Cày goc=-10

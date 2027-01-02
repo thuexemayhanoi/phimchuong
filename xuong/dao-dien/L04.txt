@@ -313,7 +313,7 @@ bối cảnh Làng đêm | đêm mưa
 vai Tèo mắt thâm quầng -1.2,1.0 | Râu Cong 1.0,.8 | +Hắc Y Nhân 2.9,-.4
 do Sổ nhờ việc Tèo.tayP *1.0 #so | Đèn lồng -2.0,1.4 | +Nón lá Hắc Y Nhân.dau *1.1
 "^" Râu Cong:ẩn ; Hắc Y Nhân:ẩn ; mưa @0,0,.6 ~40 ; máy trung Tèo goc=10 ; Tèo:cầm đồ
-"Trang mười chín" máy can Tèo,#so goc=14 ; Tèo:mặt ngo
+"Trang mười chín" máy can Tèo,#so goc=14 ; Tèo:mặt ngo ; Tèo:giật mình~.9
 "Có một ông khách" Hắc Y Nhân:hiện ; Hắc Y Nhân:cúi ; máy trung Hắc Y Nhân goc=-10 ; kho Hồi tưởng màu cũ @2.6,1.5,-1.4 *1.2 ~6
 "Bận quá Tèo" máy toan Tèo,Hắc Y Nhân goc=4
 "Tèo dạy luôn" Hắc Y Nhân:tấn ; máy can Hắc Y Nhân goc=-14

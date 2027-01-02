@@ -1,0 +1,102 @@
+{
+  "id": "L02",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "Cấm võ 7 ngày để đón quan huyện, tới ngày thứ sáu thì cả làng nổ | Hoạt hình hài",
+  "description": "Quan huyện sắp về xét danh hiệu làng văn hóa, mà làng văn hóa thì không được đánh nhau bằng võ. Minh chủ đóng ấn cái rầm: cấm võ bảy ngày. Chú Cày phải cầm liềm, Bác Gạo vác một bao cũng ngồi thở, Ông Đô Vật nằm ngứa tay vật nhau với cái gối, còn con Gà nín gáy tới mức phồng to bằng cái nhà. Đúng lúc đó Cướp Râu Xanh nghe tin.\n\nAi cũng nhịn, chỉ có Cu Hỏi để ý một chuyện lạ: vì sao hai tay quan lúc nào cũng giấu trong áo?\n\nNội dung theo chương:\n0:00 Tin từ phủ huyện\n1:04 Ngày thứ nhất: làm gì cũng chậm\n2:02 Ngày thứ ba: ngứa\n3:00 Ngày thứ tư: lúa và cướp\n4:38 Ngày thứ sáu: nổ\n6:11 Trên ngọn tre\n7:57 Gãi\n9:38 Cái biển mới\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "hoạt hình hài",
+  "keywords": [
+    "hoạt hình hài",
+    "phim hoạt hình hài",
+    "hoạt hình võ thuật hài",
+    "quan huyện",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "truyện cười dân gian kiểu mới",
+    "phim hoạt hình 3d việt nam",
+    "con gà nội công",
+    "cướp râu xanh",
+    "kiếm hiệp hài",
+    "chuyện làng quê"
+  ],
+  "tags": [
+    "hoạt hình hài",
+    "phim hoạt hình hài",
+    "hoạt hình võ thuật hài",
+    "quan huyện",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "truyện cười dân gian kiểu mới",
+    "phim hoạt hình 3d việt nam",
+    "con gà nội công",
+    "cướp râu xanh",
+    "kiếm hiệp hài",
+    "chuyện làng quê"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Tin từ phủ huyện"
+    },
+    {
+      "time": "1:04",
+      "seconds": 64.7,
+      "title": "Ngày thứ nhất: làm gì cũng chậm"
+    },
+    {
+      "time": "2:02",
+      "seconds": 122.3,
+      "title": "Ngày thứ ba: ngứa"
+    },
+    {
+      "time": "3:00",
+      "seconds": 180.2,
+      "title": "Ngày thứ tư: lúa và cướp"
+    },
+    {
+      "time": "4:38",
+      "seconds": 278.2,
+      "title": "Ngày thứ sáu: nổ"
+    },
+    {
+      "time": "6:11",
+      "seconds": 371.9,
+      "title": "Trên ngọn tre"
+    },
+    {
+      "time": "7:57",
+      "seconds": 477.6,
+      "title": "Gãi"
+    },
+    {
+      "time": "9:38",
+      "seconds": 578.9,
+      "title": "Cái biển mới"
+    }
+  ],
+  "duration_seconds": 642.03,
+  "scheduled_day": 2,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L02.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L02.mp4",
+  "video_bytes": 343053958,
+  "video_sha256": "d70d1e5939cad87eae3ebdee678ea31f258693f510b70f618f38cfe249b9bfa5",
+  "subtitle_file": "L02.srt",
+  "thumbnail_file": "L02.jpg",
+  "qa_status": "OWNER_REVIEW"
+}

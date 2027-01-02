@@ -1,0 +1,97 @@
+{
+  "id": "L04",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "Tèo học được chiêu thứ hai: đánh đâu trúng đó mà mất bạn | Hoạt hình hài Làng Chưởng",
+  "description": "Mười năm nay Tèo chỉ có một chiêu, mà nhắm cái cọc thì trúng Bác Gạo. Một hôm thầy Râu Cong đưa cho quyển bí kíp: chiêu thứ hai, đánh đâu trúng đó. Tèo thành người hùng, có áo choàng đỏ, có cúp nắp nồi, và có cả một hàng người đứng chờ nhờ vả từ sáng tới khuya.\n\nRồi Tèo nhận ra chẳng còn ai cười với mình nữa. Khi con đập làng bên sắp bị phá, chỉ có một chiêu cứu được: cái chiêu mà chính người đánh cũng không biết nó bay đi đâu.\n\nNội dung theo chương:\n0:00 Một chiêu\n0:49 Chiêu thứ hai\n1:45 Người hùng\n3:53 Trúng hết\n5:46 Cái đơn thuê\n6:43 Trả lại\n9:00 Một chiêu thôi\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "phim hoạt hình hài",
+  "keywords": [
+    "phim hoạt hình hài",
+    "hoạt hình hài việt nam",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "tèo một chiêu",
+    "chưởng lệch tâm",
+    "kiếm hiệp hài",
+    "bí kíp võ công",
+    "truyện cười",
+    "phim hoạt hình 3d",
+    "tình bạn",
+    "hoạt hình cho cả nhà"
+  ],
+  "tags": [
+    "phim hoạt hình hài",
+    "hoạt hình hài việt nam",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "tèo một chiêu",
+    "chưởng lệch tâm",
+    "kiếm hiệp hài",
+    "bí kíp võ công",
+    "truyện cười",
+    "phim hoạt hình 3d",
+    "tình bạn",
+    "hoạt hình cho cả nhà"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Một chiêu"
+    },
+    {
+      "time": "0:49",
+      "seconds": 49.1,
+      "title": "Chiêu thứ hai"
+    },
+    {
+      "time": "1:45",
+      "seconds": 105.1,
+      "title": "Người hùng"
+    },
+    {
+      "time": "3:53",
+      "seconds": 233.1,
+      "title": "Trúng hết"
+    },
+    {
+      "time": "5:46",
+      "seconds": 346.7,
+      "title": "Cái đơn thuê"
+    },
+    {
+      "time": "6:43",
+      "seconds": 403.2,
+      "title": "Trả lại"
+    },
+    {
+      "time": "9:00",
+      "seconds": 540.1,
+      "title": "Một chiêu thôi"
+    }
+  ],
+  "duration_seconds": 603,
+  "scheduled_day": 4,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L04.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L04.mp4",
+  "video_bytes": 314851632,
+  "video_sha256": "64ce9a0f0bd3add924ff3ff9fd1b613fee509777f5afe85cd719321f4ed64fb0",
+  "subtitle_file": "L04.srt",
+  "thumbnail_file": "L04.jpg",
+  "qa_status": "OWNER_REVIEW"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "L07",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "14 phái tranh cử Minh chủ, con mèo đắc cử | Phim hoạt hình hài Làng Chưởng",
+  "description": "Hết nhiệm kỳ Minh chủ, mười bốn phái trong Làng Chưởng cùng ra tranh cử. Người hứa mỗi nhà một con trâu, người hứa bỏ luôn mùa đông, người thì đổi một phiếu lấy một gói xôi. Hứa xong tới nói xấu, nói xấu xong tới đánh nhau, đánh tới sập nửa mái đình ba trăm tuổi.\n\nTrong lúc đó có một con mèo mướp giẫm chân vào hộp mực rồi đi ngang tờ danh sách. Nó không hứa gì cả. Vậy mà tới ngày kiểm phiếu, cả làng phải quay lại nhìn nó.\n\nNội dung theo chương:\n0:00 Hết nhiệm kỳ\n1:04 Mùa hứa\n2:08 Nói xấu\n3:28 Mua phiếu\n4:42 Đánh nhau giành phiếu\n5:35 Ngày bỏ phiếu\n6:56 Minh chủ Mướp\n8:45 Hết nhiệm kỳ của mèo\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "phim hoạt hình hài",
+  "keywords": [
+    "phim hoạt hình hài",
+    "hoạt hình hài việt nam",
+    "mèo làm minh chủ",
+    "tranh cử minh chủ",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "mèo mướp",
+    "kiếm hiệp hài",
+    "truyện cười",
+    "chuyện làng quê vui",
+    "phim hoạt hình 3d",
+    "hoạt hình cho cả nhà"
+  ],
+  "tags": [
+    "phim hoạt hình hài",
+    "hoạt hình hài việt nam",
+    "mèo làm minh chủ",
+    "tranh cử minh chủ",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "mèo mướp",
+    "kiếm hiệp hài",
+    "truyện cười",
+    "chuyện làng quê vui",
+    "phim hoạt hình 3d",
+    "hoạt hình cho cả nhà"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Hết nhiệm kỳ"
+    },
+    {
+      "time": "1:04",
+      "seconds": 64.3,
+      "title": "Mùa hứa"
+    },
+    {
+      "time": "2:08",
+      "seconds": 128.4,
+      "title": "Nói xấu"
+    },
+    {
+      "time": "3:28",
+      "seconds": 208.1,
+      "title": "Mua phiếu"
+    },
+    {
+      "time": "4:42",
+      "seconds": 282.9,
+      "title": "Đánh nhau giành phiếu"
+    },
+    {
+      "time": "5:35",
+      "seconds": 335.2,
+      "title": "Ngày bỏ phiếu"
+    },
+    {
+      "time": "6:56",
+      "seconds": 416.4,
+      "title": "Minh chủ Mướp"
+    },
+    {
+      "time": "8:45",
+      "seconds": 525.3,
+      "title": "Hết nhiệm kỳ của mèo"
+    }
+  ],
+  "duration_seconds": 620.3,
+  "scheduled_day": 7,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L07.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L07.mp4",
+  "video_bytes": 332987985,
+  "video_sha256": "26893ea51c3bd004f68c2e34df37f785c91c94884f185f55c47b8ba61454861e",
+  "subtitle_file": "L07.srt",
+  "thumbnail_file": "L07.jpg",
+  "qa_status": "OWNER_REVIEW"
+}

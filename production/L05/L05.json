@@ -1,0 +1,102 @@
+{
+  "id": "L05",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "Cổng làng khóa người nói dối: cả làng kẹt ba ngày | Phim hoạt hình hài Làng Chưởng",
+  "description": "Một sáng nọ, trên cổng làng mọc ra ổ khóa đá khắc dòng chữ \"Ai nói thật thì qua\". Bánh hôm qua mà nói mới ra lò thì đỏ. Bị kiến cắn mà kể thành đánh tan trăm tên cướp thì đỏ, đỏ nữa. Minh chủ ngồi ghế đẩu chờ cái khóa \"tỉnh lại\" suốt ba ngày, trong khi chợ hết hàng và cả làng bắt đầu đói.\n\nTới khi một em bé cần thuốc gấp, từng người mới chịu nói ra câu mình giấu lâu nhất. Ai là người cuối cùng, và trong ổ khóa có gì?\n\nNội dung theo chương:\n0:00 Cái khóa lạ\n1:00 Kẹt\n2:34 Ba ngày của Minh chủ\n4:02 Cái đói\n4:45 Từng người một\n6:26 Câu của Minh chủ\n7:50 Cổng chưa từng khóa\n9:41 Cái mũ\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "phim hoạt hình hài",
+  "keywords": [
+    "phim hoạt hình hài",
+    "hoạt hình hài việt nam",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "nói dối",
+    "nói thật",
+    "minh chủ",
+    "râu cong",
+    "cu hỏi",
+    "chuyện làng quê vui",
+    "truyện cười dân gian",
+    "hoạt hình cho cả nhà"
+  ],
+  "tags": [
+    "phim hoạt hình hài",
+    "hoạt hình hài việt nam",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "nói dối",
+    "nói thật",
+    "minh chủ",
+    "râu cong",
+    "cu hỏi",
+    "chuyện làng quê vui",
+    "truyện cười dân gian",
+    "hoạt hình cho cả nhà"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Cái khóa lạ"
+    },
+    {
+      "time": "1:00",
+      "seconds": 60.1,
+      "title": "Kẹt"
+    },
+    {
+      "time": "2:34",
+      "seconds": 154.5,
+      "title": "Ba ngày của Minh chủ"
+    },
+    {
+      "time": "4:02",
+      "seconds": 242.4,
+      "title": "Cái đói"
+    },
+    {
+      "time": "4:45",
+      "seconds": 285.5,
+      "title": "Từng người một"
+    },
+    {
+      "time": "6:26",
+      "seconds": 386.3,
+      "title": "Câu của Minh chủ"
+    },
+    {
+      "time": "7:50",
+      "seconds": 470.1,
+      "title": "Cổng chưa từng khóa"
+    },
+    {
+      "time": "9:41",
+      "seconds": 581.6,
+      "title": "Cái mũ"
+    }
+  ],
+  "duration_seconds": 638.67,
+  "scheduled_day": 5,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L05.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L05.mp4",
+  "video_bytes": 338137273,
+  "video_sha256": "1fbdd7ede565c534b066fa38d829cb78b5edc4226ec361aceb9612e7879c2599",
+  "subtitle_file": "L05.srt",
+  "thumbnail_file": "L05.jpg",
+  "qa_status": "OWNER_REVIEW"
+}

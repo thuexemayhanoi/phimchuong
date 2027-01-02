@@ -52,7 +52,7 @@ do $CỔNG | -Túi thư
 ">đúng địa chỉ"+.2 $ĐỎ ; Bưu Tá:giật mình ; Bưu Tá:mặt so ; máy toan Bưu Tá,Lính Đầu Nón goc=4
 "Dạ tôi đi giao" Bưu Tá:gãi đầu ; Bưu Tá:mặt ngut ; máy can Bưu Tá goc=-12
 "Cạch Thì ra" $MỞ ; Bưu Tá:chạy .1,-6.5~2.6 ; Bưu Tá:mặt cuoi ; máy rộng .2,2.1,6.6
-"mà hàng người" máy đặt 1.8,2.6,7.4 1.6,1.0,-1.6 f=46 ; kho Hàng người dài @2.6,.2,-.2 *1.3 ~4
+"mà hàng người" máy đặt 1.8,2.6,7.4 1.6,1.0,-1.6 f=46 ; đám 1 ; Cụ Trầu:vẫy ; Lính Đầu Nón:nhảy ; kho Hàng người dài @2.6,.2,-.2 *1.3 ~4
 
 [4]
 vai Râu Cong .9,-.9 | Lính Đầu Nón -1.9,-1.5 | Tèo 3.2,-.2 | Đám dân làng 4.9,-2.0 | +Cô Ngại -3.6,-.3 | +Chú Hóng 2.5,-1.2
@@ -395,13 +395,14 @@ do +Cánh cổng trái -2.1,-3.3 #ct | +Cánh cổng phải 2.1,-3.3 #cp | -Đơ
 "khóc nghe rất" Bà Ru Cháu:cười ; Minh chủ:cười ; Bà Ru Cháu:mặt cuoi ; Minh chủ:mặt cuoi ; máy toan Minh chủ,Bà Ru Cháu,Bé Út Khóc goc=6
 "Khóc vậy là" máy can Thầy Lang goc=-10 ; Thầy Lang:mặt cuoi
 "Lần này thuốc" Thầy Lang:chỉ ; Thầy Lang:mặt vui
-"Không có đèn nào" máy rộng .2,2.3,7.4 ; kho Hoa giấy @.2,2.2,-.6 *1.5 ~3 ; Anh Xe Ôm:đứng ; Anh Xe Ôm:vẫy
+"Không có đèn nào" máy rộng .2,2.3,7.4 ; kho Hoa giấy @.2,2.2,-.6 *1.5 ~3 ; Anh Xe Ôm:đứng ; Anh Xe Ôm:nhảy ; Bà Ru Cháu:nhảy ; Thầy Lang:nhảy ; Minh chủ:vẫy ; Bé Út Khóc:vẫy ; đám 1
+"Mà giờ có" Thầy Lang:chống nạnh cười ha hả ; Bà Ru Cháu:vỗ tay ; Anh Xe Ôm:nhảy
 
 [24]
 vai Bá Hộ .9,.9 | Bác Gạo 2.3,.6 | Bà Xôi -1.1,.7 | Ông Mắm -2.6,.9 @8 | Cô Bún 3.6,.1 | Đám dân làng -4.3,-3.0 | +Chị Giao Bánh -3.9,.2 @10
 do Bao gạo 1.6,1.6 *1.0 | Chum mắm -3.3,1.5 *.8 | -Sạp hàng | -Biển khuyến mãi | +Biển chữ -1.9,1.5 *.5 #b1 "XÔI/hơi ít đậu" | +Biển chữ -3.4,-.6 *.6 #b2 "MẮM/tám năm thôi" | +Biển chữ -5.0,.8 *.6 #b3 "BÁNH/hôm qua, hấp lại"
-"^" máy rộng -.4,2.6,9.2 ; đám 1 ; kho Đám đông hò reo @-1.6,1.4,-1.0 *1.2 ~2
-"tấm biển mới" máy toan #b1,Bà Xôi goc=6 ; Bà Xôi:vẫy ; Bà Xôi:mặt cuoi
+"^" máy rộng -.4,2.6,9.2 ; đám 1 ; kho Đám đông hò reo @-1.6,1.4,-1.0 *1.2 ~2 ; Chị Giao Bánh:nhảy ; Ông Mắm:vẫy ; Bà Xôi:nhảy ; Bác Gạo:nhảy ; Cô Bún:vẫy ; Bá Hộ:gãi đầu
+"tấm biển mới" máy toan #b1,Bà Xôi goc=6 ; #b1:rung ; Ông Mắm:nhảy ; Chị Giao Bánh:vẫy ; Bà Xôi:vẫy ; Bà Xôi:mặt cuoi
 "Bánh hôm qua" máy toan #b3,Chị Giao Bánh goc=10 ; Chị Giao Bánh:mặt vui
 "Mắm tám năm" máy toan #b2,Ông Mắm goc=8 ; Ông Mắm:cười to ; Ông Mắm:mặt vui
 "Xôi hơi ít đậu" máy can Bà Xôi,#b1 goc=-4 ; kho Mùi thơm hiện hình @-.7,.3,1.2 *1.0 ~3 ry=180

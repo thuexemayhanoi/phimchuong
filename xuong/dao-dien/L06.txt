@@ -410,9 +410,9 @@ do Kiếm mùi cá -2.1,1.5 *.9 #kiem | Chồng ngói -3.6,.8 *.9 | -Thang tre |
 "^" kho Tua nhanh ngày đêm @.6,1.9,-3.0 *1.6 ~4 ; Thầy Lang:ẩn ; Thầy Đồ:ẩn ; máy rộng -.4,2.6,9 ; Thợ Rèn:quét
 "Cái lỗ hình" máy toan Trâu Đồng,Anh Thợ Ngói goc=10 ; Anh Thợ Ngói:chỉ ; Trâu Đồng:cúi
 "Ba chục thanh" máy trung Thợ Rèn,#kiem goc=8 ; Thợ Rèn:mặt lac ; kho Mùi hiện hình @-2.1,.8,1.4 *.6 ~2.4 ; Mèo Mướp:chạy -1.2,1.6~1.4
-"Bốn chục lá thư" kho Giấy bay @1.4,1.5,.7 *1.0 ~2.4 ; máy toan Ông Đô Vật,Cu Hỏi goc=-4
-"Còn Ông Đô Vật" máy trung Ông Đô Vật goc=-8 ; Ông Đô Vật:khoanh tay ; Ông Đô Vật:mặt kieu
-"nhưng hễ nghe" Cu Hỏi:nói ; Cu Hỏi:chỉ ; máy trung Ông Đô Vật,Cu Hỏi goc=-6
+"Bốn chục lá thư" kho Giấy bay @1.4,1.5,.7 *1.0 ~2.4 ; máy toan Ông Đô Vật,Cu Hỏi goc=-4 ; Cu Hỏi:nhảy ; Cu Hỏi:đếm ; Ông Đô Vật:vẫy
+"Còn Ông Đô Vật" máy trung Ông Đô Vật goc=-8 ; Ông Đô Vật:nhảy ; Ông Đô Vật:chống nạnh cười ha hả ; Ông Đô Vật:mặt kieu
+"nhưng hễ nghe" Ông Đô Vật:gãi đầu ; Cu Hỏi:nhảy ; Cu Hỏi:nói ; Cu Hỏi:chỉ ; máy trung Ông Đô Vật,Cu Hỏi goc=-6
 "là chân ông" Ông Đô Vật:đá ; Ông Đô Vật:mặt het ; Cu Hỏi:né ; rung .05 ; tiếng AT137 -4
 "Thầy Lang từ đó" Thầy Lang:hiện ; Thầy Đồ:hiện ; máy trung Thầy Lang,Thầy Đồ goc=6 ; Thầy Lang:vẫy ; Thầy Lang:mặt vui ; Thầy Đồ:chào ; Thầy Đồ:mặt hoe ; Thầy Lang:nhìn Thầy Đồ
 

@@ -1,0 +1,92 @@
+{
+  "id": "L06",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "Ngày cả làng đổi nghề: bà bán cá đi rèn, trâu lợp mái nhà | Hoạt hình hài Làng Chưởng",
+  "description": "\"Bán cá sướng thật.\" Chỉ một câu đó mà cả Làng Chưởng bốc thăm đổi nghề cho nhau trọn một ngày. Thợ Rèn đi bán cá thì bị cá quất. Bà Bán Cá đi rèn thì cái đe lún xuống đất. Thầy Lang dạy học phải trốn gầm bàn, còn con trâu sợ độ cao thì bốc trúng nghề lợp mái.\n\nTới chiều cả làng đói meo, rồi có một đứa bé lên cơn sốt. Lúc đó hai ông thầy mới nghĩ ra một cách làm mà không nghề nào làm được một mình.\n\nNội dung theo chương:\n0:00 Hòm thăm\n1:06 Buổi sáng dễ dàng\n3:00 Buổi trưa khó dần\n4:54 Không ai có cơm ăn\n6:50 Hai người một nghề\n8:32 Nửa đêm\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "hoạt hình hài Việt Nam",
+  "keywords": [
+    "hoạt hình hài việt nam",
+    "phim hoạt hình hài",
+    "đổi nghề",
+    "bà bán cá",
+    "thợ rèn",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "trâu đồng",
+    "chuyện làng quê vui",
+    "truyện cười",
+    "phim hoạt hình 3d",
+    "hoạt hình cho cả nhà"
+  ],
+  "tags": [
+    "hoạt hình hài việt nam",
+    "phim hoạt hình hài",
+    "đổi nghề",
+    "bà bán cá",
+    "thợ rèn",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "trâu đồng",
+    "chuyện làng quê vui",
+    "truyện cười",
+    "phim hoạt hình 3d",
+    "hoạt hình cho cả nhà"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Hòm thăm"
+    },
+    {
+      "time": "1:06",
+      "seconds": 67.0,
+      "title": "Buổi sáng dễ dàng"
+    },
+    {
+      "time": "3:00",
+      "seconds": 180.2,
+      "title": "Buổi trưa khó dần"
+    },
+    {
+      "time": "4:54",
+      "seconds": 294.6,
+      "title": "Không ai có cơm ăn"
+    },
+    {
+      "time": "6:50",
+      "seconds": 410.2,
+      "title": "Hai người một nghề"
+    },
+    {
+      "time": "8:32",
+      "seconds": 512.3,
+      "title": "Nửa đêm"
+    }
+  ],
+  "duration_seconds": 608.23,
+  "scheduled_day": 6,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L06.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L06.mp4",
+  "video_bytes": 327390162,
+  "video_sha256": "2f5df8d8770a53c4ab71af6f226a9e068b5e23951d3a60ef2c4c4bfe063a305c",
+  "subtitle_file": "L06.srt",
+  "thumbnail_file": "L06.jpg",
+  "qa_status": "OWNER_REVIEW"
+}

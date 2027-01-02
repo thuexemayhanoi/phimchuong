@@ -1,0 +1,102 @@
+{
+  "id": "L03",
+  "channel": "Võ Lâm Luận Kiếm",
+  "format": "LONG",
+  "language": "vi",
+  "category": "Phim và hoạt hình",
+  "title": "Hiến pháp võ lâm dài 1.000 điều: thở cũng phải đếm | Phim hoạt hình hài Làng Chưởng",
+  "description": "Cả làng biết võ mà không có lấy một điều luật. Cụ Trầu nói năm chữ là đủ dùng cả đời. Nhưng chỉ vì một mùi xôi, Minh chủ viết thêm điều hai, rồi điều ba, rồi một trăm, rồi một nghìn. Ai cũng thành luật sư, đi chợ phải học thuộc bài, hắt hơi cũng mất phần thở, và hai điều luật viết ngược nhau thì nhảy ra khỏi giấy đánh nhau.\n\nTới hôm có đứa bé gặp nạn ngoài bến sông, cả làng mới nhớ ra một câu hỏi: điều một viết gì?\n\nNội dung theo chương:\n0:00 Điều thứ nhất\n0:36 Một trăm điều\n1:40 Một nghìn điều\n3:09 Ai cũng là luật sư\n4:14 Chợ đóng cửa\n6:06 Phiên tòa\n7:11 Đáy chồng giấy\n8:41 Mở cửa\n\nĐăng ký kênh Võ Lâm Luận Kiếm để xem chuyện tiếp theo ở Làng Chưởng.\n\nTruyện hài hư cấu, võ công trong phim không có thật. Giọng đọc trong phim là giọng AI; hình, nhạc và tiếng động do kênh tự làm.\n\n#VoLamLuanKiem #LangChuong #PhimHoatHinh",
+  "primary_keyword": "phim hoạt hình hài Việt Nam",
+  "keywords": [
+    "phim hoạt hình hài việt nam",
+    "hoạt hình hài",
+    "hiến pháp võ lâm",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "kiếm hiệp hài",
+    "minh chủ tự phong",
+    "cu hỏi",
+    "phim hoạt hình 3d",
+    "chuyện làng quê vui",
+    "truyện cười",
+    "hoạt hình cho cả nhà"
+  ],
+  "tags": [
+    "phim hoạt hình hài việt nam",
+    "hoạt hình hài",
+    "hiến pháp võ lâm",
+    "làng chưởng",
+    "võ lâm luận kiếm",
+    "kiếm hiệp hài",
+    "minh chủ tự phong",
+    "cu hỏi",
+    "phim hoạt hình 3d",
+    "chuyện làng quê vui",
+    "truyện cười",
+    "hoạt hình cho cả nhà"
+  ],
+  "hashtags": [
+    "#VoLamLuanKiem",
+    "#LangChuong",
+    "#PhimHoatHinh"
+  ],
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "title": "Điều thứ nhất"
+    },
+    {
+      "time": "0:36",
+      "seconds": 36.7,
+      "title": "Một trăm điều"
+    },
+    {
+      "time": "1:40",
+      "seconds": 100.1,
+      "title": "Một nghìn điều"
+    },
+    {
+      "time": "3:09",
+      "seconds": 189.7,
+      "title": "Ai cũng là luật sư"
+    },
+    {
+      "time": "4:14",
+      "seconds": 254.5,
+      "title": "Chợ đóng cửa"
+    },
+    {
+      "time": "6:06",
+      "seconds": 366.6,
+      "title": "Phiên tòa"
+    },
+    {
+      "time": "7:11",
+      "seconds": 431.8,
+      "title": "Đáy chồng giấy"
+    },
+    {
+      "time": "8:41",
+      "seconds": 521.3,
+      "title": "Mở cửa"
+    }
+  ],
+  "duration_seconds": 619.17,
+  "scheduled_day": 3,
+  "scheduled_slot": 1,
+  "cta": "Đăng ký kênh Võ Lâm Luận Kiếm",
+  "content_type": "HÀI HƯỚC, HƯ CẤU",
+  "made_for_kids": null,
+  "synthetic_voice": true,
+  "sources": [
+    "Truyện gốc viết cho kênh: kich-ban/L03.txt"
+  ],
+  "rights_notes": "Nhân vật, bối cảnh, nhạc, tiếng động do kênh tự dựng bằng mã; giọng VieNeu-TTS v3 Turbo (Apache-2.0) chạy trên máy. Không dùng hình, nhạc, nhân vật của phim khác.",
+  "video_file": "L03.mp4",
+  "video_bytes": 328107658,
+  "video_sha256": "de70327cb83241dbbf242b8dd330d00d418e0f9225dda990e999ac1bd05d4748",
+  "subtitle_file": "L03.srt",
+  "thumbnail_file": "L03.jpg",
+  "qa_status": "OWNER_REVIEW"
+}
